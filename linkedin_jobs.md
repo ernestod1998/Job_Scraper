@@ -1,12 +1,12 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-11-28 23:17 UTC*
+*Last updated: 2026-11-29 00:17 UTC*
 
-**2 new role(s)** since last run · 3 total in last 1h
+**2 new role(s)** since last run · 4 total in last 1h
 
-### [iOS Engineer, Identity](https://www.linkedin.com/jobs/view/4484494354/) — Stripe
-- 📍 **Location:** San Francisco, CA
+### [Software Engineer](https://www.linkedin.com/jobs/view/4494252859/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [iOS Engineer, Identity](https://www.linkedin.com/jobs/view/4484482972/) — Stripe
-- 📍 **Location:** New York, NY
+### [Software Engineer](https://www.linkedin.com/jobs/view/4494267154/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-11-28
