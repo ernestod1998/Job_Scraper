@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-11-29 20:17 UTC*
+*Last updated: 2026-11-29 21:17 UTC*
 
-**0 new role(s)** since last run · 3 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4495625503/) — Haansi Inc
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-11-29
