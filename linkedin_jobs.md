@@ -1,41 +1,32 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-11-29 16:17 UTC*
+*Last updated: 2026-11-29 17:17 UTC*
 
-**9 new role(s)** since last run · 9 total in last 1h
+**7 new role(s)** since last run · 12 total in last 1h
 
-### [Member of Technical Staff, Model Efficiency](https://www.linkedin.com/jobs/view/4321671455/) — Cohere
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-29
-
-### [Data Science and Analytics Specialist](https://www.linkedin.com/jobs/view/4452746010/) — HR&A Advisors
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-29
-
-### [Applied Researcher 5](https://www.linkedin.com/jobs/view/4472010760/) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-11-29
-
-### [Machine Learning Engineer, Growth](https://www.linkedin.com/jobs/view/4406930228/) — Whatnot
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $190,000.00/yr - $300,000.00/yr
-- 🕒 **Posted:** 2026-11-29
-
-### [Machine Learning Engineer II, Responsible AI](https://www.linkedin.com/jobs/view/4427667642/) — Pinterest
+### [Member of Technical Staff, Modeling](https://www.linkedin.com/jobs/view/4272083239/) — Cohere
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-11-29
 
-### [Software Engineer, GenAI Platform](https://www.linkedin.com/jobs/view/4470719853/) — Roblox
-- 📍 **Location:** San Mateo, CA
+### [Software Engineer, Video Pipeline](https://www.linkedin.com/jobs/view/4496091064/) — EngRadar
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-11-29
 
-### [Software Development Engineer, Generative AI, Annapurna Labs - Neuroboros Team](https://www.linkedin.com/jobs/view/4463152606/) — Annapurna Labs
+### [Member of Technical Staff, Model Efficiency](https://www.linkedin.com/jobs/view/4321651415/) — Cohere
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4412986417/) — Wealth.com
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-29
 
-### [Software Development Engineer, Measurement, Ad Tech, and Data Science](https://www.linkedin.com/jobs/view/4472276470/) — Amazon
+### [Member of Technical Staff (Software Engineer, Enterprise Trust & Governance)](https://www.linkedin.com/jobs/view/4479654020/) — Perplexity
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-29
 
-### [PeopleSoft Developer – Advanced Software Engineer](https://www.linkedin.com/jobs/view/4434359923/) — Metropolitan Transportation Authority
+### [Automation Engineer, Dealership Integrations (Software Engineer)](https://www.linkedin.com/jobs/view/4496075761/) — EngRadar
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Solutions Engineer lll (NY)](https://www.linkedin.com/jobs/view/4480566835/) — F5
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-29
