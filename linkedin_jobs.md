@@ -1,9 +1,46 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-11-30 02:17 UTC*
+*Last updated: 2026-11-30 03:17 UTC*
 
-**1 new role(s)** since last run · 3 total in last 1h
+**9 new role(s)** since last run · 11 total in last 1h
 
-### [AI Engineer (Forward Deployed)](https://www.linkedin.com/jobs/view/4494299460/) — scalr
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $200,000.00/yr - $400,000.00/yr
+### [Backend Engineer](https://www.linkedin.com/jobs/view/4496308360/) — AfterQuery Experts
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Software Developer](https://www.linkedin.com/jobs/view/4496308367/) — AfterQuery Experts
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4496097852/) — AfterQuery Experts
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Frontend Engineer](https://www.linkedin.com/jobs/view/4496303607/) — AfterQuery Experts
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4496093881/) — AfterQuery Experts
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Backend Engineer](https://www.linkedin.com/jobs/view/4496092915/) — AfterQuery Experts
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Software Developer](https://www.linkedin.com/jobs/view/4496308366/) — AfterQuery Experts
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4496095836/) — AfterQuery Experts
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-11-29
+
+### [Frontend Engineer](https://www.linkedin.com/jobs/view/4496300686/) — AfterQuery Experts
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $50.00/hr - $100.00/hr
 - 🕒 **Posted:** 2026-11-29
