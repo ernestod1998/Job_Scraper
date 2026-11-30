@@ -1,98 +1,95 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-11-30 18:18 UTC*
+*Last updated: 2026-11-30 19:18 UTC*
 
-**21 new role(s)** since last run · 21 total in last 1h
+**21 new role(s)** since last run · 37 total in last 1h
 
-### [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://www.linkedin.com/jobs/view/4495963733/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $250,000.00/yr - $405,000.00/yr
+### [Software / Research Engineer – Large Scale Models at Premier NYC Trading Firm](https://www.linkedin.com/jobs/view/4494569194/) — Mondrian Alpha
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $300,000.00/yr - $400,000.00/yr
 - 🕒 **Posted:** 2026-11-30
 
-### [Research Scientist, Fundamental Generative AI - New College Grad 2026](https://www.linkedin.com/jobs/view/4395480204/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Member of Technical Staff (Software Engineer, Training Infrastructure)](https://www.linkedin.com/jobs/view/4495979156/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)](https://www.linkedin.com/jobs/view/4479956784/) — Perplexity
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-30
-
-### [Machine Learning Scientist/Engineer](https://www.linkedin.com/jobs/view/4488838236/) — Wayve
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $311,450.00/yr - $419,760.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Principle Full Stack Engineer](https://www.linkedin.com/jobs/view/4496209414/) — Blank Slate
+### [Quantitative Developer / GenAI Solutions Engineer](https://www.linkedin.com/jobs/view/4496222226/) — Clevanoo LLC
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-11-30
 
-### [Machine Learning Software Engineer](https://www.linkedin.com/jobs/view/4488831322/) — Wayve
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $311,850.00/yr - $419,760.00/yr
+### [Software Engineer](https://www.linkedin.com/jobs/view/4465255234/) — Chalk
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $170,000.00/yr - $280,000.00/yr
 - 🕒 **Posted:** 2026-11-30
 
-### [Flight Software Engineer](https://www.linkedin.com/jobs/view/4496366976/) — Intuitive Machines
+### [Software Engineer, Data Foundation – USDS](https://www.linkedin.com/jobs/view/4496505434/) — TikTok USDS Joint Venture
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4475260915/) — Chalk
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4465241386/) — Chalk
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $170,000.00/yr - $280,000.00/yr
+- 🕒 **Posted:** 2026-11-30
+
+### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4476880652/) — Chalk
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $170,000.00/yr - $280,000.00/yr
+- 🕒 **Posted:** 2026-11-30
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4496508179/) — The Cypress Group
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer - Pre-Trade Analytics](https://www.linkedin.com/jobs/view/4496208609/) — Clear Street
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Ads Serving](https://www.linkedin.com/jobs/view/4496388906/) — SpaceX Super Intelligence
 - 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer, Galileo](https://www.linkedin.com/jobs/view/4495977977/) — Google
-- 📍 **Location:** Mountain View, CA
+### [Forward Deployed Engineer - New Grad](https://www.linkedin.com/jobs/view/4474488373/) — Chalk
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $170,000.00/yr - $180,000.00/yr
 - 🕒 **Posted:** 2026-11-30
 
-### [Fullstack Developer](https://www.linkedin.com/jobs/view/4496203554/) — Omnicom Precision Marketing
+### [Forward Deployed Engineer - New Grad](https://www.linkedin.com/jobs/view/4475740088/) — Chalk
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer (Integration) -  Hybrid (Orlando, FL | NYC, NY | Burbank, CA | Seattle, WA)](https://www.linkedin.com/jobs/view/4492512049/) — Optomi
+### [AWS Cloud Infrastructure Engineer, Python](https://www.linkedin.com/jobs/view/4496222220/) — CareersNest
+- 📍 **Location:** Jersey City, NJ
+- 🕒 **Posted:** 2026-11-30
+
+### [Forward Deployed Strategist](https://www.linkedin.com/jobs/view/4462552506/) — Chalk
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Ads Product](https://www.linkedin.com/jobs/view/4496389865/) — SpaceX Super Intelligence
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Training/Inference (C++)](https://www.linkedin.com/jobs/view/4496394745/) — SpaceX Super Intelligence
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Safety](https://www.linkedin.com/jobs/view/4496392843/) — SpaceX Super Intelligence
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Forward Deployed Strategist](https://www.linkedin.com/jobs/view/4464118919/) — Chalk
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $75.00/hr - $80.00/hr
+- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-11-30
 
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4491747191/) — Radley James
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $200,000.00/yr - $240,000.00/yr
+### [Software Engineer, Evaluation Infrastructure](https://www.linkedin.com/jobs/view/4496387869/) — SpaceX Super Intelligence
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-11-30
 
-### [Site Reliability Engineer, Vehicle Software](https://www.linkedin.com/jobs/view/4487142035/) — Wayve
+### [Embedded Software Engineers](https://www.linkedin.com/jobs/view/4494566395/) — Avinyaa Technologies, LLC.
 - 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $209,700.00/yr - $238,250.00/yr
 - 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer, Data Ingestion](https://www.linkedin.com/jobs/view/4487125701/) — Wayve
+### [Applied Scientist III, AGI Responsible AI (RAI)](https://www.linkedin.com/jobs/view/4496391784/) — Amazon
 - 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $209,700.00/yr - $266,800.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4492631132/) — Radley James
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4494552741/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Forward Deployed Engineer, Kaggle, DeepMind (Fixed-Term Contract)](https://www.linkedin.com/jobs/view/4495985656/) — Google DeepMind
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Solutions Architect - NYC](https://www.linkedin.com/jobs/view/4494550905/) — Legora
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $190,000.00/yr - $240,000.00/yr
-- 🕒 **Posted:** 2026-11-30
-
-### [Enterprise Solution Architect](https://www.linkedin.com/jobs/view/4495996756/) — HSO
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer II](https://www.linkedin.com/jobs/view/4494549955/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer 4 - Ads Signals Conversion API](https://www.linkedin.com/jobs/view/4494552836/) — Netflix
-- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-11-30
