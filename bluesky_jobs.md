@@ -1,12 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-11-29 22:16 UTC*
+*Last updated: 2026-11-30 14:23 UTC*
 
-**2 new role(s)** since last run · 5 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 6 total in recent Bluesky hiring posts
 
-### [New on tryremote.com: Data Scientist at Stitch Fix, Remote - United States](https://bsky.app/profile/tryremote.bsky.social/post/3n3hzkkgpzo2i) — TRYremote
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-11-29
-
-### [Data Scientist, Discovery & Recommendations](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n3hscbolg624) — Twitch
-- 📍 **Location:** San Francisco, California, United States
-- 🕒 **Posted:** 2026-11-29
+### [Software Engineer, AI Research and Evaluation](https://bsky.app/profile/nearskill.bsky.social/post/3n3jhksybwv2g) — Nearskill | AI & Tech Jobs
+- 📍 **Location:** Turing, a San Francisco-based research accelerator for frontier AI labs, seeks a…
+- 🕒 **Posted:** 2026-11-30
