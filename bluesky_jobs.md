@@ -1,8 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-01 06:05 UTC*
+*Last updated: 2026-12-01 21:56 UTC*
 
-**1 new role(s)** since last run · 6 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 5 total in recent Bluesky hiring posts
 
-### [◇ Forward Deployed Engineer @ LogicMonitor](https://bsky.app/profile/o11y-jobs.bsky.social/post/3n3lkzdacz427) — o11y.jobs
-- 📍 **Location:** San Francisco, CA · 💰 $158k – $218k
-- 🕒 **Posted:** 2026-11-30
+### [Software Engineer, Safety](https://bsky.app/profile/giveinterview.bsky.social/post/3n3mj7b6ke62d) — giveinterview.com
+- 📍 **Location:** Software Engineer, Safety · Palo Alto, CA
+- 🕒 **Posted:** 2026-12-01
