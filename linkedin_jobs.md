@@ -1,183 +1,157 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-02 13:16 UTC*
+*Last updated: 2026-12-02 16:19 UTC*
 
-**39 new role(s)** since last run · 62 total in last 1h
+**36 new role(s)** since last run · 36 total in last 1h
 
-### [Software Engineer, Machine Learning - Ads Infra and Ranking](https://www.linkedin.com/jobs/view/4487877996/) — Meta
+### [ML Engineer](https://www.linkedin.com/jobs/view/4496929149/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-02
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4494557047/) — STAFFXPERT LLC
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Research Engineer](https://www.linkedin.com/jobs/view/4496912843/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-02
+
+### [AI Research Engineer](https://www.linkedin.com/jobs/view/4497663611/) — Qualis
 - 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $183,997.00/yr - $257,000.00/yr
+- 💰 **Salary:** $300,000.00/yr - $400,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Software Engineer, AI/ML, ML Infrastructure, Search Ads](https://www.linkedin.com/jobs/view/4488399215/) — Google
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff, Frontier AI & Robotics (FAR)](https://www.linkedin.com/jobs/view/4497637771/) — Amazon
+### [Software Engineer II, Fintech](https://www.linkedin.com/jobs/view/4488643948/) — Twitch
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-02
 
-### [Member of Technical Staff, AI Engineering](https://www.linkedin.com/jobs/view/4472797832/) — Handshake
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
+### [Software Development Engineer, Early Career - 2027 (US)](https://www.linkedin.com/jobs/view/4481558846/) — Amazon
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-02
 
-### [Member of Technical Staff, Evals](https://www.linkedin.com/jobs/view/4473591386/) — Handshake
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer II](https://www.linkedin.com/jobs/view/4489927375/) — Uber
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer – AI/ML Networking Disaggregated Inference, Annapurna Labs, Annapurna Labs](https://www.linkedin.com/jobs/view/4497657034/) — Amazon
-- 📍 **Location:** Cupertino, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497651029/) — Begun
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer, Accelerators Software/Hardware Co design, DeepMind](https://www.linkedin.com/jobs/view/4480441663/) — Google DeepMind
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer - Controls](https://www.linkedin.com/jobs/view/4488612832/) — Applied Intuition
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $150,000.00/yr - $250,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Data Scientist, Analytics (Technical Leadership)](https://www.linkedin.com/jobs/view/4350332126/) — Meta
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $210,000.00/yr - $281,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer, Infrastructure - Ads Infra and Ranking](https://www.linkedin.com/jobs/view/4487886600/) — Meta
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $183,997.00/yr - $257,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer, Infrastructure - Ads Infra and Ranking](https://www.linkedin.com/jobs/view/4487885612/) — Meta
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $271,000.00/yr - $347,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Data Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497641253/) — Begun
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497643175/) — Begun
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-02
-
-### [Machine Learning Engineer, AI](https://www.linkedin.com/jobs/view/4488226005/) — Biohub
+### [Research Engineer, Post-Training](https://www.linkedin.com/jobs/view/4480241606/) — Deepgram
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
 
-### [Member of Technical Staff, Post-Training](https://www.linkedin.com/jobs/view/4473592269/) — Handshake
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4495186659/) — Closr
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $160,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Developers for Drug Discovery at D. E. Shaw Research](https://www.linkedin.com/jobs/view/4495196323/) — D. E. Shaw Research
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $250,000.00/yr - $600,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff, Evals](https://www.linkedin.com/jobs/view/4473593128/) — Handshake
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [AI Forward Deployed Engineer (Claude, AWS)](https://www.linkedin.com/jobs/view/4497647178/) — Provectus
+### [Associate Applied AI - Deep Learning/Time Series](https://www.linkedin.com/jobs/view/4480493562/) — Goldman Sachs
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
 
-### [Data Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497636687/) — Begun
+### [Data Scientist-DOC V](https://www.linkedin.com/jobs/view/4497671383/) — Glocomms
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist - Music Mission](https://www.linkedin.com/jobs/view/4455315558/) — Spotify
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist, Safety](https://www.linkedin.com/jobs/view/4496940041/) — Bedrock Robotics
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4496632907/) — Shields Group Search
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
+- 💰 **Salary:** $250,000.00/yr - $330,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Expert Opportunity - Data Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497634797/) — Begun
+### [Research Scientist / Engineer – Reinforcement Learning Infrastructure](https://www.linkedin.com/jobs/view/4445276729/) — Luma
+- 📍 **Location:** Redwood City, CA
+- 💰 **Salary:** $195,000.00/yr - $395,000.00/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist, Safety](https://www.linkedin.com/jobs/view/4496932308/) — Bedrock Robotics
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
 - 🕒 **Posted:** 2026-12-02
 
-### [Expert Opportunity - Data Scientist ($100/hr)](https://www.linkedin.com/jobs/view/4497631858/) — Begun
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4488600116/) — Lawrence Harvey
+- 📍 **Location:** Redwood City, CA
+- 💰 **Salary:** $150,000.00/yr - $170,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Member of Technical Staff, Post-Training](https://www.linkedin.com/jobs/view/4436414358/) — Handshake
+### [Software Development Engineer, ML Symphony, ML-Symphony](https://www.linkedin.com/jobs/view/4489629695/) — Amazon Web Services (AWS)
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Development Engineer](https://www.linkedin.com/jobs/view/4481287882/) — Amazon Web Services (AWS)
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Development Engineer, AWS Central SDE Team](https://www.linkedin.com/jobs/view/4481793263/) — Amazon Web Services (AWS)
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Development Engineer, AWS Marketplace](https://www.linkedin.com/jobs/view/4481293795/) — Amazon Web Services (AWS)
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Engineer II, Android](https://www.linkedin.com/jobs/view/4471938108/) — Crunchyroll
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Data Scientist](https://www.linkedin.com/jobs/view/4496915368/) — Berkeley Lab
-- 📍 **Location:** Berkeley, CA
+### [Software Engineer III, Network Platform](https://www.linkedin.com/jobs/view/4497669611/) — Box
+- 📍 **Location:** Redwood City, CA
 - 🕒 **Posted:** 2026-12-02
 
-### [Customer and Product Solutions Engineer, GenAI](https://www.linkedin.com/jobs/view/4487839791/) — Google
+### [Software Engineer IV](https://www.linkedin.com/jobs/view/4473051343/) — Lead
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-02
 
-### [Platform Engineer](https://www.linkedin.com/jobs/view/4459822271/) — Specialist Staffing Group
+### [Software Engineer III, Edge](https://www.linkedin.com/jobs/view/4497667640/) — Box
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Development Engineer, AWS Marketplace](https://www.linkedin.com/jobs/view/4481296580/) — Amazon Web Services (AWS)
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
 
-### [Software Engineer, Implant](https://www.linkedin.com/jobs/view/4416597318/) — Neuralink
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer V](https://www.linkedin.com/jobs/view/4471633658/) — Lead
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Solutions Architect / Solutions Engineer, Payments](https://www.linkedin.com/jobs/view/4471782896/) — Airwallex
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff (Storage)](https://www.linkedin.com/jobs/view/4488387253/) — Cockroach Labs
+### [Full Stack Software Engineer (NYC)](https://www.linkedin.com/jobs/view/4495193991/) — Etude
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
 
-### [L1 Java Software Developer](https://www.linkedin.com/jobs/view/4494222384/) — BeaconFire Inc.
+### [Software Engineer V](https://www.linkedin.com/jobs/view/4471504427/) — Lead
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-02
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4496916952/) — Lorven Technologies Inc.
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Engineer V](https://www.linkedin.com/jobs/view/4471645391/) — Lead
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Development Engineer](https://www.linkedin.com/jobs/view/4481287887/) — Amazon Web Services (AWS)
+- 📍 **Location:** Brooklyn, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4497676201/) — Strategic Employment Partners (SEP)
 - 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
+- 💰 **Salary:** $180,000.00/yr - $225,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Unifier-Advanced Software Engineer](https://www.linkedin.com/jobs/view/4480435131/) — Metropolitan Transportation Authority
+### [Full-stack Engineer 4 - Intelligent Foundations and Experiences (IFX)](https://www.linkedin.com/jobs/view/4497683368/) — Capital One
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
 
-### [Software Engineer ($100/hr)](https://www.linkedin.com/jobs/view/4497647124/) — Begun
+### [Software Engineer](https://www.linkedin.com/jobs/view/4497663795/) — GQR
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $100.00/hr - $100.00/hr
+- 💰 **Salary:** $200,000.00/yr - $400,000.00/yr
 - 🕒 **Posted:** 2026-12-02
 
-### [Expert Opportunity - Software Engineer ($100/hr)](https://www.linkedin.com/jobs/view/4497646126/) — Begun
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $100.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer, Systems Research, PhD, Early Career](https://www.linkedin.com/jobs/view/4365592089/) — Google
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer ($100/hr)](https://www.linkedin.com/jobs/view/4497641263/) — Begun
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer ($100/hr)](https://www.linkedin.com/jobs/view/4497648087/) — Begun
+### [Android Engineer](https://www.linkedin.com/jobs/view/4396353488/) — Whatnot
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $100.00/hr
+- 💰 **Salary:** $170,000.00/yr - $290,000.00/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4497661701/) — We Arise AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $150,000.00/yr - $400,000.00/yr
+- 🕒 **Posted:** 2026-12-02
+
+### [Full-Stack Engineer 4 (Cloud Operations Resilience Engineering)](https://www.linkedin.com/jobs/view/4497679486/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Full-Stack Engineer 5 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering)](https://www.linkedin.com/jobs/view/4497688076/) — Capital One
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
