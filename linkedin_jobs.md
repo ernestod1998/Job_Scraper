@@ -1,78 +1,44 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-02 20:18 UTC*
+*Last updated: 2026-12-02 21:17 UTC*
 
-**18 new role(s)** since last run · 29 total in last 1h
+**10 new role(s)** since last run · 15 total in last 1h
 
-### [Machine Learning Engineer III, Shield](https://www.linkedin.com/jobs/view/4497824377/) — Box
-- 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff, Machine Learning Agent Platform](https://www.linkedin.com/jobs/view/4497824375/) — Abridge
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4496973159/) — Wildreason
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4496970208/) — LYA Collective
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Forward Deployed Growth Partner, NAM](https://www.linkedin.com/jobs/view/4491114505/) — Hilbert
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Forward Deployed Growth Partner, NAM](https://www.linkedin.com/jobs/view/4491111650/) — Hilbert
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer II](https://www.linkedin.com/jobs/view/4489665349/) — Cadence
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer in Test](https://www.linkedin.com/jobs/view/4485882102/) — Siemens Healthineers
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Platform Automation and Infrastructure Engineer](https://www.linkedin.com/jobs/view/4497825080/) — Kairos Power
-- 📍 **Location:** Alameda, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4497830273/) — Goliath Partners
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $850,000.00/yr - $1,200,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer in Test](https://www.linkedin.com/jobs/view/4497834144/) — VForce Infotech
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4497830209/) — Alexander Chapman
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4494170736/) — Trail
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Oracle Integration Cloud Engineer](https://www.linkedin.com/jobs/view/4497815563/) — Shrive Technologies
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Data Center Infrastructure Engineer](https://www.linkedin.com/jobs/view/4492859565/) — Axiom
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4497819457/) — Goliath Partners
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $550,000.00/yr - $800,000.00/yr
-- 🕒 **Posted:** 2026-12-02
-
-### [Member of Technical Staff - AI for Chip Design](https://www.linkedin.com/jobs/view/4496954791/) — Architect Labs
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Embedded Software Engineer - Automotive Digital Key Software](https://www.linkedin.com/jobs/view/4496957488/) — Tech One IT
+### [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://www.linkedin.com/jobs/view/4497832489/) — DataVisor
 - 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Machine Learning Scientist, Protein Design](https://www.linkedin.com/jobs/view/4496957583/) — Teli Labs
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4496965121/) — Tangerine Search Inc.
+- 📍 **Location:** Santa Clara County, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist, Computational Biology (Epigenetics)](https://www.linkedin.com/jobs/view/4497820726/) — Generation Lab
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist III](https://www.linkedin.com/jobs/view/4497825702/) — Russell Tobin
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4497818882/) — 1872 Consulting
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Engineer (AI Platform)](https://www.linkedin.com/jobs/view/4497821702/) — Prod AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4496960553/) — Eliassen Group
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-02
+
+### [Databricks platform engineer with Terraform and Azure Cloud - Onsite NJ-  no corps- w2 only](https://www.linkedin.com/jobs/view/4497833217/) — Yoh, A Day & Zimmermann Company
+- 📍 **Location:** Jersey City, NJ
+- 🕒 **Posted:** 2026-12-02
+
+### [Marketing Data Scientist](https://www.linkedin.com/jobs/view/4495436049/) — Peloton Interactive
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-02
