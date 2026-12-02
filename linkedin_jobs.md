@@ -1,60 +1,54 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-02 01:17 UTC*
+*Last updated: 2026-12-02 02:18 UTC*
 
-**13 new role(s)** since last run · 13 total in last 1h
+**12 new role(s)** since last run · 25 total in last 1h
 
-### [Software Engineer, Agent Harnessing (New Grad, 2027)](https://www.linkedin.com/jobs/view/4497262640/) — Scout AI
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $135,000.00/yr - $190,000.00/yr
-- 🕒 **Posted:** 2026-12-01
-
-### [Applied Scientist II, Stores Economics and Science (SEAS)](https://www.linkedin.com/jobs/view/4497265103/) — Amazon
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Applied Scientist, Shopping Convo Foundations - Pre-purchases Science, Shopping Convo Foundations - Pre-purchases Science](https://www.linkedin.com/jobs/view/4497255534/) — Amazon
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Partner 16, Software Engineer, Forward Deployed Engineer (Growth)](https://www.linkedin.com/jobs/view/4497253741/) — Andreessen Horowitz
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4497259259/) — TEKsystems
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $80.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-01
-
-### [Data Scientist, Material Planning Analytics](https://www.linkedin.com/jobs/view/4497264191/) — Tesla
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer — AI Evaluation & Automation, 37928969](https://www.linkedin.com/jobs/view/4493101461/) — Cypress HCM
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4457024903/) — Burtch Works
-- 📍 **Location:** Oakland, CA
-- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer(Junior Level)](https://www.linkedin.com/jobs/view/4497032749/) — Visa
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Applied Scientist II, Stores Economics and Science (SEAS)](https://www.linkedin.com/jobs/view/4497259395/) — Amazon
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [AI Solutions Architect](https://www.linkedin.com/jobs/view/4495984296/) — Harvey Nash
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $70.00/hr - $80.00/hr
-- 🕒 **Posted:** 2026-12-01
-
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4497201276/) — Parloa
+### [Data Science Analyst III - Enterprise Data & Analytics - Digital and Technology Partners - Hybrid/Onsite](https://www.linkedin.com/jobs/view/4497253999/) — Mount Sinai Morningside
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-01
 
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4497204205/) — Parloa
+### [SWE/AI Engineer/FDE Contractor](https://www.linkedin.com/jobs/view/4496683229/) — Autostep (YC P26 & Neo)
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-01
+
+### [Backend Engineer](https://www.linkedin.com/jobs/view/4496904134/) — Picnic
 - 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer, Platform](https://www.linkedin.com/jobs/view/4496690726/) — Numeral
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $180,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer, Platform](https://www.linkedin.com/jobs/view/4496688810/) — Numeral
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $180,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-01
+
+### [Backend Software Developer (Spring '27)](https://www.linkedin.com/jobs/view/4496687969/) — Todd
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-01
+
+### [Data Infra Engineer, New Grad](https://www.linkedin.com/jobs/view/4495109465/) — NewsBreak
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Backend Software Developer (Summer '27)](https://www.linkedin.com/jobs/view/4496685901/) — Todd
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer (Backend Java17)](https://www.linkedin.com/jobs/view/4496905098/) — Maxonic Inc.
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer, Platform](https://www.linkedin.com/jobs/view/4496907008/) — Numeral
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Robotics Software Engineer](https://www.linkedin.com/jobs/view/4493436422/) — Careerscape
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-01
+
+### [Silicon Photonics Product Engineer](https://www.linkedin.com/jobs/view/4490074520/) — OpenLight
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-01
