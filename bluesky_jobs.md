@@ -1,5 +1,5 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-03 17:28 UTC*
+*Last updated: 2026-12-04 04:47 UTC*
 
 **0 new role(s)** since last run · 1 total in recent Bluesky hiring posts
 
