@@ -1,20 +1,17 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-04 01:18 UTC*
+*Last updated: 2026-12-04 02:18 UTC*
 
-**4 new role(s)** since last run · 24 total in last 1h
+**3 new role(s)** since last run · 7 total in last 1h
 
-### [Machine Learning Engineer, Chip Design](https://www.linkedin.com/jobs/view/4497378110/) — Tesla
-- 📍 **Location:** Palo Alto, CA
+### [Forward Deployed Engineer, Multimodal AI](https://www.linkedin.com/jobs/view/4497383129/) — Uplink
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $200,000.00/yr - $325,000.00/yr
 - 🕒 **Posted:** 2026-12-03
 
-### [Machine Learning Engineer, Supply Chain Systems](https://www.linkedin.com/jobs/view/4497369465/) — Tesla
-- 📍 **Location:** Fremont, CA
+### [Software Engineer, Product & Growth (Full-Stack) at Blockit (Sequoia-Backed), San Francisco](https://www.linkedin.com/jobs/view/4497382144/) — Harper
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-03
 
-### [Software Engineer - Data Platform Team at AI-Native Startup](https://www.linkedin.com/jobs/view/4495760271/) — Eightfold AI
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-03
-
-### [Software Engineer - Simulation, Fauna](https://www.linkedin.com/jobs/view/4495746789/) — Amazon
-- 📍 **Location:** New York, NY
+### [Software Engineer, AI Agents at Blockit (Sequoia-Backed AI Scheduling Agent), San Francisco](https://www.linkedin.com/jobs/view/4497367749/) — Harper
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-03
