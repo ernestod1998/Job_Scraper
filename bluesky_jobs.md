@@ -1,6 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-04 04:47 UTC*
+*Last updated: 2026-12-04 22:44 UTC*
 
-**0 new role(s)** since last run · 1 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 1 total in recent Bluesky hiring posts
 
-No new Bluesky hiring posts since the last run.
+### [◇ Software Engineer, Inference Profiling Tools @ Etched](https://bsky.app/profile/o11y-jobs.bsky.social/post/3n3t4g56eg32z) — o11y.jobs
+- 📍 **Location:** San Jose · 💰 $150k – $400k
+- 🕒 **Posted:** 2026-12-03
