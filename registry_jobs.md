@@ -1,508 +1,204 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-03 16:07 UTC*
+*Last updated: 2026-12-04 02:31 UTC*
 
-**126 new role(s)** since last run · 157 total in current registry shard
+**50 new role(s)** since last run · 50 total in current registry shard
 
-### [Data Scientist / Engineer (Healthcare Payment Integrity) ](https://job-boards.greenhouse.io/shifttechnology/jobs/5843676003) — Shift
-- 📍 **Location:** US - Remote
-- 🕒 **Posted:** 2026-11-19
+### [Member of Technical Staff, Core Infrastructure](https://jobs.ashbyhq.com/parallel/6b2d216d-b726-4970-80a1-d3cc735e3600) — Parallel Web Systems
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-20
 
-### [Enterprise Solution Engineer  - East ](https://job-boards.greenhouse.io/sigmacomputing/jobs/8109440003) — Sigma Computing
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-11-19
-
-### [Deep Learning Manipulation Engineer](https://job-boards.greenhouse.io/skildai-careers/jobs/4408092008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Full Stack Developer](https://job-boards.greenhouse.io/skildai-careers/jobs/4483871008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Machine Learning Engineer](https://job-boards.greenhouse.io/skildai-careers/jobs/4919028008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Machine Learning Engineer, Reinforcement Learning](https://job-boards.greenhouse.io/skildai-careers/jobs/4125333008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Research Engineer](https://job-boards.greenhouse.io/skildai-careers/jobs/4407015008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Research Engineer, Post-training & Deployment](https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Robotics Engineer, Deployment & Testing - San Mateo ](https://job-boards.greenhouse.io/skildai-careers/jobs/5162584008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Robotics Engineer, Manipulation](https://job-boards.greenhouse.io/skildai-careers/jobs/4136372008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Robotics Engineer, Teleoperation](https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Robotics Software Engineer](https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [ Software Engineer, AI Training and Infrastructure](https://job-boards.greenhouse.io/skildai-careers/jobs/4136356008) — Skild AI
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer II, AI Experience (Remote Eligible)](https://job-boards.greenhouse.io/smartsheet/jobs/8412232) — Smartsheet
-- 📍 **Location:**  -REMOTE, USA-
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer II - Full Stack (Remote Eligible)](https://job-boards.greenhouse.io/smartsheet/jobs/8097667) — Smartsheet
-- 📍 **Location:**  -REMOTE, USA-
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer I (Remote Eligible) ](https://job-boards.greenhouse.io/smartsheet/jobs/8347710) — Smartsheet
-- 📍 **Location:**  -REMOTE, USA-
-- 🕒 **Posted:** 2026-12-01
-
-### [Solutions Architect](https://job-boards.greenhouse.io/smartsheet/jobs/8178793) — Smartsheet
-- 📍 **Location:** -REMOTE, USA-
-- 🕒 **Posted:** 2026-12-01
-
-### [Forward Deployed Researcher - Data as a Service   ](https://job-boards.greenhouse.io/snorkelai/jobs/5811245004) — Snorkel AI
-- 📍 **Location:** New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)
+### [Early Career Software Engineer, Developer Experience](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) — Parallel Web Systems
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-25
 
-### [Data Scientist II - Decision Science](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6149266004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer in Test - Contractor](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232157004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer in Test Contractor (SDET Contractor)](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6015203004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer in Test II](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineer in Test II ](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145091004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer II DevEx](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6211665004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer II Platform Data Reliability ](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6151876004) — Sony Interactive Entertainment
-- 📍 **Location:** United States, San Mateo, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Application Software Engineer](https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
+### [Member of Technical Staff (AI Researcher)](https://jobs.ashbyhq.com/Perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764) — Perplexity AI
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-25
 
-### [Embedded Software Engineer, Laser Mesh Routing (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Forward Deployed Engineer](https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002) — SpaceX
-- 📍 **Location:** San Francisco, CA
+### [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b) — Perplexity AI
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-29
 
-### [Forward Deployed Engineer](https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002) — SpaceX
-- 📍 **Location:** New York City, NY
+### [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0) — Perplexity AI
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-29
 
-### [Forward Deployed Engineer - Public Sector](https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002) — SpaceX
-- 📍 **Location:** San Francisco, CA
+### [Member of Technical Staff (Software Engineer, Training Infrastructure)](https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188) — Perplexity AI
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-29
 
-### [Full Stack Engineer (Application Software)](https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
+### [Member of Technical Staff (Perplexity Frontier Research)](https://jobs.ashbyhq.com/Perplexity/849874fd-ccb4-4d7e-8551-29c5a418e2c7) — Perplexity AI
+- 📍 **Location:** New York City
 - 🕒 **Posted:** 2026-11-25
 
-### [Full Stack Engineer, Employee Experience ](https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Full Stack Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002) — SpaceX
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-11-30
-
-### [Mobile Android Engineer](https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002) — SpaceX
-- 📍 **Location:** New York City, NY
-- 🕒 **Posted:** 2026-11-30
-
-### [Mobile iOS Engineer](https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Site Reliability Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Site Reliability Engineer, Observability (Starlink)](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Site Reliability Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Ads Product ](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Ads Serving](https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, AI Infrastructure (Starshield)](https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Beam Planning (Starlink)   ](https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, CDN (Starlink)](https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, C++ (Starlink)](https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Data Engineering (X)](https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Evaluation Infrastructure](https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, High Performance Computing (Starlink)   ](https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Inference (AI Data Engineering)](https://boards.greenhouse.io/spacex/jobs/8717350002?gh_jid=8717350002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Infrastructure](https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, Kernels/CUDA (C++)](https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Linux Kernel](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Linux Kernel (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Low Latency Computing (Starlink)   ](https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Network (C++)](https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [ Software Engineer, Network Software & Services](https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Platform / Infrastructure (Starlink) ](https://boards.greenhouse.io/spacex/jobs/8632322002?gh_jid=8632322002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer (Platform Team)](https://boards.greenhouse.io/spacex/jobs/8940468002?gh_jid=8940468002) — SpaceX
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer (Platform Team)](https://boards.greenhouse.io/spacex/jobs/8940469002?gh_jid=8940469002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Safety](https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer (Starlink Enterprise)](https://boards.greenhouse.io/spacex/jobs/8927257002?gh_jid=8927257002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer (Starlink Mobile) ](https://boards.greenhouse.io/spacex/jobs/8567634002?gh_jid=8567634002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Starlink Network](https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Supercomputer Network (Starlink)](https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, Super Intelligence](https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Training/Inference (C++)](https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer, Wireless Validation (Starlink Mobile) ](https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer, X Core Product](https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Infrastructure Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Wi-Fi Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-25
-
-### [Wireless Software Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002) — SpaceX
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [DevOps Engineer ](https://job-boards.greenhouse.io/sphinxdefense/jobs/5277328008) — Sphinx Defense
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-11-30
-
-### [AI Infrastructure Solutions Architect supporting Nvidia](https://job-boards.greenhouse.io/sustainabletalent/jobs/4759290005) — Sustainable Talent
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-30
-
-### [CAD Infra Engineer](https://job-boards.greenhouse.io/tenstorrent/jobs/5307322007) — Tenstorrent
-- 📍 **Location:** Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States
-- 🕒 **Posted:** 2026-11-24
-
-### [Software Engineer, Acceleration Kernel Development](https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007) — Tenstorrent
-- 📍 **Location:** Santa Clara, California, United States; Toronto, Ontario, Canada
-- 🕒 **Posted:** 2026-11-24
-
-### [Forward Deployed Engineer, Applied AI](https://job-boards.greenhouse.io/togetherai/jobs/5302781007) — Together AI
+### [Member of Technical Staff (Software Engineer, SPACE - Sandbox Platform)](https://jobs.ashbyhq.com/Perplexity/9e738c21-f2ab-49d7-b545-b519bb2cf8ae) — Perplexity AI
 - 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-23
 
-### [Partner Solutions Architect](https://job-boards.greenhouse.io/togetherai/jobs/5305527007) — Together AI
-- 📍 **Location:** San Francisco
+### [Member of Technical Staff (Software Engineer, Privacy)](https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44) — Perplexity AI
+- 📍 **Location:** Remote (United States)
+- 🕒 **Posted:** 2026-12-03
+
+### [Technical Sourcer - Data Science/Machine Learning](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764) — Plaid
+- 📍 **Location:** Remote United States
+- 🕒 **Posted:** 2026-11-30
+
+### [Member of Technical Staff, Product Operations](https://jobs.ashbyhq.com/Profound/c889b8a2-f7a5-40c7-bc4e-9870cffb8691) — Profound
+- 📍 **Location:** New York, New York
 - 🕒 **Posted:** 2026-11-23
 
-### [Solutions Architect, East](https://job-boards.greenhouse.io/togetherai/jobs/5300712007) — Together AI
+### [Member of Technical Staff, iOS Design Engineer](https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e) — Profound
+- 📍 **Location:** New York, New York
+- 🕒 **Posted:** 2026-12-02
+
+### [Deployment Strategist](https://jobs.ashbyhq.com/Promise/fb838ccc-aae2-4b85-9da8-2a158366f2ec) — Promise
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-20
+
+### [Software Engineer (Implementation)](https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800) — Quanta
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Solutions Architect, Mid-Market](https://jobs.ashbyhq.com/Rogo/ceaff674-1fbc-4f4a-ba86-bc7153fb57be) — Rogo
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-11-19
+
+### [Software Engineer, New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) — Secureframe
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-11-23
+- 🕒 **Posted:** 2026-11-21
 
-### [Solutions Architect, West](https://job-boards.greenhouse.io/togetherai/jobs/4627491007) — Together AI
+### [Autonomy Software Engineer](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) — Skydio
+- 📍 **Location:** San Mateo, California, United States
+- 🕒 **Posted:** 2026-11-30
+
+### [Solutions Engineer, Federal – Department of State, Canada and Latin America](https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c) — Skydio
+- 📍 **Location:** US Remote
+- 🕒 **Posted:** 2026-11-25
+
+### [Solutions Engineer, Federal – U.S. Air Force](https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33) — Skydio
+- 📍 **Location:** US Remote
+- 🕒 **Posted:** 2026-11-25
+
+### [Solutions Engineer, Federal – U.S. Army](https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1) — Skydio
+- 📍 **Location:** US Remote
+- 🕒 **Posted:** 2026-11-30
+
+### [Solutions Engineer, Federal – U.S. Special Operations Command](https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e) — Skydio
+- 📍 **Location:** US Remote
+- 🕒 **Posted:** 2026-11-30
+
+### [Autonomy Software Engineer - Radar](https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f) — Skydio
+- 📍 **Location:** San Mateo, California, United States
+- 🕒 **Posted:** 2026-11-30
+
+### [AI Deployment Strategist ](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) — Snowflake
+- 📍 **Location:** US-CA-Menlo Park
+- 🕒 **Posted:** 2026-12-03
+
+### [RVP, Solution Engineering - Southwest](https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c) — Snowflake
+- 📍 **Location:** US-CA-Remote
+- 🕒 **Posted:** 2026-12-01
+
+### [Backend Engineer, Activation](https://jobs.ashbyhq.com/speak/48c5fa3d-d335-4efa-8b3b-2a0d5f30c70a) — Speak
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-25
+
+### [Infra & Platform Engineer](https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a) — Speak
 - 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-23
 
-### [Machine Learning Engineer, II - 3D Perception](https://job-boards.greenhouse.io/torcrobotics/jobs/8695202002) — Torc Robotics
-- 📍 **Location:** Remote, U.S, Ann Arbor, MI, Fort Worth, TX, Blacksburg, VA
-- 🕒 **Posted:** 2026-11-30
+### [Data Scientist, Growth](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb) — Superhuman
+- 📍 **Location:** Hub - San Francisco
+- 🕒 **Posted:** 2026-11-19
 
-### [ML Engineer, II - Perception](https://job-boards.greenhouse.io/torcrobotics/jobs/8651349002) — Torc Robotics
-- 📍 **Location:** Remote - US, Ann Arbor, MI 
-- 🕒 **Posted:** 2026-11-30
-
-### [Machine Learning Engineer 2](https://job-boards.greenhouse.io/twilio/jobs/8240487) — Twilio
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** 2026-12-03
-
-### [Machine Learning Engineer 4](https://job-boards.greenhouse.io/twilio/jobs/8405831) — Twilio
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** 2026-12-03
-
-### [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) — Twilio
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** 2026-12-03
-
-### [Software Engineer, (P2)](https://job-boards.greenhouse.io/twilio/jobs/8131089) — Twilio
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** 2026-12-03
-
-### [Software Engineer Platform Access L3](https://job-boards.greenhouse.io/twilio/jobs/8419044) — Twilio
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** 2026-12-03
-
-### [Data Scientist, Discovery & Recommendations](https://job-boards.greenhouse.io/twitch/jobs/8953490002) — Twitch
-- 📍 **Location:** San Francisco, CA
+### [Software Engineer, Real-Time Generalist](https://jobs.ashbyhq.com/swarmaero/0ab05da6-7a1b-4632-b08f-0ef663efb33f) — Swarm Aero
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-11-24
 
-### [Forward-Deployed Engineer ](https://job-boards.greenhouse.io/vercel/jobs/5752684004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City, Austin
-- 🕒 **Posted:** 2026-12-02
-
-### [Machine Learning Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/6208037004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Partner Solutions Engineer](https://job-boards.greenhouse.io/vercel/jobs/6201179004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Agent Auth](https://job-boards.greenhouse.io/vercel/jobs/6242246004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Agentic Infrastructure](https://job-boards.greenhouse.io/vercel/jobs/6199608004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, AI Gateway](https://job-boards.greenhouse.io/vercel/jobs/5798406004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Backend](https://job-boards.greenhouse.io/vercel/jobs/6195153004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, CDN](https://job-boards.greenhouse.io/vercel/jobs/5179639004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, CDN Content](https://job-boards.greenhouse.io/vercel/jobs/6105394004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Compute](https://job-boards.greenhouse.io/vercel/jobs/6240736004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, Connect ](https://job-boards.greenhouse.io/vercel/jobs/6242244004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer - Next.js](https://job-boards.greenhouse.io/vercel/jobs/6137958004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Platform ](https://job-boards.greenhouse.io/vercel/jobs/6195280004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Runtimes ](https://job-boards.greenhouse.io/vercel/jobs/6150691004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, Tasks](https://job-boards.greenhouse.io/vercel/jobs/6207796004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/5649459004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Software Engineer, Website](https://job-boards.greenhouse.io/vercel/jobs/5732855004) — Vercel
-- 📍 **Location:** Hybrid - New York City
-- 🕒 **Posted:** 2026-11-29
-
-### [Solutions Architect](https://job-boards.greenhouse.io/vercel/jobs/5806749004) — Vercel
-- 📍 **Location:** Hybrid - San Francisco, New York City, Austin
-- 🕒 **Posted:** 2026-12-02
-
-### [Associate Solutions Engineer, San Mateo](https://job-boards.greenhouse.io/verkada/jobs/4135277007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Backend Engineer - Connectivity](https://job-boards.greenhouse.io/verkada/jobs/5296748007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Backend Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5280545007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Channel Solutions Engineer](https://job-boards.greenhouse.io/verkada/jobs/5188795007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Embedded Software Engineer - Access Control](https://job-boards.greenhouse.io/verkada/jobs/5233102007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Embedded Software Engineer, Access Control](https://job-boards.greenhouse.io/verkada/jobs/5194716007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Embedded Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5298961007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-12-01
-
-### [Federal Solutions Engineer, West Coast](https://job-boards.greenhouse.io/verkada/jobs/5275655007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Full Stack Engineer, Business Systems](https://job-boards.greenhouse.io/verkada/jobs/5101666007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Software Engineer, Cloud Infrastructure](https://job-boards.greenhouse.io/verkada/jobs/5283655007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Software Engineer - Data Platform](https://job-boards.greenhouse.io/verkada/jobs/4129304007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Software Engineer - Imaging Systems](https://job-boards.greenhouse.io/verkada/jobs/4134234007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Software Engineer, Platform Infrastructure](https://job-boards.greenhouse.io/verkada/jobs/4759062007) — Verkada
-- 📍 **Location:** San Mateo, CA United States
-- 🕒 **Posted:** 2026-11-23
-
-### [Associate, Software Engineer](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) — Vestwell
-- 📍 **Location:** New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Engineer](https://job-boards.greenhouse.io/vestwell/jobs/8209319003) — Vestwell
-- 📍 **Location:** New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ
-- 🕒 **Posted:** 2026-11-25
-
-### [Software Development Engineer](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) — Zscaler
-- 📍 **Location:** Santa Clara, California, USA
-- 🕒 **Posted:** 2026-12-02
-
-### [DevOps & Atlassian Engineer](https://jobs.lever.co/agile-defense/bddc710c-bba9-46ea-804b-91718d58f753) — Agile Defense
+### [Software Engineer, Autonomy ](https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa) — Swarm Aero
 - 📍 **Location:** Remote
 - 🕒 **Posted:** 2026-11-24
 
-### [Forward Deployed AI Architect (Claude, AWS)](https://jobs.lever.co/provectus/677db76d-61c4-4d18-a8cc-6a2f80c3997d) — Provectus
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-11-30
+### [Forward Deployed Engineer II](https://jobs.ashbyhq.com/swarmaero/60050a43-819f-41fd-a02b-a652d7461dce) — Swarm Aero
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-11-24
 
-### [Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08) — Zoox
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-02
+### [Software Engineer, Real-Time Systems (Early Career)](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e) — Swarm Aero
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-24
+
+### [Data Scientist II, Business Analytics](https://jobs.ashbyhq.com/thumbtack/29ebb16a-538a-45f3-ba5c-a89c751b5be5) — Thumbtack
+- 📍 **Location:** Remote, United States
+- 🕒 **Posted:** 2026-12-03
+
+### [Full-Stack Engineer, AI Platform](https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae) — Thumbtack
+- 📍 **Location:** Remote, United States
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Forward Deployed](https://jobs.ashbyhq.com/titan-msp/e1e6ea7c-aadb-4e08-9f5b-f2739f52ed5c) — Titan
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-11-23
+
+### [Member of Technical Staff, Platform](https://jobs.ashbyhq.com/titan-msp/a973f788-8bd2-44e0-bfb7-c7775ed89c51) — Titan
+- 📍 **Location:** New York City
+- 🕒 **Posted:** 2026-11-23
+
+### [Infrastructure Engineer](https://jobs.ashbyhq.com/triumph-arcade/1f08553b-3e9b-4c31-afa0-960edf7e5d4c) — Triumph
+- 📍 **Location:** San Francisco HQ
+- 🕒 **Posted:** 2026-11-25
+
+### [Member of Technical Staff, Product](https://jobs.ashbyhq.com/XDOF/666195c9-3775-45bd-8f92-725ef2d2cad9) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Humanoid Engineer](https://jobs.ashbyhq.com/XDOF/313b9f27-74c1-4c71-844f-4dadecdc6082) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Vision / Language Engineer](https://jobs.ashbyhq.com/XDOF/1e7de4e3-094f-4267-876d-2ccb8b2246eb) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Robotics Data](https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Perception](https://jobs.ashbyhq.com/XDOF/e3c4b9ed-94ca-40b1-a432-d8eda69949af) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Software Generalist](https://jobs.ashbyhq.com/XDOF/4d9ed8f5-1c0a-4595-a5db-c93a27a28a7f) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Robotics Control (Whole Body Control)](https://jobs.ashbyhq.com/XDOF/d5a4d112-7706-4ef3-8e92-b0c38c3302c2) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Robotics System Integration](https://jobs.ashbyhq.com/XDOF/7d4bc745-b82f-4f49-8550-c9c07367c799) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Robotics Infrastructure](https://jobs.ashbyhq.com/XDOF/172822f8-ad37-49f4-93b3-59eb5dfb45d9) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Vision/Language Research](https://jobs.ashbyhq.com/XDOF/f0bd8c25-6e7c-4977-ba03-99340f9b742f) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, Embodied Capabilities](https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-03
+
+### [Member of Technical Staff, RL Training & Environments](https://jobs.ashbyhq.com/XDOF/b3a70bea-80f6-4cb8-8cb5-23566a4a7d34) — xdof
+- 📍 **Location:** San Mateo On-site
+- 🕒 **Posted:** 2026-12-01
+
+### [AI Forward Deployed Engineer - Applied AI](https://jobs.ashbyhq.com/zip/d212845e-9668-4a01-a30d-0d24c5a4f2b2) — Zip
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-24
+
+### [AI Forward Deployed Engineer - Procurement](https://jobs.ashbyhq.com/zip/c5fba54c-37ee-4172-987d-7ff6bbd51d94) — Zip
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-24
