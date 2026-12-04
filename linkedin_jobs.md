@@ -1,64 +1,40 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-04 04:17 UTC*
+*Last updated: 2026-12-04 09:16 UTC*
 
-**15 new role(s)** since last run · 15 total in last 1h
+**9 new role(s)** since last run · 9 total in last 1h
 
-### [Software Engineer - Context and Semantics (AI)](https://www.linkedin.com/jobs/view/4495776307/) — Workday
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-03
+### [Research Data Scientist, Ads Insights](https://www.linkedin.com/jobs/view/4497504442/) — Google
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498294049/) — Eve
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-12-03
+### [Customer Engineer, Startups, Google Cloud](https://www.linkedin.com/jobs/view/4497503514/) — Google
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Software Engineering MTS](https://www.linkedin.com/jobs/view/4498275755/) — Salesforce
+### [Forward Deployed SRE (SRE-FDE)](https://www.linkedin.com/jobs/view/4498500899/) — TrueFoundry
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4497371987/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
+### [Federal Enterprise Solution Architect](https://www.linkedin.com/jobs/view/4490378932/) — Collibra
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Software Engineer - Python/Typescript](https://www.linkedin.com/jobs/view/4497376772/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Cloud Infrastructure](https://www.linkedin.com/jobs/view/4463048916/) — DoorDash
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Software Engineer](https://www.linkedin.com/jobs/view/4497371872/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer II](https://www.linkedin.com/jobs/view/4497514086/) — Xtalks
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4497382397/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
+### [R&D Software Engineer](https://www.linkedin.com/jobs/view/4468944529/) — Keysight Technologies
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4497376656/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Storage - Distributed Caching](https://www.linkedin.com/jobs/view/4463497820/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Remote Software Developer](https://www.linkedin.com/jobs/view/4497368946/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4497373820/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4497389133/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4497379601/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4497376655/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4497379559/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-03
-
-### [Junior Product Owner or Product Analyst or Business Analyst for GenAI platform](https://www.linkedin.com/jobs/view/4495783061/) — SANS Consulting
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Robotics Infrastructure - Autonomy & Robotics, DoorDash Air](https://www.linkedin.com/jobs/view/4434584220/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-04
