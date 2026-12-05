@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-05 22:17 UTC*
+*Last updated: 2026-12-05 23:17 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Applied Scientist II, Amazon Customer Service](https://www.linkedin.com/jobs/view/4496185121/) — Amazon Science
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-05
