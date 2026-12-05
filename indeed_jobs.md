@@ -1,126 +1,82 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-04 22:43 UTC*
+*Last updated: 2026-12-05 04:42 UTC*
 
-**25 new role(s)** since last run · 40 total in last 24h
+**16 new role(s)** since last run · 45 total in last 24h
 
-### [Applied Scientist II, Amazon Customer Service](https://www.indeed.com/viewjob?jk=21711f278c0f3fe8) — Amazon.com
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $143k–$222k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Machine Learning Research Scientist (MLRS) - AI for Chemistry](https://www.indeed.com/viewjob?jk=6f4e97aa9135313d) — Achira
+### [Machine Learning Research Engineer (MLRE) — Data](https://www.indeed.com/viewjob?jk=33f22d7b622fc8ec) — Achira
 - 📍 **Location:** San Francisco, CA, USA
 - 💰 **Salary:** $175k–$375k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Forward Deployed Solution Engineer – Applied AI FDE](https://www.indeed.com/viewjob?jk=9a449b1225f4b511) — ServiceNow
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $201k–$352k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer III, Infrastructure, Google Cloud Networking](https://www.indeed.com/viewjob?jk=682577d84914b09f) — Google
+### [Solutions Engineer, Chrome Scaled Solutions, gUP Chrome and Web Ecosystem, gTech](https://www.indeed.com/viewjob?jk=279c545ce8a7d5c6) — Google
 - 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $147k–$210k/yr
+- 💰 **Salary:** $127k–$182k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Applied Scientist, Alexa For Shopping](https://www.indeed.com/viewjob?jk=3f7af33265b64b43) — Amazon.com
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $143k–$222k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer AV HIL Platform and Services (Early Career)](https://www.indeed.com/viewjob?jk=9acb3672edc6af50) — General Motors (GM)
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $119k–$151k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer - Health & Benefits](https://www.indeed.com/viewjob?jk=4a270739b2481144) — WTW
-- 📍 **Location:** San Francisco, CA, USA
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Development Engineer, Agentic WorkSpaces](https://www.indeed.com/viewjob?jk=57b0048ca90df6a1) — Amazon.com
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $144k–$194k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Development Engineer](https://www.indeed.com/viewjob?jk=4c4cf0d472e9b08a) — Intuitive (Intuitive Surgical)
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $135k–$228k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Development Engineer, AWS Neuron Graph Compiler](https://www.indeed.com/viewjob?jk=0bdaa77d143840f0) — Amazon.com
-- 📍 **Location:** Cupertino, CA, USA
-- 💰 **Salary:** $148k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Embedded Software Engineer, Vision Products Software](https://www.indeed.com/viewjob?jk=e649d0d33e24a15b) — Apple
-- 📍 **Location:** Sunnyvale, CA, USA
-- 🕒 **Posted:** 2026-12-04
-
-### [Site Reliability Engineer, San Francisco OR San Jose, CA, Hybrid](https://www.indeed.com/viewjob?jk=b85d9b1717a9dbd3) — Cisco
+### [FPGA Routing Software Engineer](https://www.indeed.com/viewjob?jk=ad41d0be11671f2c) — AMD
 - 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $138k–$256k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Salesforce Consultant and Solution Architect](https://www.indeed.com/viewjob?jk=cfd966412c238384) — Crowe
+### [AI Research Scientist, Reinforcement Learning (LLM) and Post-Training](https://www.indeed.com/viewjob?jk=e37fd73cb4fda510) — AMD
+- 📍 **Location:** Santa Clara, CA, USA
+- 🕒 **Posted:** 2026-12-04
+
+### [Software Engineer in Test](https://www.indeed.com/viewjob?jk=74b3b804129959eb) — Intuitive (Intuitive Surgical)
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $160k–$271k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Data Scientist, Experimentation Partnerships](https://www.indeed.com/viewjob?jk=6396f5c72ba2acd1) — OpenAI
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $103k–$211k/yr
+- 💰 **Salary:** $401k–$445k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Software Engineer III, Infrastructure, Google Cloud Networking](https://www.indeed.com/viewjob?jk=77dd376588412dd2) — Google
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $147k–$210k/yr
+### [Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)](https://www.indeed.com/viewjob?jk=9c6b6132572f5f85) — Applied Materials
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $104k–$143k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Machine Learning Research Scientist (MLRS) - AI for Chemistry](https://www.indeed.com/viewjob?jk=5388067df38cd17b) — Achira
+### [Full Stack Software Engineer - Enterprise](https://www.indeed.com/viewjob?jk=82e807dc94465671) — Substack
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $140k–$260k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Software Engineer, Safety Data Flywheel](https://www.indeed.com/viewjob?jk=c4b87def849fa9e4) — OpenAI
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $293k–$385k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Software Engineer, Gap Year](https://www.indeed.com/viewjob?jk=8e394e4a5e1b09ac) — Netic
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $145k–$330k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Controls & Edge Software Engineer (PLC + Python/C++)](https://www.indeed.com/viewjob?jk=079d6b8a79e18a2e) — Jupiter Volta Inc.
+- 📍 **Location:** Berkeley, CA, USA
+- 💰 **Salary:** $128k–$135k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Bioinformatics Programmer III](https://www.indeed.com/viewjob?jk=8f403764eda768f1) — University of California - San Francisco
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $106k–$228k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Forward Deployed Engineer (FDE), Legal-SF](https://www.indeed.com/viewjob?jk=24ca87ee5cd060d9) — OpenAI
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $185k–$300k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Bioinformatics Programmer III](https://www.indeed.com/viewjob?jk=02c99ebfe26fb4cd) — University of California - San Francisco
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $106k–$228k/yr
+- 🕒 **Posted:** 2026-12-04
+
+### [Machine Learning Research Engineer (MLRE) — Data](https://www.indeed.com/viewjob?jk=1de3a648bab4eef2) — Achira
 - 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $175k–$375k/yr
 - 🕒 **Posted:** 2026-12-04
 
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=cfc24ff32a6a8aa5) — Morgan Stanley
+### [Solutions Engineer, Chrome Scaled Solutions, gUP Chrome and Web Ecosystem, gTech](https://www.indeed.com/viewjob?jk=bfca63d456e08b31) — Google
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $120k–$170k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [AI Software Engineer](https://www.indeed.com/viewjob?jk=e255a400f050df1c) — EPAM Systems
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $140k–$180k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer 1](https://www.indeed.com/viewjob?jk=56e557b529eb81ef) — Comcast
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $92k–$137k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer III, Infrastructure, Search](https://www.indeed.com/viewjob?jk=e9df0f03425d14d8) — Google
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $147k–$210k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Specialist Platform Engineer - Middleware, Cloud & Automation](https://www.indeed.com/viewjob?jk=36d045df69e498bd) — Metropolitan Transportation Authority
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $114k–$134k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Hiring: Java Full Stack Developer (Fixed Income / Capital Markets) | NYC, NY – 5 Days Onsite | 12+ Months | W2/C2C](https://www.indeed.com/viewjob?jk=3bdc3b381d398124) — Tms Llc
-- 📍 **Location:** New York, NY, USA
-- 🕒 **Posted:** 2026-12-04
-
-### [Specialist, DevOps Software Engineer - Tools Administration](https://www.indeed.com/viewjob?jk=3eb946939e3ecf40) — L3Harris
-- 📍 **Location:** Clifton, NJ, USA
-- 💰 **Salary:** $79k–$147k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Site Reliability Engineer](https://www.indeed.com/viewjob?jk=59976d82fba611be) — QUANT
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $95k–$130k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Salesforce Trade Promotion Management Solution Architect](https://www.indeed.com/viewjob?jk=a3090f291916160e) — PwC
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $99k–$232k/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Salesforce Consultant and Solution Architect](https://www.indeed.com/viewjob?jk=0d011879c59c1c76) — Crowe
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $103k–$211k/yr
+- 💰 **Salary:** $127k–$182k/yr
 - 🕒 **Posted:** 2026-12-04
