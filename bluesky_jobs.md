@@ -1,8 +1,16 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-05 12:35 UTC*
+*Last updated: 2026-12-05 22:27 UTC*
 
-**1 new role(s)** since last run · 2 total in recent Bluesky hiring posts
+**3 new role(s)** since last run · 4 total in recent Bluesky hiring posts
 
-### [Data Scientist, Experimentation Partnerships](https://bsky.app/profile/giveinterview.bsky.social/post/3n3uyrrs7gd2v) — giveinterview.com
-- 📍 **Location:** Data Scientist, Experimentation Partnerships · San Francisco · work arrangement not stated
-- 🕒 **Posted:** 2026-12-04
+### [Simulation Software Engineer](https://bsky.app/profile/remote-work-app.bsky.social/post/3n3wj3r4meu2e) — Basetwo
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-05
+
+### [Simulation Software Engineer](https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3wgmmafvw25) — Basetwo
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-05
+
+### [Software Engineer, Expansion (all levels)](https://bsky.app/profile/remotestake.com/post/3n3weqa2ky42j) — Render
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2026-12-05
