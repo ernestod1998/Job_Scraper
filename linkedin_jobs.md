@@ -1,66 +1,57 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-05 16:17 UTC*
+*Last updated: 2026-12-05 17:18 UTC*
 
-**15 new role(s)** since last run · 15 total in last 1h
+**13 new role(s)** since last run · 23 total in last 1h
 
-### [Forward Deployed Engineer (Alluvial)](https://www.linkedin.com/jobs/view/4491009583/) — Jacobs
+### [Software Engineer, Seller Growth](https://www.linkedin.com/jobs/view/4455483544/) — Whatnot
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-05
 
-### [Forward Deployed Engineer (Alluvial)](https://www.linkedin.com/jobs/view/4491002884/) — Jacobs
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $90,000.00/yr - $120,000.00/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Applied Scientist, Fauna](https://www.linkedin.com/jobs/view/4483115814/) — Amazon
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Development Engineer, AWS](https://www.linkedin.com/jobs/view/4491081187/) — Amazon Web Services (AWS)
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Engineer (Ray Data)](https://www.linkedin.com/jobs/view/4454132401/) — Anyscale
+### [Software Engineer, AI Gateway](https://www.linkedin.com/jobs/view/4489614680/) — Vercel
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-05
 
-### [Software Development Engineer II, AWS WorkSpaces, AWS WorkSpaces Control Plane Backend](https://www.linkedin.com/jobs/view/4464921447/) — Amazon Web Services (AWS)
+### [Data Scientist](https://www.linkedin.com/jobs/view/4465804511/) — Structure Therapeutics
+- 📍 **Location:** South San Francisco, CA
+- 💰 **Salary:** $148,000.00/yr - $182,000.00/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Data Scientist, Algorithms - Pricing - Rider Engagement](https://www.linkedin.com/jobs/view/4482742243/) — Lyft
+- 📍 **Location:** San Francisco County, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Backend Software Engineer (Cloud API & Microservices development)](https://www.linkedin.com/jobs/view/4461127871/) — NetApp
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Software Engineer, Atlas Distributed Systems](https://www.linkedin.com/jobs/view/4456408344/) — Rubrik
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Software Engineer, New Grad - Infrastructure](https://www.linkedin.com/jobs/view/4434149314/) — Palantir Technologies
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4465620415/) — Nash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Full-Stack Engineer](https://www.linkedin.com/jobs/view/4474365608/) — ElevenLabs
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
+
+### [Solution Architect, Data Solutions Architect](https://www.linkedin.com/jobs/view/4472332553/) — RSM US LLP
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
+
+### [Forward Deployed Banker (AI Strategist)](https://www.linkedin.com/jobs/view/4416697787/) — Hebbia
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
+
+### [Forward Deployed Investor](https://www.linkedin.com/jobs/view/4454774907/) — 9fin
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-05
+
+### [Software Engineer (Integrated System Test, Sunnyvale)](https://www.linkedin.com/jobs/view/4463427317/) — Teradyne
 - 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Development Engineer, Intent Driven Network](https://www.linkedin.com/jobs/view/4465376217/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Engineer, Full-Stack - Growth Platform](https://www.linkedin.com/jobs/view/4488974987/) — Superhuman
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $171,000.00/yr - $240,000.00/yr
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Engineer, Mobile Core (Android)](https://www.linkedin.com/jobs/view/4474521820/) — Notion
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Development Engineer II, Drift Defender](https://www.linkedin.com/jobs/view/4490776160/) — Amazon Web Services (AWS)
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Engineer, Product Platform](https://www.linkedin.com/jobs/view/4317483397/) — Cape
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Engineer, New Grad - Production Infrastructure](https://www.linkedin.com/jobs/view/4434145450/) — Palantir Technologies
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4491054673/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Development Engineer, AWS](https://www.linkedin.com/jobs/view/4491068798/) — Amazon Web Services (AWS)
-- 📍 **Location:** Cupertino, CA
-- 🕒 **Posted:** 2026-12-05
-
-### [Software Development Engineer, AWS](https://www.linkedin.com/jobs/view/4482747169/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-05
