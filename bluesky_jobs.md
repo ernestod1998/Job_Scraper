@@ -1,16 +1,16 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-05 22:27 UTC*
+*Last updated: 2026-12-06 12:35 UTC*
 
-**3 new role(s)** since last run · 4 total in recent Bluesky hiring posts
+**3 new role(s)** since last run · 7 total in recent Bluesky hiring posts
 
-### [Simulation Software Engineer](https://bsky.app/profile/remote-work-app.bsky.social/post/3n3wj3r4meu2e) — Basetwo
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-12-05
+### [Software Engineer, Quality & Automation @ Fieldguide](https://bsky.app/profile/asyncjobs.bsky.social/post/3n3yn54h3js2k) — asyncjobs.bsky.social
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2026-12-06
 
-### [Simulation Software Engineer](https://bsky.app/profile/remoteitjobs.bsky.social/post/3n3wgmmafvw25) — Basetwo
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-12-05
+### [Software Engineer (Fullstack/Backend) @ hims & hers](https://bsky.app/profile/asyncjobs.bsky.social/post/3n3yi47iaiv2b) — asyncjobs.bsky.social
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2026-12-06
 
-### [Software Engineer, Expansion (all levels)](https://bsky.app/profile/remotestake.com/post/3n3weqa2ky42j) — Render
+### [Research Engineer - Distributed Training @ Prime Intellect](https://bsky.app/profile/asyncjobs.bsky.social/post/3n3xevm5c3w26) — asyncjobs.bsky.social
 - 📍 **Location:** Remote (US)
 - 🕒 **Posted:** 2026-12-05
