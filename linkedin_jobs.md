@@ -1,8 +1,6 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-06 20:17 UTC*
+*Last updated: 2026-12-06 21:17 UTC*
 
-**1 new role(s)** since last run · 4 total in last 1h
+**0 new role(s)** since last run · 1 total in last 1h
 
-### [Software Engineer — AI Evaluation & Automation, 37928969](https://www.linkedin.com/jobs/view/4493101461/) — Cypress HCM
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-06
+No new roles since the last run.
