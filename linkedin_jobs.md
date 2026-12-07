@@ -1,60 +1,42 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-07 04:17 UTC*
+*Last updated: 2026-12-07 16:17 UTC*
 
-**14 new role(s)** since last run · 23 total in last 1h
+**9 new role(s)** since last run · 9 total in last 1h
 
-### [Software Engineer -  RL Engineer](https://www.linkedin.com/jobs/view/4498049472/) — Digital Waffle
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4496483375/) — Digital Waffle
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
+- 💰 **Salary:** $235,000.00/yr - $400,000.00/yr
+- 🕒 **Posted:** 2026-12-07
 
-### [Remote Software Engineer](https://www.linkedin.com/jobs/view/4498038838/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
+### [Machine learning engineer II, AWS Inference Optimization](https://www.linkedin.com/jobs/view/4483350619/) — Amazon Web Services (AWS)
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-07
 
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4498037873/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4498059072/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Remote Software Developer](https://www.linkedin.com/jobs/view/4498036967/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4498046661/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4498047633/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4492552690/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Forward Deployed Engineer, AI Solutions](https://www.linkedin.com/jobs/view/4499214625/) — Nitra
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-06
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4498060141/) — Haystack
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Software Engineer, Infrastructure (4+ yrs) at Blockit, San Francisco: Sequoia-Backed AI Agent With All-Inbound Growth](https://www.linkedin.com/jobs/view/4498050412/) — Harper
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-06
-
-### [Software Engineer, Infrastructure](https://www.linkedin.com/jobs/view/4485611586/) — Niantic Spatial, Inc.
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-06
-
-### [Mobile Engineer](https://www.linkedin.com/jobs/view/4498057288/) — Haystack
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-06
-
-### [Java Full Stack Developer](https://www.linkedin.com/jobs/view/4498998901/) — MeeBoss
+### [Generative AI / RAG Model Developer– Model Risk Management (MRM) in Charlotte, NC or Jersey City, NJ (Onsite) :: Fulltime Role :: No CPT/ OPTs Please](https://www.linkedin.com/jobs/view/4496485232/) — Vaspire Technologies Inc.
 - 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-06
+- 🕒 **Posted:** 2026-12-07
+
+### [Forward Deployed AI Engineer, Backend - New York](https://www.linkedin.com/jobs/view/4463905834/) — Draftwise
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Development Engineer, Agentic AI, Velocity Labs](https://www.linkedin.com/jobs/view/4489754647/) — Amazon Web Services (AWS)
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4495988350/) — Elite Hedge Fund
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4481121595/) — Mirage
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $175,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Forward Deployed Researcher](https://www.linkedin.com/jobs/view/4490659794/) — Prolific
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4496486224/) — Digital Waffle
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-07
