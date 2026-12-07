@@ -1,42 +1,77 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-07 16:17 UTC*
+*Last updated: 2026-12-07 17:18 UTC*
 
-**9 new role(s)** since last run · 9 total in last 1h
+**18 new role(s)** since last run · 21 total in last 1h
 
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4496483375/) — Digital Waffle
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $235,000.00/yr - $400,000.00/yr
+### [Applied AI Backend Engineer | LLM Agents + Backend Services | Hybrid (NYC)](https://www.linkedin.com/jobs/view/4496492010/) — Coda Search│Staffing
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $170,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Machine learning engineer II, AWS Inference Optimization](https://www.linkedin.com/jobs/view/4483350619/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
+### [Early Professional, Data Science](https://www.linkedin.com/jobs/view/4498601153/) — WSP in the U.S.
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Generative AI / RAG Model Developer– Model Risk Management (MRM) in Charlotte, NC or Jersey City, NJ (Onsite) :: Fulltime Role :: No CPT/ OPTs Please](https://www.linkedin.com/jobs/view/4496485232/) — Vaspire Technologies Inc.
+### [Research Engineer, Live Experiment Analysis](https://www.linkedin.com/jobs/view/4498612011/) — Google
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Product Engineer, Finetuning](https://www.linkedin.com/jobs/view/4498491400/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Experienced Professional, Data Science](https://www.linkedin.com/jobs/view/4498482930/) — WSP in the U.S.
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Product Engineer, Finetuning](https://www.linkedin.com/jobs/view/4498497199/) — Anthropic
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Databricks platform engineer with Terraform and Azure Cloud - no corps- w2 only](https://www.linkedin.com/jobs/view/4499279651/) — Yoh, A Day & Zimmermann Company
 - 📍 **Location:** Jersey City, NJ
 - 🕒 **Posted:** 2026-12-07
 
-### [Forward Deployed AI Engineer, Backend - New York](https://www.linkedin.com/jobs/view/4463905834/) — Draftwise
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4499278625/) — NBCUniversal
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Development Engineer, Agentic AI, Velocity Labs](https://www.linkedin.com/jobs/view/4489754647/) — Amazon Web Services (AWS)
+### [Software Engineer, Android, Level 4](https://www.linkedin.com/jobs/view/4475062129/) — Snap Inc.
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Full-Stack Engineer (SF)](https://www.linkedin.com/jobs/view/4499289110/) — General Medicine
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Product Engineer](https://www.linkedin.com/jobs/view/4499283732/) — Career Movement
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Member of Technical Staff, Accelerator Runtime](https://www.linkedin.com/jobs/view/4496481984/) — Unconventional AI
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Java Software Engineer](https://www.linkedin.com/jobs/view/4498488905/) — Pyramid Technology Solutions
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4495988350/) — Elite Hedge Fund
-- 📍 **Location:** New York, NY
+### [Software Engineer](https://www.linkedin.com/jobs/view/4496494299/) — Cleartech Recruiting
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4481121595/) — Mirage
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $175,000.00/yr - $300,000.00/yr
+### [Network DevOps Engineer](https://www.linkedin.com/jobs/view/4477318684/) — Horizontal Talent
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Forward Deployed Researcher](https://www.linkedin.com/jobs/view/4490659794/) — Prolific
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4496486224/) — Digital Waffle
+### [Software Engineering Technical Leader - Wireless, Hybrid, San Francisco, CA](https://www.linkedin.com/jobs/view/4496490186/) — Cisco
 - 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, IT Risk Management](https://www.linkedin.com/jobs/view/4499297068/) — Cisco
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4493413167/) — Scout Global
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-07
