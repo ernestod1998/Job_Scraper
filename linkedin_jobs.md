@@ -1,59 +1,40 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-07 20:18 UTC*
+*Last updated: 2026-12-07 21:17 UTC*
 
-**13 new role(s)** since last run · 13 total in last 1h
+**8 new role(s)** since last run · 16 total in last 1h
 
-### [Robotics Perception Engineer](https://www.linkedin.com/jobs/view/4499421316/) — Raydar
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Machine Learning Engineers](https://www.linkedin.com/jobs/view/4496813316/) — ECLARO
-- 📍 **Location:** Los Altos, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Development Engineer, ML Symphony, ML-Symphony](https://www.linkedin.com/jobs/view/4499412388/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer – Fixed Income Quantitative Systems & AI](https://www.linkedin.com/jobs/view/4498803441/) — Analytic Recruiting Inc.
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4499428461/) — talentpluto
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499423257/) — Raydar
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $160,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer, Infrastructure, Retail Ads](https://www.linkedin.com/jobs/view/4498623909/) — Google
+### [Computer Vision / Machine Learning Software Engineer](https://www.linkedin.com/jobs/view/4498641281/) — Corvus Robotics
 - 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4499422244/) — Replit
-- 📍 **Location:** Foster City, CA
+### [Technical Architect- Forward Deployed Engineering](https://www.linkedin.com/jobs/view/4498634811/) — DynPro Inc.
+- 📍 **Location:** Pleasanton, CA
+- 💰 **Salary:** $160,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [AWS Cloud Engineer](https://www.linkedin.com/jobs/view/4498625703/) — Smart IT Frame LLC
-- 📍 **Location:** New York City Metropolitan Area
+### [Biostatistician](https://www.linkedin.com/jobs/view/4498644110/) — Radiant Systems Inc
+- 📍 **Location:** Parsippany, NJ
+- 💰 **Salary:** $80.00/hr - $90.00/hr
 - 🕒 **Posted:** 2026-12-07
 
-### [Embedded Software Development Engineer II, AWS Hardware Engineering Services](https://www.linkedin.com/jobs/view/4499411496/) — Amazon Web Services (AWS)
-- 📍 **Location:** Cupertino, CA
+### [Software Engineer](https://www.linkedin.com/jobs/view/4499428494/) — talentpluto
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $165,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Full Stack Developer](https://www.linkedin.com/jobs/view/4496801539/) — Triunity Software, Inc.
-- 📍 **Location:** New York, NY
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4499436215/) — talentpluto
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $165,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer III, Workforce Automation - Hybrid (Remote Considered) - 26-132](https://www.linkedin.com/jobs/view/4491425766/) — Hill Physicians Medical Group
-- 📍 **Location:** San Ramon, CA
+### [MTS - Platform Engineer](https://www.linkedin.com/jobs/view/4499434265/) — Ironsite
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [AI Deployment Strategist](https://www.linkedin.com/jobs/view/4496464965/) — Storm2
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $180,000.00/yr - $190,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4499427068/) — Raydar
-- 📍 **Location:** New York, NY
+### [Forward Deployed Software Engineer - SF](https://www.linkedin.com/jobs/view/4499432476/) — Deployed Lab
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
