@@ -1,80 +1,60 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-08 00:18 UTC*
+*Last updated: 2026-12-08 01:17 UTC*
 
-**19 new role(s)** since last run · 29 total in last 1h
+**13 new role(s)** since last run · 30 total in last 1h
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499479217/) — Tamarind Bio
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498663640/) — Fluidstack
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4496828279/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
+### [Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting](https://www.linkedin.com/jobs/view/4499482237/) — Amazon
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Applied AI - Software Engineer - EQST](https://www.linkedin.com/jobs/view/4498672081/) — Millennium
-- 📍 **Location:** New York, NY
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498678138/) — Skai
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Cloud Software Developer](https://www.linkedin.com/jobs/view/4499222293/) — Hewlett Packard Enterprise
+### [Full Stack Software Engineer, Evaluation Tools](https://www.linkedin.com/jobs/view/4499470614/) — Wayve
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Cloud Engineer Graduate](https://www.linkedin.com/jobs/view/4499468425/) — Hewlett Packard Enterprise
-- 📍 **Location:** Sunnyvale, CA
+### [Member of Technical Staff (Software Engineer, Voice Products)](https://www.linkedin.com/jobs/view/4498674185/) — Perplexity
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
 - 🕒 **Posted:** 2026-12-07
 
-### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487966243/) — Slalom
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487963318/) — Slalom
+### [Forward Deployed Strategist: AI Workflow Discovery, Enterprise Account Ownership & Hands-On SQL | San Francisco (Hybrid) | Up to $200K + Equity](https://www.linkedin.com/jobs/view/4498660903/) — Big Wave Digital - USA
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487957506/) — Slalom
+### [Software Engineer, Data Infrastructure](https://www.linkedin.com/jobs/view/4498656992/) — BehaviorAI
+- 📍 **Location:** Brooklyn, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498663642/) — Fluidstack
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $224,000.00/yr - $344,000.00/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498656953/) — BehaviorAI
+- 📍 **Location:** Brooklyn, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer - Cortex Tools](https://www.linkedin.com/jobs/view/4499406764/) — Snowflake
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $160,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4498653982/) — Harvey Nash
+- 📍 **Location:** Fremont, CA
+- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-07
+
+### [Forward Deployed Software Engineering - Experienced Associate](https://www.linkedin.com/jobs/view/4499484071/) — PwC
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Data Scientist II](https://www.linkedin.com/jobs/view/4499451860/) — Early Warning
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499449819/) — Cisco
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer, AV Data Collection - Early Career](https://www.linkedin.com/jobs/view/4499461476/) — General Motors
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Data Scientist II](https://www.linkedin.com/jobs/view/4499467207/) — Early Warning
+### [Cloud Solution Architect](https://www.linkedin.com/jobs/view/4497729865/) — Capgemini
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Forward Deployed Engineer, AI Labs](https://www.linkedin.com/jobs/view/4454924091/) — Via
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-07
-
-### [Product Engineer](https://www.linkedin.com/jobs/view/4496811956/) — Pilot
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer II, Backend - HR Product](https://www.linkedin.com/jobs/view/4499464110/) — Rippling
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499448891/) — Venmo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer - Android](https://www.linkedin.com/jobs/view/4499443929/) — Venmo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Platform Engineer](https://www.linkedin.com/jobs/view/4496825374/) — Pilot
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4496830254/) — Elantis
-- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-07
