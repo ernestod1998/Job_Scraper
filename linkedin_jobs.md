@@ -1,16 +1,12 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-08 02:17 UTC*
+*Last updated: 2026-12-08 03:23 UTC*
 
-**3 new role(s)** since last run · 13 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-### [Applied Scientist, Navigation, Fauna](https://www.linkedin.com/jobs/view/4499481308/) — Amazon
-- 📍 **Location:** New York, NY
+### [Machine Learning Engineer II](https://www.linkedin.com/jobs/view/4498684223/) — Tinder
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-07
 
-### [Applied Scientist, Navigation, Fauna](https://www.linkedin.com/jobs/view/4499469842/) — Amazon
+### [Forward Deployed Engineer, AI](https://www.linkedin.com/jobs/view/4478925886/) — ClarityPay
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [GPU System Software Engineer](https://www.linkedin.com/jobs/view/4498678324/) — Google
-- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-07
