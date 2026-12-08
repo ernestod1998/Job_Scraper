@@ -1,122 +1,80 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-07 23:18 UTC*
+*Last updated: 2026-12-08 00:18 UTC*
 
-**28 new role(s)** since last run · 43 total in last 1h
+**19 new role(s)** since last run · 29 total in last 1h
 
-### [Research Engineer, Visual Safety](https://www.linkedin.com/jobs/view/4498663166/) — Anthropic
+### [Software Engineer](https://www.linkedin.com/jobs/view/4499479217/) — Tamarind Bio
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4496828279/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Applied AI - Software Engineer - EQST](https://www.linkedin.com/jobs/view/4498672081/) — Millennium
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Cloud Software Developer](https://www.linkedin.com/jobs/view/4499222293/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Cloud Engineer Graduate](https://www.linkedin.com/jobs/view/4499468425/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487966243/) — Slalom
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-07
+
+### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487963318/) — Slalom
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Salesforce Life Sciences CRM Solution Architect](https://www.linkedin.com/jobs/view/4487957506/) — Slalom
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Scientist II](https://www.linkedin.com/jobs/view/4499451860/) — Early Warning
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4499449819/) — Cisco
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, AV Data Collection - Early Career](https://www.linkedin.com/jobs/view/4499461476/) — General Motors
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Scientist II](https://www.linkedin.com/jobs/view/4499467207/) — Early Warning
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Forward Deployed Engineer, AI Labs](https://www.linkedin.com/jobs/view/4454924091/) — Via
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-07
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498660166/) — Anthropic
+### [Product Engineer](https://www.linkedin.com/jobs/view/4496811956/) — Pilot
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineering Opportunities | AI & Digital Technology](https://www.linkedin.com/jobs/view/4499459457/) — Voya Financial
+### [Software Engineer II, Backend - HR Product](https://www.linkedin.com/jobs/view/4499464110/) — Rippling
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4499448891/) — Venmo
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [RCI-RID-18234 Data Scientist (Data Platform/Data Engineer) - Brooklyn, NY (HYBRID)](https://www.linkedin.com/jobs/view/4499445411/) — Rangam
-- 📍 **Location:** Brooklyn, NY
-- 💰 **Salary:** $65.00/hr - $70.00/hr
-- 🕒 **Posted:** 2026-12-07
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4496813711/) — Orchard
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer - Perception Metrics Platform](https://www.linkedin.com/jobs/view/4499452276/) — Zoox
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498643685/) — Autopoiesis Sciences
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499457233/) — Mintive
-- 📍 **Location:** San Mateo, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499441640/) — Mintive
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [AI Deployment Strategist](https://www.linkedin.com/jobs/view/4484259342/) — Pigment
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $164,000.00/yr - $205,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4498643716/) — Autopoiesis Sciences
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer, Backend Python](https://www.linkedin.com/jobs/view/4499443926/) — Venmo
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4499436968/) — Peri
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $150,000.00/yr - $350,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4499439577/) — Duetti
+### [Software Engineer - Android](https://www.linkedin.com/jobs/view/4499443929/) — Venmo
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer, Backend Python](https://www.linkedin.com/jobs/view/4499440966/) — Venmo
+### [Platform Engineer](https://www.linkedin.com/jobs/view/4496825374/) — Pilot
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Software Engineer II, Backend - HR Product](https://www.linkedin.com/jobs/view/4499457686/) — Rippling
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer - Android](https://www.linkedin.com/jobs/view/4499457530/) — Venmo
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [iOS Engineer](https://www.linkedin.com/jobs/view/4496805911/) — Mitchell Martin Inc.
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4496830254/) — Elantis
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $71.00/hr - $76.00/hr
-- 🕒 **Posted:** 2026-12-07
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498662040/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer – GNSS Systems (Tools, Test & Data)](https://www.linkedin.com/jobs/view/4483741138/) — oneNav, Inc.
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $75,000.00/yr - $90,000.00/yr
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer - Android](https://www.linkedin.com/jobs/view/4499441940/) — Venmo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-07
-
-### [Biostatistician II](https://www.linkedin.com/jobs/view/4480690915/) — Public Health Institute
-- 📍 **Location:** Berkeley, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Biostatistician](https://www.linkedin.com/jobs/view/4498650410/) — Redbock - an NES Fircroft company
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $80.00/hr - $120.00/hr
-- 🕒 **Posted:** 2026-12-07
-
-### [Simulation Engineer & AI/ML Engineer- Digital Twin](https://www.linkedin.com/jobs/view/4498652608/) — Maxonic Inc.
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Solutions Engineer, Enterprise](https://www.linkedin.com/jobs/view/4499452316/) — ComfyUI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4499444608/) — Fluency
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4498621620/) — Topify.ai
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499462090/) — Venmo
-- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-07
