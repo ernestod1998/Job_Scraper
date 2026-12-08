@@ -1,16 +1,12 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-07 14:10 UTC*
+*Last updated: 2026-12-08 04:36 UTC*
 
-**3 new role(s)** since last run · 9 total in recent Bluesky hiring posts
+**2 new role(s)** since last run · 8 total in recent Bluesky hiring posts
 
-### [Software Engineer, Network (C++) (Palo Alto)](https://bsky.app/profile/giveinterview.bsky.social/post/3n42nljwbas2a) — SpaceX
-- 📍 **Location:** Software Engineer, Network (C++) (Palo Alto)
-- 🕒 **Posted:** 2026-12-06
-
-### [Software Engineer, AI Research and Evaluation](https://bsky.app/profile/nearskill.bsky.social/post/3n426xfgkxa2d) — Nearskill | AI & Tech Jobs
+### [Software Engineer, Web & Marketing](https://bsky.app/profile/goodluck51.bsky.social/post/3n442aavcdk2s) — Remote Job With Luke
 - 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-06
+- 🕒 **Posted:** 2026-12-07
 
-### [Solutions Engineer, Strategic @ Serval](https://bsky.app/profile/asyncjobs.bsky.social/post/3n42434yolv2t) — asyncjobs.bsky.social
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-06
+### [Wireless Software Engineer (Starlink) (Palo Alto)](https://bsky.app/profile/giveinterview.bsky.social/post/3n43luuaua22b) — SpaceX
+- 📍 **Location:** Wireless Software Engineer (Starlink) (Palo Alto)
+- 🕒 **Posted:** 2026-12-07
