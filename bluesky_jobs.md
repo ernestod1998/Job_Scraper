@@ -1,6 +1,12 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-08 14:52 UTC*
+*Last updated: 2026-12-09 01:26 UTC*
 
-**0 new role(s)** since last run · 6 total in recent Bluesky hiring posts
+**2 new role(s)** since last run · 5 total in recent Bluesky hiring posts
 
-No new Bluesky hiring posts since the last run.
+### [5+ years in software engineer ing on complex](https://bsky.app/profile/jobsinai.bsky.social/post/3n46jmkbnsr2l) — Jobs in AI
+- 📍 **Location:** LangChain, New York, NY (office)
+- 🕒 **Posted:** 2026-12-08
+
+### [Research Engineer, Post-Training](https://bsky.app/profile/remotestake.com/post/3n464uduxku22) — Deepgram
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2026-12-08
