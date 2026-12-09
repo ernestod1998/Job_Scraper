@@ -1,20 +1,16 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-08 14:24 UTC*
+*Last updated: 2026-12-09 16:44 UTC*
 
-**4 new role(s)** since last run · 37 total in last 24h
+**3 new role(s)** since last run · 38 total in last 24h
 
-### [Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Initiative](https://job-boards.greenhouse.io/arcinstitute/jobs/6282855004) — Arc Institute
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-07
+### [Machine Learning Scientist, BioML](https://www.linkedin.com/jobs/view/4467462123/) — Lila Sciences
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Machine Learning Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7747522) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [Data Scientist](https://www.linkedin.com/jobs/view/4497978559/) — Bristol Myers Squibb
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-09
 
-### [Research Scientist, AI](https://job-boards.greenhouse.io/biohub/jobs/7747518) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-12-02
-
-### [Machine Learning Scientist II, Drug Discovery Analytics](https://www.revmed.com/careers-list/?gh_jid=8196790003) — Revolution Medicines
-- 📍 **Location:** Redwood City, California, United States
-- 🕒 **Posted:** 2026-12-07
+### [Bioinformatics Analyst I-Sethi Lab](https://www.linkedin.com/jobs/view/4497462282/) — Dana-Farber Cancer Institute
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-08
