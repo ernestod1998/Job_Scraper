@@ -1,110 +1,106 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-08 23:18 UTC*
+*Last updated: 2026-12-09 00:18 UTC*
 
-**26 new role(s)** since last run · 30 total in last 1h
+**25 new role(s)** since last run · 40 total in last 1h
 
-### [Applied Scientist , Sponsored Products](https://www.linkedin.com/jobs/view/4497904143/) — Amazon Science
+### [Associate Deployment Engineer - Galaxy Graduate Program](https://www.linkedin.com/jobs/view/4463804472/) — Celonis
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Agent Systems](https://www.linkedin.com/jobs/view/4499065680/) — Serval
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist II, Sponsored Products and Brands](https://www.linkedin.com/jobs/view/4497488577/) — Amazon Science
+### [Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)](https://www.linkedin.com/jobs/view/4497489901/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Conversational AI Solutions Architect](https://www.linkedin.com/jobs/view/4497900640/) — Netflix
+- 📍 **Location:** Los Gatos, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Infrastructure](https://www.linkedin.com/jobs/view/4499075328/) — Serval
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-08
 
-### [Data Science - Analyst 3](https://www.linkedin.com/jobs/view/4497489471/) — eBay
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4499085078/) — BlackLine
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer 4 - Database Management Services](https://www.linkedin.com/jobs/view/4500098311/) — Nutanix
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist II, Stores Economics and Science (SEAS)](https://www.linkedin.com/jobs/view/4497496122/) — Amazon Science
-- 📍 **Location:** Palo Alto, CA
+### [Software Engineer 5 - Ads Creative Infrastructure](https://www.linkedin.com/jobs/view/4497493996/) — Netflix
+- 📍 **Location:** Los Gatos, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Data and Applied Scientist, SuccessFactors HCM, Palo Alto](https://www.linkedin.com/jobs/view/4497900320/) — SAP
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $106,900.00/yr - $229,400.00/yr
+### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4499083060/) — Serval
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $200,000.00/yr - $325,000.00/yr
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist, Search Ranking and Exploration](https://www.linkedin.com/jobs/view/4497903153/) — Amazon Science
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Software Engineer, Full-Stack & AI](https://www.linkedin.com/jobs/view/4499053675/) — VONDER
-- 📍 **Location:** Cupertino, CA
-- 💰 **Salary:** $140,000.00/yr - $210,000.00/yr
-- 🕒 **Posted:** 2026-12-08
-
-### [Solution Architect | AI-Native SDLC](https://www.linkedin.com/jobs/view/4500083075/) — ApTask
+### [Software Engineer, Frontend](https://www.linkedin.com/jobs/view/4499068584/) — Serval
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-08
 
-### [Full Stack Engineer, Enterprise & Ecosystem](https://www.linkedin.com/jobs/view/4500083335/) — Stripe
+### [Cloud Engineer Graduate](https://www.linkedin.com/jobs/view/4499468425/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Solutions Engineer](https://www.linkedin.com/jobs/view/4499076281/) — Lorum
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $150,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-08
+
+### [Applied Scientist II, Prime Video Personalization and Discovery Science, Prime Video - Personalization and Discovery Science](https://www.linkedin.com/jobs/view/4497484916/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-08
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4499068094/) — SS&C Technologies
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-08
-
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4477721887/) — Meet Life Sciences
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-08
-
-### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4497496083/) — Meet Life Sciences
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Specialist Solutions Architecture, Link](https://www.linkedin.com/jobs/view/4485254343/) — Stripe
+### [LIFE SCIENCES ENGINEER – BIOSTATISTICS](https://www.linkedin.com/jobs/view/4497491696/) — Planet Pharma
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-08
 
-### [AWS Devops Architect](https://www.linkedin.com/jobs/view/4500069748/) — Hyring®
-- 📍 **Location:** Alameda, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Site Reliability Engineer (SRE) - Casual AI -MarTech/AdTech](https://www.linkedin.com/jobs/view/4499043827/) — Three Pillars Recruiting
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Software Engineering PMTS](https://www.linkedin.com/jobs/view/4500086187/) — MuleSoft
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Platform Engineer](https://www.linkedin.com/jobs/view/4499070168/) — Infobahn Softworld Inc
+### [Member of Technical Staff, RL & Post-Training](https://www.linkedin.com/jobs/view/4497463910/) — Straiker
 - 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Software Engineering PMTS](https://www.linkedin.com/jobs/view/4500074387/) — Salesforce
-- 📍 **Location:** San Francisco, CA
+### [Software Engineer III, AI/ML, Search](https://www.linkedin.com/jobs/view/4497487825/) — Google
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist, Prime Video - Ads Science](https://www.linkedin.com/jobs/view/4497480900/) — Amazon Science
-- 📍 **Location:** New York, NY
+### [Associate Software Engineer (New Grad)](https://www.linkedin.com/jobs/view/4468020578/) — Study.com
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist III, Sponsored Products and Brands](https://www.linkedin.com/jobs/view/4497494437/) — Amazon Science
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Scientist](https://www.linkedin.com/jobs/view/4497490565/) — Amazon Science
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Scientist, Navigation, Fauna](https://www.linkedin.com/jobs/view/4497481707/) — Amazon Science
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Specialist Solutions Architecture, Link](https://www.linkedin.com/jobs/view/4485241638/) — Stripe
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499064446/) — Cisco
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Product Engineer](https://www.linkedin.com/jobs/view/4499053751/) — Tessolve
+### [Software Engineer Data & AI I (Full Time) – United States](https://www.linkedin.com/jobs/view/4499064477/) — Cisco
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-08
 
-### [Product Engineer, M.E. - XFRA](https://www.linkedin.com/jobs/view/4497490541/) — SPAN
+### [Modem Software Engineer](https://www.linkedin.com/jobs/view/4499073252/) — Ericsson
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer - Recura](https://www.linkedin.com/jobs/view/4475116723/) — PatientNow
+- 📍 **Location:** Brooklyn, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer (Python), Hybrid, Milpitas, California](https://www.linkedin.com/jobs/view/4499071184/) — Cisco
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer in Test](https://www.linkedin.com/jobs/view/4499073123/) — Enexus Global Inc.
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Applied Scientist III, Sponsored Products](https://www.linkedin.com/jobs/view/4497901441/) — Amazon Science
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Forward Deployment Engineer – Cisco Smart Cameras](https://www.linkedin.com/jobs/view/4499063586/) — Cisco
 - 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Technical Solutions Engineer](https://www.linkedin.com/jobs/view/4497497406/) — Theom
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-08
