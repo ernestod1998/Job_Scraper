@@ -1,90 +1,68 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-09 19:18 UTC*
+*Last updated: 2026-12-09 20:18 UTC*
 
-**21 new role(s)** since last run · 29 total in last 1h
+**15 new role(s)** since last run · 34 total in last 1h
 
-### [Software Engineer, ML Infrastructure, Level 4, ML Platform Experience](https://www.linkedin.com/jobs/view/4500442694/) — Snap Inc.
+### [Software Development Engineer - Engineering Analysis Tools and Team AI Agent](https://www.linkedin.com/jobs/view/4498314419/) — HCLTech
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Applied Scientist, AWS Quick](https://www.linkedin.com/jobs/view/4500447290/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Forward Deployed Engineer, Agentic AI (Must be located in PST/CST/MST)](https://www.linkedin.com/jobs/view/4500448212/) — PolyAI
+### [Applied Data Scientist](https://www.linkedin.com/jobs/view/4499392808/) — Clevanoo LLC
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Data Scientist, Trust & Safety](https://www.linkedin.com/jobs/view/4500436974/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
+### [Software Engineer (Cloud / AI Platform)](https://www.linkedin.com/jobs/view/4499397641/) — Bayside Solutions
+- 📍 **Location:** Cupertino, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Software Engineer II, Data](https://www.linkedin.com/jobs/view/4499393585/) — Credit Acceptance
+### [Data Scientist](https://www.linkedin.com/jobs/view/4499390845/) — Clevanoo LLC
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4500466032/) — SPECTRAFORCE
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4500457241/) — Sourcerer
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-09
 
-### [Forward Deployed AI Accelerator, Marketing](https://www.linkedin.com/jobs/view/4491596371/) — Stripe
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Forward Deployed Engineer, Agentic AI (Must be located in EST)](https://www.linkedin.com/jobs/view/4500433860/) — PolyAI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-09
-
-### [Applied Researcher 4 (AI Foundations, LLM Customization and Finetuning)](https://www.linkedin.com/jobs/view/4475858512/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-09
-
-### [Member of Technical Staff, Developer Experience](https://www.linkedin.com/jobs/view/4500451387/) — Abridge
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Cloud Infrastructure Engineer](https://www.linkedin.com/jobs/view/4498319046/) — COGENT Infotech
-- 📍 **Location:** White Plains, NY
-- 💰 **Salary:** $60.00/hr - $65.00/hr
-- 🕒 **Posted:** 2026-12-09
-
-### [Software Engineer 4 - Database Management Services](https://www.linkedin.com/jobs/view/4500098311/) — Nutanix
+### [Data Analyst/EDW Solution Architect](https://www.linkedin.com/jobs/view/4499612307/) — Headway Tek Inc
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Mobile Engineer (iOS / Android)](https://www.linkedin.com/jobs/view/4499395349/) — Evlo AI
-- 📍 **Location:** San Francisco, CA
+### [Forward Deployed Engineer (FDE)](https://www.linkedin.com/jobs/view/4499602597/) — Intellibus
+- 📍 **Location:** Manhattan, NY
 - 🕒 **Posted:** 2026-12-09
 
-### [Java Fullstack Developer with Angular - New York](https://www.linkedin.com/jobs/view/4500436606/) — Capgemini
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4500460166/) — GTMLab
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-09
+
+### [Solution Engineer - Low-Latency Java (Capital Markets)](https://www.linkedin.com/jobs/view/4498312584/) — E-Frontiers
 - 📍 **Location:** New York, NY
+- 💰 **Salary:** $240,000.00/yr - $300,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Data Analyst/EDW Solution Architect](https://www.linkedin.com/jobs/view/4498317139/) — Codebase Inc
-- 📍 **Location:** San Jose, CA
+### [Java Backend Engineer](https://www.linkedin.com/jobs/view/4499606536/) — E-IT
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [SAP Solution Architect](https://www.linkedin.com/jobs/view/4499389868/) — TheCorporate
-- 📍 **Location:** Oakland, CA
-- 💰 **Salary:** $90.00/hr - $97.00/hr
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4500447679/) — Clinisoltech
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $75,000.00/yr - $90,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Backend Engineer – MuleSoft/Kafka](https://www.linkedin.com/jobs/view/4500454331/) — Pyramid Consulting, Inc
-- 📍 **Location:** New York, NY
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4500460250/) — Clinisoltech
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $80,000.00/yr - $90,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Cloud Engineer](https://www.linkedin.com/jobs/view/4500441973/) — IT Minds LLC
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-09
-
-### [Software Development Engineer in Test](https://www.linkedin.com/jobs/view/4483753070/) — Tradeweb
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-09
-
-### [R&D Software Engineer](https://www.linkedin.com/jobs/view/4499389894/) — The Ash Group
+### [Network DevOps Engineer](https://www.linkedin.com/jobs/view/4499605633/) — Headway Tek Inc
 - 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Solutions Architect](https://www.linkedin.com/jobs/view/4499390718/) — ByteDance
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Solution Engineering for Pathlock](https://www.linkedin.com/jobs/view/4499399287/) — Pathlock
-- 📍 **Location:** Redwood City, CA
+### [Forward Deployed Business Analyst, Associate - BTO](https://www.linkedin.com/jobs/view/4484448871/) — BlackRock
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-09
