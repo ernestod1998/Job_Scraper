@@ -1,45 +1,55 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-10 19:17 UTC*
+*Last updated: 2026-12-10 20:17 UTC*
 
-**10 new role(s)** since last run · 23 total in last 1h
+**12 new role(s)** since last run · 17 total in last 1h
 
-### [Software Engineer, AI-Powered Software Assurance](https://www.linkedin.com/jobs/view/4501011680/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
+### [Machine Learning Scientist I - Generative & Agentic AI for Drug Discovery](https://www.linkedin.com/jobs/view/4501030337/) — Frontier Medicines
+- 📍 **Location:** South San Francisco, CA
 - 🕒 **Posted:** 2026-12-10
 
-### [Client Technology - Engineering - Software Engineering](https://www.linkedin.com/jobs/view/4491638193/) — EY
+### [Data Scientist III](https://www.linkedin.com/jobs/view/4501032337/) — Russell Tobin
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $80.12/hr - $84.69/hr
+- 🕒 **Posted:** 2026-12-10
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4499754386/) — Bastion Technologies, Inc.
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer III, Data Cloud, Google Cloud](https://www.linkedin.com/jobs/view/4499752503/) — Google
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498678138/) — Skai
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-10
 
-### [Full-stack Engineer](https://www.linkedin.com/jobs/view/4498766845/) — Distyl
+### [Forward Deployed Engineer III, Data Cloud, Google Cloud](https://www.linkedin.com/jobs/view/4499752504/) — Google
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-10
 
-### [Software Development Engineer, Robotics Manipulation and Automation - 2027](https://www.linkedin.com/jobs/view/4500895215/) — Amazon
-- 📍 **Location:** San Francisco County, CA
+### [Azure Databricks Infrastructure Engineer](https://www.linkedin.com/jobs/view/4499744728/) — Logisoft Technologies Inc
+- 📍 **Location:** Jersey City, NJ
 - 🕒 **Posted:** 2026-12-10
 
-### [Software Development Engineer, Amazon Search](https://www.linkedin.com/jobs/view/4500886637/) — Amazon
-- 📍 **Location:** Santa Clara, CA
+### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4499746535/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [ML Engineer](https://www.linkedin.com/jobs/view/4499740488/) — Fonzi AI
+### [Embedded Linux Software Engineer – Autonomous Robotics](https://www.linkedin.com/jobs/view/4499749557/) — Skyrocket Venture
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4499751367/) — Fonzi AI
 - 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [Research Engineer](https://www.linkedin.com/jobs/view/4499758139/) — Fonzi AI
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $175,000.00/yr - $260,000.00/yr
+### [Oracle Integration Cloud Engineer](https://www.linkedin.com/jobs/view/4499757395/) — Vings Technologies
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-10
 
-### [Converge for FSI_Lead Product Forward Deployed Engineer_Products and Platforms](https://www.linkedin.com/jobs/view/4500881986/) — Deloitte
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-10
-
-### [Software Development Engineer, Ads Agent Fabric, AI Core Infrastructure (ACI)](https://www.linkedin.com/jobs/view/4500891300/) — Amazon
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-10
-
-### [Full-stack Engineer](https://www.linkedin.com/jobs/view/4498767758/) — Distyl
-- 📍 **Location:** New York, NY
+### [Software Development Engineer in Test (SDET)](https://www.linkedin.com/jobs/view/4499744655/) — Programmers.io
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-10
