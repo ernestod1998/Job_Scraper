@@ -1,25 +1,27 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-10 21:17 UTC*
+*Last updated: 2026-12-10 22:17 UTC*
 
-**5 new role(s)** since last run · 17 total in last 1h
+**5 new role(s)** since last run · 12 total in last 1h
 
-### [Forward Deployed Engineer.](https://www.linkedin.com/jobs/view/4501026937/) — Provectus
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-10
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4499756513/) — Diverse Lynx
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-10
-
-### [AI Full Stack Engineer](https://www.linkedin.com/jobs/view/4499744816/) — Tandym Group
-- 📍 **Location:** Newark, NJ
-- 💰 **Salary:** $70.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-10
-
-### [Solutions Architect](https://www.linkedin.com/jobs/view/4501026833/) — Incedo Inc.
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-10
-
-### [AEM Solution Architect](https://www.linkedin.com/jobs/view/4498775707/) — Novia Infotech
+### [Software Engineer, Labs](https://www.linkedin.com/jobs/view/4499759513/) — Fonzi AI
 - 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $175,000.00/yr - $260,000.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Product Engineer](https://www.linkedin.com/jobs/view/4501033881/) — Max AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer II, Test Platforms](https://www.linkedin.com/jobs/view/4498269422/) — Form Energy
+- 📍 **Location:** Berkeley, CA
+- 💰 **Salary:** $111,826.00/yr - $139,777.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4499462374/) — Attention
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Seed Stage](https://www.linkedin.com/jobs/view/4499746895/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $175,000.00/yr - $240,000.00/yr
 - 🕒 **Posted:** 2026-12-10
