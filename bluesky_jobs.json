@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-10 18:54 UTC",
+  "scraped_at": "2026-12-11 07:47 UTC",
   "total": 8,
-  "new_count": 2,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Peregrine Advisors",
@@ -32,6 +32,20 @@
       ]
     },
     {
+      "company": "Software Development Jobs",
+      "title": "Agent infrastructure engineer in San Francisco",
+      "location": "San Francisco",
+      "url": "https://bsky.app/profile/whois-hiring.bsky.social/post/3n4dslsestl2x",
+      "date_posted": "2026-12-10",
+      "salary": "",
+      "description": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco | Discussion\nSenior Software Engineer, Agent Infrastructure at Multifactor | Y Combinator\nMultifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We are a Y Combinator company (F25) with a $15M seed round led by Nexus Venture Partners, and we work in person in San Francisco. Our founder was a technical lead in elite cyber units of the CIA, and holds a Ph.D. in computer science from UC Berkeley. Our founding engineer founded Keypo prior to its acquisition by Multifactor in early 2026.\n\nThe problem. Signing in is the hardest step on the web to automate. Every site does it differently, sites change without notice, and many treat any automated browser as an attack. We run an AI agent that signs a real person in to their own account, in a real browser, on any website. It has to be fast, it has to work the same way every time, and it has to know for certain whether it succeeded. You will own that agent and the browsers it runs on.\n\nYour first 90 days\n\n  - First 30 days: you run the sign-in agent in production, fix what breaks on live sites, and learn its benchmark.\n  - By 60 days: you lead its next version: faster sign-ins, and known paths replayed as plain code instead of fresh model calls.\n  - By 90 days: you own how our browsers stay trusted by the sites they visit, and the infrastructure they run on.\n\nMust have\n\n  - Five or more years building production software, with strong TypeScript or Python.\n  - Agents: you have built and shipped AI agents that act for a user, with agent loops, tool use, and evals, in production.\n  - Browsers: you have automated real browsers against real, changing websites at scale, with Playwright, Puppeteer, or the Chrome DevTools Protocol.\n  - Stealth: you have kept automation working in production on sites that fight it, such as large-scale scraping, ticketing, or retail. You know how bot detection works, and how to keep a real person's automated browser from being mistaken for a bot: consistent fingerprints, residential and ISP proxies, and CAPTCHA handling.\n  - You understand the web underneath: HTTP, TLS, cookies, and how real browsers behave.\n  - You use coding agents every day, and you check their work like an owner.\n\nStrong plus\n\n  - You build agent evals and benchmarks that show how well an agent really performs.\n  - You have built or run a stealth browser stack: a patched Chromium, TLS fingerprints, or a vendor's product kept current.\n  - You have made an agent repeatable: recording and replaying runs, and replacing model calls with plain code once a path is known.\n  - You run browsers as infrastructure: containers and fleets, measured for speed and for cost per run.\n  - You have owned a product end to end: React, a TypeScript API, and Postgres, shipped to real users.\n  - You build test infrastructure that holds up: end-to-end tests against the real stack and live sites.\n  - Security judgment for a product that holds passwords and live sessions, and sign-in protocols: OAuth, OpenID Connect, SAML, and passkeys.\n\nOur stack. TypeScript, Playwright and the Chrome DevTools Protocol, browsers in containers on Cloudflare, Postgres, and large language models behind an AI gateway.\n\nWho thrives here. You take ownership without being asked, and you do your best work on a small team with little support around you. You work closely with everyone here, you bring energy to the room, and you like building from zero to one. Many people who thrive here have been founders or founding engineers, have worked at early-stage startups, or have shipped their own projects end to end.\n\nHow we work. We build mostly through coding agents, and we care about proof: tests run against the real stack and live sites, and a passing test that proves nothing counts as a bug.\n\nPay and benefits\n\n  - $160,000 to $230,000 base salary, 0.25% to 0.5% equity, and an annual bonus.\n  - Health, dental, vision, and life insurance.\n  - Unlimited PTO, and a 401(k) with a match.\n  - Wellbeing, commuter, and professional development perks.\n\nThe terms\n\n  - Full time, in person at our San Francisco office. There is no hybrid or remote option. We help with relocation.\n  - You must be authorized to work in the US today. We cannot sponsor a new visa.\n  - Start within 30 days of an offer.\n\nhttps://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "posted_by": "@whois-hiring.bsky.social",
+      "ats": "Bluesky",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Remote Job With Luke",
       "title": "Software Engineer (Electron.js)",
       "location": "Remote (US)",
@@ -54,20 +68,6 @@
       "salary": "",
       "description": "\ud83d\ude80 New Remote Job Alert!\n\ud83d\udcbc Position: Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK\n\ud83c\udfe2 Company: GitLab\n\ud83c\udf0d Location: Remote\n\ud83d\udcc1 Category: Software Engineer\n\ud83d\udee0\ufe0f Skills: TYPESCRIPT, NODE.JS, VUE, SECURITY\n#RemoteJobs #RemoteWork #WorkFromHome #Hiring #JobOpportunity\nApply now: https://",
       "posted_by": "@remote-work-app.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GitLab",
-      "title": "Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK",
-      "location": "Remote",
-      "url": "https://bsky.app/profile/remoteitjobs.bsky.social/post/3n4ajcsrui22z",
-      "date_posted": "2026-12-09",
-      "salary": "",
-      "description": "\ud83d\ude80 New Remote Job Alert!\n\ud83d\udcbc Position: Fullstack Engineer (TypeScript), AI Engineering: Duo Client SDK\n\ud83c\udfe2 Company: GitLab\n\ud83c\udf0d Location: Remote\n\ud83d\udcc1 Category: Software Engineer\n\ud83d\udee0\ufe0f Skills: TYPESCRIPT, NODE.JS, VUE, SECURITY\n#RemoteJobs #RemoteWork #WorkFromHome #Hiring #JobOpportunity\nApply now: https://",
-      "posted_by": "@remoteitjobs.bsky.social",
       "ats": "Bluesky",
       "feeds": [
         "general"
@@ -118,28 +118,14 @@
   ],
   "new_jobs": [
     {
-      "company": "Remote Job With Luke",
-      "title": "Software Engineer (Electron.js)",
-      "location": "Remote (US)",
-      "url": "https://bsky.app/profile/goodluck51.bsky.social/post/3n4ckq726gs2o",
+      "company": "Software Development Jobs",
+      "title": "Agent infrastructure engineer in San Francisco",
+      "location": "San Francisco",
+      "url": "https://bsky.app/profile/whois-hiring.bsky.social/post/3n4dslsestl2x",
       "date_posted": "2026-12-10",
       "salary": "",
-      "description": "\ud83d\udda5\ufe0f Hiring: Software Eng, Electron.js (Remote \u2013 US)\n\nArchitect macOS & Windows time-intelligence desktop apps, offline sync & pipelines at micro1 (1 FT role).\n\n\u2022 Pay: $130k\u2013$160k/yr + equity & perks\n\u2022 Req: 3+ yrs Electron.js, TS/JS/Node, OS APIs & offline sync\n\nApply \ud83d\udc47\njobs.micro1.ai/post/c37ac96...\nSoftware Engineer (Electron.js) | Apply on Job\nRequired Skills: Electron.js, Typescript, Node.js, Cross-platform Apps\nhttps://jobs.micro1.ai/post/c37ac96c-2116-4c5e-92c7-180da9b502db?referralCode=7f04f38b-e93a-4108-9108-48562e695976&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
-      "posted_by": "@goodluck51.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Databricks",
-      "title": "Forward Deployed Engineer",
-      "location": "182,000\u2013$250,208 \u00b7 New York City, New York \u00b7 Remote - California \u00b7",
-      "url": "https://bsky.app/profile/remotestake.com/post/3n4cx3n2k5t2y",
-      "date_posted": "2026-12-10",
-      "salary": "",
-      "description": "Databricks is hiring: Sr. Forward Deployed Engineer\n$182,000\u2013$250,208 \u00b7 New York City, New York \u00b7 Remote - California \u00b7 #remotejob\nhttps://remotestake.com/jobs/sr-forward-deployed-engineer-2\nSr. Forward Deployed Engineer at Databricks\n$182,000\u2013$250,208 \u00b7 New York City, New York \u00b7 Remote - California\nhttps://remotestake.com/jobs/sr-forward-deployed-engineer-2?utm_source=bluesky&utm_medium=social&utm_campaign=job_distribution_v1",
-      "posted_by": "@remotestake.com",
+      "description": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco | Discussion\nSenior Software Engineer, Agent Infrastructure at Multifactor | Y Combinator\nMultifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We are a Y Combinator company (F25) with a $15M seed round led by Nexus Venture Partners, and we work in person in San Francisco. Our founder was a technical lead in elite cyber units of the CIA, and holds a Ph.D. in computer science from UC Berkeley. Our founding engineer founded Keypo prior to its acquisition by Multifactor in early 2026.\n\nThe problem. Signing in is the hardest step on the web to automate. Every site does it differently, sites change without notice, and many treat any automated browser as an attack. We run an AI agent that signs a real person in to their own account, in a real browser, on any website. It has to be fast, it has to work the same way every time, and it has to know for certain whether it succeeded. You will own that agent and the browsers it runs on.\n\nYour first 90 days\n\n  - First 30 days: you run the sign-in agent in production, fix what breaks on live sites, and learn its benchmark.\n  - By 60 days: you lead its next version: faster sign-ins, and known paths replayed as plain code instead of fresh model calls.\n  - By 90 days: you own how our browsers stay trusted by the sites they visit, and the infrastructure they run on.\n\nMust have\n\n  - Five or more years building production software, with strong TypeScript or Python.\n  - Agents: you have built and shipped AI agents that act for a user, with agent loops, tool use, and evals, in production.\n  - Browsers: you have automated real browsers against real, changing websites at scale, with Playwright, Puppeteer, or the Chrome DevTools Protocol.\n  - Stealth: you have kept automation working in production on sites that fight it, such as large-scale scraping, ticketing, or retail. You know how bot detection works, and how to keep a real person's automated browser from being mistaken for a bot: consistent fingerprints, residential and ISP proxies, and CAPTCHA handling.\n  - You understand the web underneath: HTTP, TLS, cookies, and how real browsers behave.\n  - You use coding agents every day, and you check their work like an owner.\n\nStrong plus\n\n  - You build agent evals and benchmarks that show how well an agent really performs.\n  - You have built or run a stealth browser stack: a patched Chromium, TLS fingerprints, or a vendor's product kept current.\n  - You have made an agent repeatable: recording and replaying runs, and replacing model calls with plain code once a path is known.\n  - You run browsers as infrastructure: containers and fleets, measured for speed and for cost per run.\n  - You have owned a product end to end: React, a TypeScript API, and Postgres, shipped to real users.\n  - You build test infrastructure that holds up: end-to-end tests against the real stack and live sites.\n  - Security judgment for a product that holds passwords and live sessions, and sign-in protocols: OAuth, OpenID Connect, SAML, and passkeys.\n\nOur stack. TypeScript, Playwright and the Chrome DevTools Protocol, browsers in containers on Cloudflare, Postgres, and large language models behind an AI gateway.\n\nWho thrives here. You take ownership without being asked, and you do your best work on a small team with little support around you. You work closely with everyone here, you bring energy to the room, and you like building from zero to one. Many people who thrive here have been founders or founding engineers, have worked at early-stage startups, or have shipped their own projects end to end.\n\nHow we work. We build mostly through coding agents, and we care about proof: tests run against the real stack and live sites, and a passing test that proves nothing counts as a bug.\n\nPay and benefits\n\n  - $160,000 to $230,000 base salary, 0.25% to 0.5% equity, and an annual bonus.\n  - Health, dental, vision, and life insurance.\n  - Unlimited PTO, and a 401(k) with a match.\n  - Wellbeing, commuter, and professional development perks.\n\nThe terms\n\n  - Full time, in person at our San Francisco office. There is no hybrid or remote option. We help with relocation.\n  - You must be authorized to work in the US today. We cannot sponsor a new visa.\n  - Start within 30 days of an offer.\n\nhttps://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "posted_by": "@whois-hiring.bsky.social",
       "ats": "Bluesky",
       "feeds": [
         "general"
@@ -151,7 +137,7 @@
     "seniority": 0,
     "security": 0,
     "role": 0,
-    "location": 50,
+    "location": 58,
     "stale": 0
   }
 }
