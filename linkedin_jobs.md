@@ -1,43 +1,51 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-11 03:17 UTC*
+*Last updated: 2026-12-11 04:18 UTC*
 
-**9 new role(s)** since last run · 15 total in last 1h
+**11 new role(s)** since last run · 22 total in last 1h
 
-### [Member of Technical Staff - Training Platform](https://www.linkedin.com/jobs/view/4501091545/) — Prime Intellect
+### [Applied AI Research Engineer](https://www.linkedin.com/jobs/view/4435038495/) — Code Metal
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $223,000.00/yr - $266,800.00/yr
 - 🕒 **Posted:** 2026-12-10
 
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4501032337/) — Russell Tobin
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $80.12/hr - $84.69/hr
+### [RESEARCH SCIENTIST – BIOINFORMATICS IV](https://www.linkedin.com/jobs/view/4491907672/) — Planet Pharma
+- 📍 **Location:** Foster City, CA
 - 🕒 **Posted:** 2026-12-10
 
-### [Product Engineer](https://www.linkedin.com/jobs/view/4472556692/) — UniversalAGI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-10
-
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4497825702/) — Russell Tobin
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $141.14/hr - $141.14/hr
-- 🕒 **Posted:** 2026-12-10
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499791337/) — Haystack
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-10
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499775966/) — Haystack
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-10
-
-### [Salesforce Consultant and Solution Architect](https://www.linkedin.com/jobs/view/4501067698/) — Crowe
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-10
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4499775964/) — Haystack
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-10
-
-### [Professional Services Implementation Engineer](https://www.linkedin.com/jobs/view/4465486101/) — LISS Technologies
+### [Machine Learning Engineer at Kuddo Health](https://www.linkedin.com/jobs/view/4498249366/) — MeeBoss
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $70,000.00/yr - $95,000.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4495988350/) — Elite Hedge Fund
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Agentic Platform](https://www.linkedin.com/jobs/view/4501307199/) — Overjet
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Agent Platform Engineer](https://www.linkedin.com/jobs/view/4440168798/) — Coframe
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $180,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer at Payna](https://www.linkedin.com/jobs/view/4498508452/) — MeeBoss
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Developer at Amazon Web Services (AWS) - Professional Services](https://www.linkedin.com/jobs/view/4498518271/) — MeeBoss
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4425669383/) — Code Metal
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $160,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-10
+
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4425650760/) — Code Metal
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer - Formal Methods](https://www.linkedin.com/jobs/view/4425663700/) — Code Metal
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-10
