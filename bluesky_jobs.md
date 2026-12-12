@@ -1,8 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-12 07:49 UTC*
+*Last updated: 2026-12-12 18:54 UTC*
 
-**1 new role(s)** since last run · 7 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 3 total in recent Bluesky hiring posts
 
-### [Junior Software Engineer at SkillBench, Remote - United States](https://bsky.app/profile/tryremote.bsky.social/post/3n4gtbdstve2m) — TRYremote
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-11
+### [Software Engineer II – Platform Observability & Analytics](https://bsky.app/profile/jobsinuk.bsky.social/post/3n4hz22qazq2c) — Elastic
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-12
