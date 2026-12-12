@@ -1,17 +1,26 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-12 22:17 UTC*
+*Last updated: 2026-12-12 23:17 UTC*
 
-**3 new role(s)** since last run · 3 total in last 1h
+**5 new role(s)** since last run · 5 total in last 1h
 
-### [Machine Learning Researcher](https://www.linkedin.com/jobs/view/4499565871/) — LER TechForce
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $120,000.00/yr - $155,000.00/yr
+### [Data Scientist II - AMZ28211.1](https://www.linkedin.com/jobs/view/4499563987/) — Amazon Science
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-12
 
-### [Solutions Engineer: Python, SQL & AI Prototyping | NYC (FiDi) | Up to $200K + Equity](https://www.linkedin.com/jobs/view/4500598103/) — SeaV.ai
+### [Applied Scientist Amazon, Amazon](https://www.linkedin.com/jobs/view/4499576499/) — Amazon Science
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [Applied Scientist- Simulation, Fauna](https://www.linkedin.com/jobs/view/4499565916/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-12
 
-### [Software Engineer, Early Career (SF)](https://www.linkedin.com/jobs/view/4500587612/) — Affirm
+### [Member of Technical Staff, Supercomputing](https://www.linkedin.com/jobs/view/4499569769/) — Magic
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $225,000.00/yr - $550,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Java Software Developer L1](https://www.linkedin.com/jobs/view/4499500822/) — BeaconFire Inc.
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
 - 🕒 **Posted:** 2026-12-12
