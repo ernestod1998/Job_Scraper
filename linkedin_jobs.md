@@ -1,125 +1,173 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-12 18:17 UTC*
+*Last updated: 2026-12-12 19:18 UTC*
 
-**29 new role(s)** since last run · 29 total in last 1h
+**38 new role(s)** since last run · 58 total in last 1h
 
-### [Machine Learning Engineer, Level 4](https://www.linkedin.com/jobs/view/4493241514/) — Snap Inc.
-- 📍 **Location:** Sunnyvale, CA
+### [ML Engineer](https://www.linkedin.com/jobs/view/4500589329/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $180,000.00/yr - $260,000.00/yr
 - 🕒 **Posted:** 2026-12-12
 
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4499558964/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
+### [Software Development Engineer, AI/ML, AWS Neuron, Model Inference](https://www.linkedin.com/jobs/view/4501729541/) — Annapurna Labs
+- 📍 **Location:** Cupertino, CA
 - 🕒 **Posted:** 2026-12-12
 
-### [Applied Researcher 4 (AI Foundations, VLM Customization)](https://www.linkedin.com/jobs/view/4485906507/) — Capital One
-- 📍 **Location:** San Jose, CA
+### [Research Engineer](https://www.linkedin.com/jobs/view/4500593173/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $175,000.00/yr - $260,000.00/yr
 - 🕒 **Posted:** 2026-12-12
 
-### [Machine Learning Infrastructure Engineer](https://www.linkedin.com/jobs/view/4438965686/) — Genesis Molecular AI
+### [Software Engineer, Labs](https://www.linkedin.com/jobs/view/4500580883/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $175,000.00/yr - $260,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4500593158/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $170,000.00/yr - $295,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4500584642/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $170,000.00/yr - $245,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Applied Scientist, Life Sciences - Genomics](https://www.linkedin.com/jobs/view/4500583626/) — CHEManager International
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [Applied Scientist, Life Sciences - Microbiology](https://www.linkedin.com/jobs/view/4500590186/) — CHEManager International
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [Applied Scientist, Life Sciences - Molecular Biology](https://www.linkedin.com/jobs/view/4500585489/) — CHEManager International
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [Applied Scientist, Life Sciences - Medicinal Chemistry](https://www.linkedin.com/jobs/view/4500579705/) — CHEManager International
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [ML Engineer](https://www.linkedin.com/jobs/view/4500579830/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Research Engineer](https://www.linkedin.com/jobs/view/4500573945/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $175,000.00/yr - $260,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [RESEARCH SCIENTIST – BIOINFORMATICS IV](https://www.linkedin.com/jobs/view/4491907672/) — Planet Pharma
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer, New Grad](https://www.linkedin.com/jobs/view/4475714525/) — IXL Learning
 - 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-12
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4485625139/) — Newell Brands
-- 📍 **Location:** Hoboken, NJ
-- 🕒 **Posted:** 2026-12-12
-
-### [Applied Scientist, Life Sciences - Small Molecular Design](https://www.linkedin.com/jobs/view/4500570962/) — CHEManager International
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Applied Scientist, Life Sciences - Computational Biology](https://www.linkedin.com/jobs/view/4500584477/) — CHEManager International
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Applied Scientist, Life Sciences - Protein Design](https://www.linkedin.com/jobs/view/4500592071/) — CHEManager International
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Applied Scientist, Life Sciences - Computational Chemistry](https://www.linkedin.com/jobs/view/4500577890/) — CHEManager International
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Software Engineer, DL Kernel Libraries - New College Grad 2027](https://www.linkedin.com/jobs/view/4492887220/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Forward Deployed Engineer (up to $280k)](https://www.linkedin.com/jobs/view/4501737105/) — Dex
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Infrastructure Software Engineer](https://www.linkedin.com/jobs/view/4385391706/) — Etched
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $150,000.00/yr - $330,000.00/yr
-- 🕒 **Posted:** 2026-12-12
-
-### [Member of Technical Staff (Software Engineer, Acceleration)](https://www.linkedin.com/jobs/view/4467896661/) — Perplexity
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-12
-
-### [Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)](https://www.linkedin.com/jobs/view/4499570467/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Member of Technical Staff (Software Engineer, Desktop Apps)](https://www.linkedin.com/jobs/view/4467898655/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Software Engineer, Performance Instrumentation](https://www.linkedin.com/jobs/view/4484805165/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Member of Technical Staff (Software Engineer, Monetization)](https://www.linkedin.com/jobs/view/4468000601/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Software Development Engineer, FinTech/Customer Service Tech](https://www.linkedin.com/jobs/view/4493228683/) — Audible
-- 📍 **Location:** Newark, NJ
-- 🕒 **Posted:** 2026-12-12
-
-### [Full Stack Engineer 4](https://www.linkedin.com/jobs/view/4477895998/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-12
-
-### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4485366476/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-12
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4500583684/) — Fonzi AI
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
-- 🕒 **Posted:** 2026-12-12
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4500584550/) — Fonzi AI
+### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4500596094/) — Fonzi AI
 - 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
 - 🕒 **Posted:** 2026-12-12
 
-### [Java Backend Developer](https://www.linkedin.com/jobs/view/4492869614/) — Cognizant
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Member of Technical Staff (Software Engineer, Cloud Infrastructure)](https://www.linkedin.com/jobs/view/4467889983/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4500587473/) — Fonzi AI
-- 📍 **Location:** New York City Metropolitan Area
+### [Frontend Engineer](https://www.linkedin.com/jobs/view/4500596060/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
 - 💰 **Salary:** $165,000.00/yr - $240,000.00/yr
 - 🕒 **Posted:** 2026-12-12
 
-### [Java Backend Developer](https://www.linkedin.com/jobs/view/4492838929/) — Cognizant
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-12
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4500582692/) — Fonzi AI
+### [Product Engineer](https://www.linkedin.com/jobs/view/4500593171/) — Fonzi AI
 - 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $160,000.00/yr - $220,000.00/yr
+- 💰 **Salary:** $165,000.00/yr - $255,000.00/yr
 - 🕒 **Posted:** 2026-12-12
 
-### [Member of Technical Staff (Software Engineer, Cloud Infrastructure)](https://www.linkedin.com/jobs/view/4467889982/) — Perplexity
+### [Full Stack Engineer (React/TypeScript)](https://www.linkedin.com/jobs/view/4500587488/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4500589313/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer, Seed Stage](https://www.linkedin.com/jobs/view/4500596086/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $175,000.00/yr - $240,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Product Engineer](https://www.linkedin.com/jobs/view/4500576995/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $165,000.00/yr - $255,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Full Stack Engineer (React/TypeScript)](https://www.linkedin.com/jobs/view/4500595073/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $165,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Full-Stack Engineer 4 (Python, React, AWS)](https://www.linkedin.com/jobs/view/4477656006/) — Capital One
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-12
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4500593121/) — Fonzi AI
+### [Full-Stack Engineer 4 (Risk Tech)](https://www.linkedin.com/jobs/view/4477619124/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer, Full Stack](https://www.linkedin.com/jobs/view/4500575986/) — Fonzi AI
 - 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $160,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4500580850/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4485622582/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-12
+
+### [Mobile Engineer](https://www.linkedin.com/jobs/view/4500594093/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Mobile Engineer](https://www.linkedin.com/jobs/view/4500582732/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Infrastructure Engineer](https://www.linkedin.com/jobs/view/4500597051/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $185,000.00/yr - $260,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Platform Engineer - Container Platform Engineering](https://www.linkedin.com/jobs/view/4492864309/) — Millennium
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-12
+
+### [Infrastructure Engineer](https://www.linkedin.com/jobs/view/4500593151/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Full-stack Engineer 4, Enterprise Data Tech](https://www.linkedin.com/jobs/view/4492940962/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4500581815/) — Fonzi AI
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4500597056/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $170,000.00/yr - $295,000.00/yr
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer – Compliance Technology](https://www.linkedin.com/jobs/view/4468838051/) — TD
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4500599014/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-12
+
+### [Software Engineer, Backend](https://www.linkedin.com/jobs/view/4500585629/) — Fonzi AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-12
