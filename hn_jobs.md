@@ -1,5 +1,5 @@
 # 🟧 Hacker News — Who is hiring?
-*Last updated: 2026-12-12 08:16 UTC*
+*Last updated: 2026-12-13 06:31 UTC*
 
 **0 new role(s)** since last run · 20 total in current HN hiring thread
 
