@@ -1,6 +1,16 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-13 22:17 UTC*
+*Last updated: 2026-12-13 23:17 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**3 new role(s)** since last run · 3 total in last 1h
 
-No new roles since the last run.
+### [Forward Deployed Engineer (FDE)](https://www.linkedin.com/jobs/view/4500927622/) — Digital Waffle
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-13
+
+### [Software Engineer -  RL Engineer](https://www.linkedin.com/jobs/view/4500914966/) — Digital Waffle
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-13
+
+### [AI Deployment Strategist](https://www.linkedin.com/jobs/view/4499917953/) — PlexAI
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-13
