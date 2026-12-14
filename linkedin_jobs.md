@@ -1,60 +1,70 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-14 20:18 UTC*
+*Last updated: 2026-12-14 21:18 UTC*
 
-**13 new role(s)** since last run · 24 total in last 1h
+**16 new role(s)** since last run · 18 total in last 1h
 
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4501032337/) — Russell Tobin
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $80.12/hr - $84.69/hr
-- 🕒 **Posted:** 2026-12-14
-
-### [Applied AI Solutions Engineer (Sales & Solution)](https://www.linkedin.com/jobs/view/4500333341/) — Alpharun
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer (Apps) 4](https://www.linkedin.com/jobs/view/4502223727/) — eTeam
-- 📍 **Location:** Santa Clara, CA
-- 💰 **Salary:** $78.00/hr - $79.00/hr
-- 🕒 **Posted:** 2026-12-14
-
-### [Research Engineer, Polaris, DeepMind](https://www.linkedin.com/jobs/view/4501274479/) — Google DeepMind
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4497825702/) — Russell Tobin
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $141.14/hr - $141.14/hr
-- 🕒 **Posted:** 2026-12-14
-
-### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4501276429/) — Inspiration Global
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4494016332/) — Expert Executive Recruiters (EER Global)
+### [Forward Deployed Engineer (FDE)](https://www.linkedin.com/jobs/view/4501269623/) — Intellibus
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-14
 
-### [Backend Engineer - Python & Generative AI](https://www.linkedin.com/jobs/view/4502230539/) — ApTask
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Azure Cloud Full Stack Developer](https://www.linkedin.com/jobs/view/4501280227/) — Yochana
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Frontend Developer – Sitecore JSS / Next.js( W2 )](https://www.linkedin.com/jobs/view/4501273395/) — Ace Technologies
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-14
-
-### [Solution Architect (Cloud)](https://www.linkedin.com/jobs/view/4501261974/) — Contech Systems Inc.
-- 📍 **Location:** Newark, NJ
-- 💰 **Salary:** $65.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-14
-
-### [AWS DevOps Engineer | SFO, CA | Contract](https://www.linkedin.com/jobs/view/4501268699/) — Healthcare Triangle, Inc.
+### [Machine Learning Researcher](https://www.linkedin.com/jobs/view/4498977138/) — Radley James
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-14
 
-### [Embedded Software Engineer](https://www.linkedin.com/jobs/view/4501268645/) — Cypress HCM
-- 📍 **Location:** Sunnyvale, CA
+### [Computer Vision Researcher](https://www.linkedin.com/jobs/view/4499708877/) — KYYBA Inc
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $70.00/hr - $85.00/hr
+- 🕒 **Posted:** 2026-12-14
+
+### [Machine Learning Researcher](https://www.linkedin.com/jobs/view/4499711815/) — KYYBA Inc
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498678138/) — Skai
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Member of Technical Staff - Research Scientist](https://www.linkedin.com/jobs/view/4501268709/) — Architect Labs
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4486081798/) — Syntiant Corp.
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4498060100/) — Lumafield
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $140,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4492025147/) — Pivotal Partners
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Product Engineer (Analog Circuit Design)](https://www.linkedin.com/jobs/view/4439477335/) — Cadence
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Full Stack Engineer - Cloud & On Premise](https://www.linkedin.com/jobs/view/4486086776/) — Syntiant Corp.
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4494102978/) — Pivotal Partners
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4492631132/) — Radley James
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [SAP GTS Solution Architect](https://www.linkedin.com/jobs/view/4502241239/) — VySystems
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Product Engineer – Virtuoso Backend Flows (Layout, Physical Design, SKILL)](https://www.linkedin.com/jobs/view/4453521115/) — Cadence
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Quantum Product Engineer](https://www.linkedin.com/jobs/view/4414497723/) — Cadence
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-14
