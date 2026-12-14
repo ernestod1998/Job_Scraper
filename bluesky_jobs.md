@@ -1,8 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-14 05:53 UTC*
+*Last updated: 2026-12-14 19:59 UTC*
 
-**1 new role(s)** since last run · 2 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 3 total in recent Bluesky hiring posts
 
-### [Opening: Backend Software Engineer - University Graduate 2027 🇺🇸](https://bsky.app/profile/laplaceexpert.bsky.social/post/3n4ltpkkqm42s) — Verkada
-- 📍 **Location:** San Mateo, California, United States
+### [AI Research Engineer @ dscout](https://bsky.app/profile/asyncjobs.bsky.social/post/3n4mbrnp2do27) — asyncjobs.bsky.social
+- 📍 **Location:** Remote (US)
 - 🕒 **Posted:** 2026-12-13
