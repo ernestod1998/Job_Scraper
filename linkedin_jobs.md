@@ -1,16 +1,20 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-13 23:17 UTC*
+*Last updated: 2026-12-14 00:17 UTC*
 
-**3 new role(s)** since last run · 3 total in last 1h
+**4 new role(s)** since last run · 6 total in last 1h
 
-### [Forward Deployed Engineer (FDE)](https://www.linkedin.com/jobs/view/4500927622/) — Digital Waffle
-- 📍 **Location:** San Francisco Bay Area
+### [Systems/Software Engineer](https://www.linkedin.com/jobs/view/4501799595/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-13
 
-### [Software Engineer -  RL Engineer](https://www.linkedin.com/jobs/view/4500914966/) — Digital Waffle
-- 📍 **Location:** San Francisco Bay Area
+### [Blockchain Engineer - Software Engineering](https://www.linkedin.com/jobs/view/4483283125/) — Morgan Stanley
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-13
 
-### [AI Deployment Strategist](https://www.linkedin.com/jobs/view/4499917953/) — PlexAI
-- 📍 **Location:** New York City Metropolitan Area
+### [Blockchain Engineer - Software Engineering](https://www.linkedin.com/jobs/view/4483271414/) — Morgan Stanley
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-13
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4499929478/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-13
