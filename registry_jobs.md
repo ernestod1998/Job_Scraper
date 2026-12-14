@@ -1,196 +1,652 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-14 04:35 UTC*
+*Last updated: 2026-12-14 16:20 UTC*
 
-**48 new role(s)** since last run · 79 total in current registry shard
+**162 new role(s)** since last run · 162 total in current registry shard
 
-### [Machine Learning Engineer - 2](https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b) — Parspec
-- 📍 **Location:** Hybrid - San Mateo, California
-- 🕒 **Posted:** 2026-12-04
-
-### [Software Engineer, Platform](https://jobs.ashbyhq.com/people-culture-talent/8dff7a42-31dc-4c4a-86d6-bcd477ff730f) — People Culture Talent
-- 📍 **Location:** San Francisco, CA
+### [Google Workspace Deployment Engineer](https://job-boards.greenhouse.io/66degrees/jobs/5799073004) — 66degrees
+- 📍 **Location:** Remote, United States
 - 🕒 **Posted:** 2026-12-10
 
-### [Software Engineer – ML Infrastructure](https://jobs.ashbyhq.com/people-culture-talent/555aac85-9640-4c91-af92-a16887f4c705) — People Culture Talent
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-10
-
-### [Software Engineer, Autonomous Lab](https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481) — Periodic Labs
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-10
-
-### [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b) — Perplexity AI
+### [Implementation Engineer](https://job-boards.greenhouse.io/adyen/jobs/7714607) — Adyen
 - 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-11
-
-### [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0) — Perplexity AI
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-11
-
-### [Member of Technical Staff (Software Engineer, Training Infrastructure)](https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188) — Perplexity AI
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-11-29
-
-### [Member of Technical Staff (Software Engineer, Privacy)](https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44) — Perplexity AI
-- 📍 **Location:** Remote (United States)
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff (Software Engineer, Voice Products)](https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3) — Perplexity AI
-- 📍 **Location:** San Francisco
-- 🕒 **Posted:** 2026-12-07
-
-### [Technical Sourcer - Data Science/Machine Learning](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764) — Plaid
-- 📍 **Location:** Remote United States
-- 🕒 **Posted:** 2026-11-30
-
-### [Software Engineer](https://jobs.ashbyhq.com/PointOne/bb42f37c-8a7c-434d-aae8-089820a7171d) — PointOne
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-12-07
-
-### [Forward Deployed Engineer](https://jobs.ashbyhq.com/PointOne/834a8648-5581-4d69-80cb-41382928d220) — PointOne
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-12-07
-
-### [Product Engineer](https://jobs.ashbyhq.com/PointOne/18352be9-a049-49e0-819c-bf4b40b8db2b) — PointOne
-- 📍 **Location:** New York City
-- 🕒 **Posted:** 2026-12-07
-
-### [Member of Technical Staff, iOS Design Engineer](https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e) — Profound
-- 📍 **Location:** New York, New York
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Engineer (Implementation)](https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800) — Quanta
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer, Agent Harnessing (New Grad, 2027)](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) — Scout AI
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Research Engineer, Simulation](https://jobs.ashbyhq.com/scout-ai/3000d62c-3ae4-4136-9da4-21034a56beac) — Scout AI
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Wireless Software Engineer](https://jobs.ashbyhq.com/skydio/f1ecf164-714c-4f1a-b672-d763f5724c03) — Skydio
-- 📍 **Location:** San Mateo, California, United States
 - 🕒 **Posted:** 2026-12-08
 
-### [Autonomy Software Engineer](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) — Skydio
-- 📍 **Location:** San Mateo, California, United States
-- 🕒 **Posted:** 2026-11-30
-
-### [Solutions Engineer, Federal – U.S. Army](https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1) — Skydio
-- 📍 **Location:** US Remote
-- 🕒 **Posted:** 2026-11-30
-
-### [Solutions Engineer, Federal – U.S. Special Operations Command](https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e) — Skydio
-- 📍 **Location:** US Remote
-- 🕒 **Posted:** 2026-11-30
-
-### [Autonomy Software Engineer - Radar](https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f) — Skydio
-- 📍 **Location:** San Mateo, California, United States
-- 🕒 **Posted:** 2026-11-30
-
-### [AI Deployment Strategist ](https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77) — Snowflake
-- 📍 **Location:** US-CA-Menlo Park
-- 🕒 **Posted:** 2026-12-03
-
-### [Software Engineer - Cortex Tools](https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83) — Snowflake
-- 📍 **Location:** US-CA-Menlo Park
-- 🕒 **Posted:** 2026-12-07
-
-### [Implementation Engineer, Observe](https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9) — Snowflake
-- 📍 **Location:** US-CO-Remote
-- 🕒 **Posted:** 2026-12-11
-
-### [Senio Software Engineer](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) — Snowflake
-- 📍 **Location:** US-CA-Menlo Park
+### [Member of Technical Staff](https://job-boards.greenhouse.io/adyen/jobs/8050072) — Adyen
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-12-08
 
-### [RVP, Solution Engineering - Southwest](https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c) — Snowflake
-- 📍 **Location:** US-CA-Remote
-- 🕒 **Posted:** 2026-12-01
-
-### [Solution Engineer](https://jobs.ashbyhq.com/snowflake/4869759f-e75d-408b-b747-a81fd48bd898) — Snowflake
-- 📍 **Location:** US-CA-Menlo Park
-- 🕒 **Posted:** 2026-12-08
-
-### [Solution Engineer](https://jobs.ashbyhq.com/snowflake/fe77a5fd-b18a-4da5-b725-94555fd9d44f) — Snowflake
-- 📍 **Location:** US-NC-Remote
+### [Software Engineer, Early Career (NYC)](https://job-boards.greenhouse.io/affirm/jobs/8008649003) — Affirm
+- 📍 **Location:** New York, New York, United States
 - 🕒 **Posted:** 2026-12-09
 
-### [Forward Deployed GTME](https://jobs.ashbyhq.com/starbridge/61cb50c7-41c3-43de-a857-f0c24ca66818) — Starbridge
-- 📍 **Location:** New York City
+### [Software Engineer, Early Career (SF)](https://job-boards.greenhouse.io/affirm/jobs/8010617003) — Affirm
+- 📍 **Location:** San Francisco, California, United States
 - 🕒 **Posted:** 2026-12-09
 
-### [Software Engineer, Data I/O](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4a712c57-0a23-4ecc-8b1e-f88e56ba361d) — Superhuman
-- 📍 **Location:** Hub - San Francisco
+### [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) — Affirm
+- 📍 **Location:** Remote US
 - 🕒 **Posted:** 2026-12-04
 
-### [Full-Stack Engineer, AI Platform](https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae) — Thumbtack
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer II, Backend](https://job-boards.greenhouse.io/affirm/jobs/8196112003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
 
-### [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/7349c67c-ddff-48a3-8731-07c158ae331d) — The Voleon Group
-- 📍 **Location:** Remote, United States
+### [Software Engineer II - CIAM](https://job-boards.greenhouse.io/affirm/jobs/8040751003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer II, Fullstack (Ads Platform)](https://job-boards.greenhouse.io/affirm/jobs/8016866003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer II, Fullstack (App Experience)](https://job-boards.greenhouse.io/affirm/jobs/7819445003) — Affirm
+- 📍 **Location:** Remote US
 - 🕒 **Posted:** 2026-12-11
 
-### [Member of Technical Staff, Forward Deployed Engineer (FDE) ](https://jobs.ashbyhq.com/XDOF/cd508d93-5ae9-486a-a633-48402ef1fe53) — xdof
-- 📍 **Location:** San Mateo On-site
+### [Software Engineer II, Fullstack (Capital Orchestration)](https://job-boards.greenhouse.io/affirm/jobs/7749755003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer II, Full Stack (Card Acquisition)](https://job-boards.greenhouse.io/affirm/jobs/8032173003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer II, Fullstack (Zero to One Labs)](https://job-boards.greenhouse.io/affirm/jobs/8207833003) — Affirm
+- 📍 **Location:** Remote US
+- 🕒 **Posted:** 2026-12-01
+
+### [Machine Learning Engineer, Perception Computer Vision](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5312353007) — ALTEN Technology
+- 📍 **Location:** Foster City, California, United States
+- 🕒 **Posted:** 2026-11-30
+
+### [Administrative Business Partner, Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5503243008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) — Anthropic
+- 📍 **Location:** London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Applied AI, Research Engineer ](https://job-boards.greenhouse.io/anthropic/jobs/5390811008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Applied Scientist, Engineering](https://job-boards.greenhouse.io/anthropic/jobs/5468939008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Data Infra Engineer, Pretraining](https://job-boards.greenhouse.io/anthropic/jobs/4973067008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [DevOps / AgentOps Engineer, GTM Systems](https://job-boards.greenhouse.io/anthropic/jobs/5392856008) — Anthropic
+- 📍 **Location:** New York City, NY; San Francisco, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) — Anthropic
+- 📍 **Location:** New York City, NY; San Francisco, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://job-boards.greenhouse.io/anthropic/jobs/5456018008) — Anthropic
+- 📍 **Location:** Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC
+- 🕒 **Posted:** 2026-12-10
+
+### [IT Systems Engineer, Client Platform Engineer, macOS](https://job-boards.greenhouse.io/anthropic/jobs/5445625008) — Anthropic
+- 📍 **Location:** Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC
+- 🕒 **Posted:** 2026-12-10
+
+### [IT Systems Engineer, Mobile Client Platform Engineer ](https://job-boards.greenhouse.io/anthropic/jobs/5396384008) — Anthropic
+- 📍 **Location:** Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC
+- 🕒 **Posted:** 2026-12-10
+
+### [Machine Learning Infrastructure Engineer, Safeguards Research](https://job-boards.greenhouse.io/anthropic/jobs/5364804008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [ML/Research Engineer, Safeguards](https://job-boards.greenhouse.io/anthropic/jobs/4949336008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Product Engineer, Finetuning ](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) — Anthropic
+- 📍 **Location:** New York City, NY; San Francisco, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Beneficial Deployments](https://job-boards.greenhouse.io/anthropic/jobs/5485188008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Code RL (Reinforcement Learning)](https://job-boards.greenhouse.io/anthropic/jobs/5254364008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Discovery](https://job-boards.greenhouse.io/anthropic/jobs/4669581008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Interpretability](https://job-boards.greenhouse.io/anthropic/jobs/4980430008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Knowledge Team](https://job-boards.greenhouse.io/anthropic/jobs/4017331008) — Anthropic
+- 📍 **Location:** Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Machine Learning (Reinforcement Learning) ](https://job-boards.greenhouse.io/anthropic/jobs/4613568008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Machine Learning (RL Velocity)](https://job-boards.greenhouse.io/anthropic/jobs/5198108008) — Anthropic
+- 📍 **Location:** Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Performance Engineer, RL Distributed Systems](https://job-boards.greenhouse.io/anthropic/jobs/5438030008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Post-Training Model Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5198255008) — Anthropic
+- 📍 **Location:** San Francisco, CA | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Pretraining Scaling](https://job-boards.greenhouse.io/anthropic/jobs/4938432008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, Production Model Post-Training](https://job-boards.greenhouse.io/anthropic/jobs/4613592008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer/Research Scientist, Computer Use](https://job-boards.greenhouse.io/anthropic/jobs/5285246008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Research Scientist, Finetuning](https://job-boards.greenhouse.io/anthropic/jobs/5489567008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Research Scientist, RL Frontiers](https://job-boards.greenhouse.io/anthropic/jobs/5438044008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [ Research Engineer / Research Scientist, Tokens](https://job-boards.greenhouse.io/anthropic/jobs/4951814008) — Anthropic
+- 📍 **Location:** New York City, NY; New York City, NY | Seattle, WA; San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer, RL Engineering](https://job-boards.greenhouse.io/anthropic/jobs/4952051008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Scientist, Alignment](https://job-boards.greenhouse.io/anthropic/jobs/4631822008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Scientist, Pretraining](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) — Anthropic
+- 📍 **Location:** Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Engineer / Scientist,  Pretraining Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5506000008) — Anthropic
+- 📍 **Location:** New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Research Scientist, Life Sciences (Computational Chemistry)](https://job-boards.greenhouse.io/anthropic/jobs/5461863008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Beneficial Deployments ](https://job-boards.greenhouse.io/anthropic/jobs/4942024008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Business Technology](https://job-boards.greenhouse.io/anthropic/jobs/5400153008) — Anthropic
+- 📍 **Location:** New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Model-to-Product Behavior Engineering](https://job-boards.greenhouse.io/anthropic/jobs/5487188008) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Research Productivity](https://job-boards.greenhouse.io/anthropic/jobs/5283063008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Research Tools](https://job-boards.greenhouse.io/anthropic/jobs/4981828008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, Tokens and Prompt Structures](https://job-boards.greenhouse.io/anthropic/jobs/5421263008) — Anthropic
+- 📍 **Location:** San Francisco, CA | New York City, NY
+- 🕒 **Posted:** 2026-12-10
+
+### [Software Engineer, ML (MLOps)](https://boards.greenhouse.io/apptronik/jobs/6288624004?gh_jid=6288624004) — Apptronik
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-10
+
+### [Forward Deployed Engineer, Onboarding](https://job-boards.greenhouse.io/assemblyai/jobs/4759840005) — AssemblyAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-03
+
+### [Forward Deployed Engineer, Partnerships](https://job-boards.greenhouse.io/assemblyai/jobs/4755192005) — AssemblyAI
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-11-30
+
+### [Forward Deployed Engineer, Triage](https://job-boards.greenhouse.io/assemblyai/jobs/4747340005) — AssemblyAI
+- 📍 **Location:** San Francisco 
+- 🕒 **Posted:** 2026-11-30
+
+### [Back-End Engineer - Fleet Management](https://job-boards.greenhouse.io/atoms/jobs/8980605002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Full-Stack Engineer - Fleet Management](https://job-boards.greenhouse.io/atoms/jobs/8980601002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff](https://job-boards.greenhouse.io/atoms/jobs/8980600002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff - AI Research](https://job-boards.greenhouse.io/atoms/jobs/8951954002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff - Applied AI](https://job-boards.greenhouse.io/atoms/jobs/8950505002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer - Customer Lifecycle](https://job-boards.greenhouse.io/atoms/jobs/8584382002) — Atoms
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer - Money Engineering](https://job-boards.greenhouse.io/atoms/jobs/8567713002) — Atoms
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-11
+
+### [Bioinformatics / Data Scientist](https://job-boards.greenhouse.io/axle/jobs/5274568007) — Axle
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-11-30
+
+### [AI Infrastructure Engineer](https://job-boards.greenhouse.io/axon/jobs/7810798003) — Axon
+- 📍 **Location:** Boston, Massachusetts, United States; San Francisco, California, United States; Scottsdale, Arizona, United States; Seattle, Washington, United States
+- 🕒 **Posted:** 2026-12-11
+
+### [Deployment Engineer II, Fusus](https://job-boards.greenhouse.io/axon/jobs/6592813003) — Axon
+- 📍 **Location:** San Francisco, California, United States
+- 🕒 **Posted:** 2026-12-11
+
+### [Data Scientist](https://job-boards.greenhouse.io/chaosindustries/jobs/5213648007) — CHAOS Industries
+- 📍 **Location:** San Francisco, California, United States
+- 🕒 **Posted:** 2026-12-09
+
+### [Data Scientist - Applied AI](https://job-boards.greenhouse.io/chaosindustries/jobs/5209420007) — CHAOS Industries
+- 📍 **Location:** San Francisco, California, United States
+- 🕒 **Posted:** 2026-12-09
+
+### [AI/ML Engineer](https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002) — Chime
+- 📍 **Location:** Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Deposits & Insights](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) — Chime
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Financial Platform](https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002) — Chime
+- 📍 **Location:** New York, NY, USA; San Francisco, CA, USA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Growth](https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002) — Chime
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Infrastructure](https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002) — Chime
+- 📍 **Location:** Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Infrastructure Platform ](https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002) — Chime
+- 📍 **Location:** Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Lending](https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002) — Chime
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Engineer, Trust & Safety](https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002) — Chime
+- 📍 **Location:** Chicago, IL, USA; San Francisco, CA, USA
+- 🕒 **Posted:** 2026-11-30
+
+### [Software Development Engineer II, Infrastructure](https://job-boards.greenhouse.io/clear/jobs/8381598) — CLEAR
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-09
+
+### [Backend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8967463002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Back-End Engineer - Fleet Management](https://job-boards.greenhouse.io/cssmerge/jobs/8982051002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Frontend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8583309002) — Atoms
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-11
+
+### [Full Stack Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8982048002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Full-Stack Engineer - Fleet Management](https://job-boards.greenhouse.io/cssmerge/jobs/8980602002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff](https://job-boards.greenhouse.io/cssmerge/jobs/8982050002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff - AI Research](https://job-boards.greenhouse.io/cssmerge/jobs/8951969002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Member of Technical Staff - Applied AI](https://job-boards.greenhouse.io/cssmerge/jobs/8950506002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer - Customer Lifecycle](https://job-boards.greenhouse.io/cssmerge/jobs/8767297002) — Atoms
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer - Money Engineering](https://job-boards.greenhouse.io/cssmerge/jobs/8457896002) — Atoms
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer - Networking](https://job-boards.greenhouse.io/cssmerge/jobs/8982046002) — Atoms
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Forward Deployed Solution Engineer](https://job-boards.greenhouse.io/ddome/jobs/8985278002) — DataDome
+- 📍 **Location:** US - Remote
+- 🕒 **Posted:** 2026-12-14
+
+### [Platform Engineer](https://job-boards.greenhouse.io/defenseunicorns/jobs/5227539007) — Defense Unicorns
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-04
+
+### [Solution Architect - Autonomous Systems & Industrial Base (ComS058)](https://job-boards.greenhouse.io/defenseunicorns/jobs/5217320007) — Defense Unicorns
+- 📍 **Location:** San Francisco Or Los Angeles, CA 
+- 🕒 **Posted:** 2026-12-14
+
+### [Machine Learning Engineer - Agentic AI](https://job-boards.greenhouse.io/didi/jobs/8477977) — DiDi Global
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Autonomy Platform Engineer](https://job-boards.greenhouse.io/doordashusa/jobs/8225722) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Embedded Software Engineer (Firmware) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8122134) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Member of Technical Staff - Applied AI](https://job-boards.greenhouse.io/doordashusa/jobs/8105894) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Robotics Software Engineer - Labs, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6682078) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Backend (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8138486) — DoorDash
+- 📍 **Location:** San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Backend - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/6599474) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Cloud Infrastructure](https://job-boards.greenhouse.io/doordashusa/jobs/8180903) — DoorDash
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Code Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8202736) — DoorDash
+- 📍 **Location:** San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) — DoorDash
+- 📍 **Location:** San Francisco, CA; Seattle, WA
 - 🕒 **Posted:** 2026-12-05
 
-### [Member of Technical Staff, Product](https://jobs.ashbyhq.com/XDOF/666195c9-3775-45bd-8f92-725ef2d2cad9) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Data and AI Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192187) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-08
 
-### [Member of Technical Staff, Humanoid Engineer](https://jobs.ashbyhq.com/XDOF/313b9f27-74c1-4c71-844f-4dadecdc6082) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Data Engineering](https://job-boards.greenhouse.io/doordashusa/jobs/8192116) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-08
 
-### [Member of Technical Staff, Vision / Language Engineer](https://jobs.ashbyhq.com/XDOF/1e7de4e3-094f-4267-876d-2ccb8b2246eb) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Data Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8191886) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY
+- 🕒 **Posted:** 2026-12-08
 
-### [Member of Technical Staff, Robotics Data](https://jobs.ashbyhq.com/XDOF/73ac48fd-1c6d-4ff5-b16e-87c9f6ec382d) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineer, Full Stack - Developer Insights](https://job-boards.greenhouse.io/doordashusa/jobs/8207877) — DoorDash
+- 📍 **Location:** San Francisco, CA; New York, NY; Los Angeles, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-12
 
-### [Member of Technical Staff, Perception](https://jobs.ashbyhq.com/XDOF/e3c4b9ed-94ca-40b1-a432-d8eda69949af) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
+### [Software Engineering, Android (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8161616) — DoorDash
+- 📍 **Location:** San Francisco, CA; New York City, NY;  Sunnyvale, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-08
 
-### [Member of Technical Staff, Software Generalist](https://jobs.ashbyhq.com/XDOF/4d9ed8f5-1c0a-4595-a5db-c93a27a28a7f) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, Robotics Control (Whole Body Control)](https://jobs.ashbyhq.com/XDOF/d5a4d112-7706-4ef3-8e92-b0c38c3302c2) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, Robotics System Integration](https://jobs.ashbyhq.com/XDOF/7d4bc745-b82f-4f49-8550-c9c07367c799) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, Robotics Infrastructure](https://jobs.ashbyhq.com/XDOF/172822f8-ad37-49f4-93b3-59eb5dfb45d9) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, Vision/Language Research](https://jobs.ashbyhq.com/XDOF/f0bd8c25-6e7c-4977-ba03-99340f9b742f) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, Embodied Capabilities](https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-03
-
-### [Member of Technical Staff, RL Training & Environments](https://jobs.ashbyhq.com/XDOF/b3a70bea-80f6-4cb8-8cb5-23566a4a7d34) — xdof
-- 📍 **Location:** San Mateo On-site
-- 🕒 **Posted:** 2026-12-01
-
-### [Member of Technical Staff, Embedded Systems](https://jobs.ashbyhq.com/XDOF/c4a4b6e0-d657-4a59-9203-fe2a1cb0832f) — xdof
-- 📍 **Location:** San Mateo Hybrid
+### [Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8141072) — DoorDash
+- 📍 **Location:** Sunnyvale, CA; San Francisco, CA; Seattle, WA; New York, NY
 - 🕒 **Posted:** 2026-12-07
 
-### [Member of Technical Staff, Embedded Algorithms](https://jobs.ashbyhq.com/XDOF/cc6173db-0c67-4f4b-ac35-60a47cf48a36) — xdof
-- 📍 **Location:** San Mateo On-site
+### [Software Engineer, ML Infrastructure (MDX)](https://job-boards.greenhouse.io/doordashusa/jobs/8283735) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA; Seattle, WA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Planning & Controls - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046982) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Reliability Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8304878) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Robotics Infrastructure - Autonomy & Robotics, DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8046909) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer, Spark Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8192190) — DoorDash
+- 📍 **Location:** San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York City, NY
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer, Storage](https://job-boards.greenhouse.io/doordashusa/jobs/8024644) — DoorDash
+- 📍 **Location:** San Francisco, CA; Seattle, WA; New York, NY
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer, Storage - Distributed Caching](https://job-boards.greenhouse.io/doordashusa/jobs/8191134) — DoorDash
+- 📍 **Location:** San Francisco, CA; Seattle, WA; New York, NY
+- 🕒 **Posted:** 2026-12-01
+
+### [Software Engineer, Visualization Tools | DoorDash Labs ](https://job-boards.greenhouse.io/doordashusa/jobs/8212984) — DoorDash
+- 📍 **Location:** San Francisco, CA; Seattle, WA; New York, NY
+- 🕒 **Posted:** 2026-12-01
+
+### [Platform Engineer](https://job-boards.greenhouse.io/drweng/jobs/8469580) — DRW
+- 📍 **Location:** Chicago, London, New York City
+- 🕒 **Posted:** 2026-12-09
+
+### [AI Research Engineer, New PhD Graduate ](https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8883870002) — Duolingo
+- 📍 **Location:** Pittsburgh, PA; New York, NY
+- 🕒 **Posted:** 2026-12-11
+
+### [Forward Deployed Lawyer ](https://job-boards.greenhouse.io/eudia/jobs/4234525009) — Eudia
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-30
+
+### [Full Stack Engineer, Growth](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4260584009) — Fanatics
+- 📍 **Location:** Los Angeles, CA, United States; New York, NY, United States
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer, Service & Operations](https://job-boards.greenhouse.io/figureai/jobs/4713838006) — Figure
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Applied Scientist III](https://job-boards.greenhouse.io/garnerhealth/jobs/6141361004) — Garner Health
+- 📍 **Location:** New York City, New York
+- 🕒 **Posted:** 2026-12-07
+
+### [Applied Scientist III](https://job-boards.greenhouse.io/garnerhealth/jobs/6121272004) — Garner Health
+- 📍 **Location:** New York City, New York
+- 🕒 **Posted:** 2026-12-07
+
+### [Associate Applied Scientist](https://job-boards.greenhouse.io/garnerhealth/jobs/6174213004) — Garner Health
+- 📍 **Location:** New York City, New York
+- 🕒 **Posted:** 2026-12-07
+
+### [Associate Software Engineer](https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004) — Garner Health
+- 📍 **Location:** New York City, New York
+- 🕒 **Posted:** 2026-12-07
+
+### [Engineer, Backend](https://job-boards.greenhouse.io/gingerlabsinc/jobs/5410136008) — Notability
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-04
+
+### [Intermediate Backend Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) — GitLab
+- 📍 **Location:** Remote, Canada; Remote, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Intermediate Fullstack Engineer, Subscription Lifecycle ](https://job-boards.greenhouse.io/gitlab/jobs/8922249002) — GitLab
+- 📍 **Location:** Remote, Canada; Remote, United States
+- 🕒 **Posted:** 2026-12-01
+
+### [Solutions Architect](https://job-boards.greenhouse.io/gitlab/jobs/8943104002) — GitLab
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-02
+
+### [Solutions Architect (Singapore)](https://job-boards.greenhouse.io/gitlab/jobs/8977518002) — GitLab
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-09
+
+### [Enterprise Solutions Engineer, East](https://job-boards.greenhouse.io/gleanwork/jobs/4755859005) — Glean
+- 📍 **Location:** Remote - US
+- 🕒 **Posted:** 2026-12-07
+
+### [Enterprise Solutions Engineer, Texas](https://job-boards.greenhouse.io/gleanwork/jobs/4755877005) — Glean
+- 📍 **Location:** Remote - US
+- 🕒 **Posted:** 2026-12-07
+
+### [ Enterprise Solutions Engineer, West](https://job-boards.greenhouse.io/gleanwork/jobs/4755916005) — Glean
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer – Frontend](https://job-boards.greenhouse.io/heartflowinc/jobs/6262467004) — HeartFlow
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-07
+
+### [Platform Engineer](https://job-boards.greenhouse.io/hiddenlayer/jobs/4953694007) — HiddenLayer
+- 📍 **Location:** Remote- US
+- 🕒 **Posted:** 2026-12-10
+
+### [Artificial Intelligence / Machine Learning Engineer - Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8802717002) — iCapital Network
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-14
+
+### [Power Solution Architect – California & West Region USA](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4457701009) — IEM
+- 📍 **Location:** Fremont, California, United States
+- 🕒 **Posted:** 2026-12-01
+
+### [GTM Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8374568) — Fin
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-01
+
+### [Front End Software Engineer](https://www.janestreet.com/join-jane-street/apply/6184529002?gh_jid=6184529002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Machine Learning Engineer](https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Machine Learning Research Engineer](https://www.janestreet.com/join-jane-street/apply/6485460002?gh_jid=6485460002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/8384490002?gh_jid=8384490002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer](https://www.janestreet.com/join-jane-street/apply/4274288002?gh_jid=4274288002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer ](https://www.janestreet.com/join-jane-street/apply/8594541002?gh_jid=8594541002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [Software Engineer / Writer](https://www.janestreet.com/join-jane-street/apply/7604415002?gh_jid=7604415002) — Jane Street
+- 📍 **Location:** New York, New York, United States
+- 🕒 **Posted:** 2026-12-08
+
+### [IT Infrastructure Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6103028004) — kairospower
+- 📍 **Location:** Alameda, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Platform Automation and Infrastructure Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6240939004) — kairospower
+- 📍 **Location:** Alameda, CA or Remote
+- 🕒 **Posted:** 2026-12-09
+
+### [Software Engineer, Modeling and Simulation](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) — kairospower
+- 📍 **Location:** Alameda, CA or Remote
+- 🕒 **Posted:** 2026-12-09
+
+### [Data Scientist](https://job-boards.greenhouse.io/koboldmetals/jobs/4305917005) — KoBold Metals
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-07
+
+### [Data Scientist, United Kingdom](https://job-boards.greenhouse.io/koboldmetals/jobs/4677631005) — KoBold Metals
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-07
+
+### [Software Engineer (All Levels)](https://job-boards.greenhouse.io/koboldmetals/jobs/4510145005) — KoBold Metals
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-11
+
+### [DevOps Engineer - Infrastructure](https://job-boards.greenhouse.io/kodiak/jobs/4529841009) — Kodiak Robotics
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-01
+
+### [Machine Learning Research Scientist, Open-Endedness](https://job-boards.greenhouse.io/lilasciences/jobs/4215959009) — Lila Sciences
+- 📍 **Location:** San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Machine Learning Scientist, BioML](https://job-boards.greenhouse.io/lilasciences/jobs/4395729009) — Lila Sciences
+- 📍 **Location:** San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Machine Learning Scientist, Protein Design](https://job-boards.greenhouse.io/lilasciences/jobs/4505107009) — Lila Sciences
+- 📍 **Location:** San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [ML Research Engineer, Performance Optimization](https://job-boards.greenhouse.io/lilasciences/jobs/4455701009) — Lila Sciences
+- 📍 **Location:** Cambridge, MA USA; San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [ML Scientist, Retrieval & RAG for Scientific Literature](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) — Lila Sciences
+- 📍 **Location:** Cambridge, MA USA; San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Research Engineer, Scientific Data & Workflow Infrastructure](https://job-boards.greenhouse.io/lilasciences/jobs/4286513009) — Lila Sciences
+- 📍 **Location:** Cambridge, MA USA; San Francisco, CA USA
+- 🕒 **Posted:** 2026-12-07
+
+### [Research Scientist / Research Engineer, Automated Safety](https://job-boards.greenhouse.io/lilasciences/jobs/4423488009) — Lila Sciences
+- 📍 **Location:** Cambridge, MA USA; London, UK; San Francisco, CA USA
 - 🕒 **Posted:** 2026-12-07
