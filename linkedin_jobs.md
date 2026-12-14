@@ -1,76 +1,60 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-14 19:18 UTC*
+*Last updated: 2026-12-14 20:18 UTC*
 
-**17 new role(s)** since last run · 23 total in last 1h
+**13 new role(s)** since last run · 24 total in last 1h
 
-### [Applied Machine Learning Engineer](https://www.linkedin.com/jobs/view/4502227126/) — Few&Far
-- 📍 **Location:** New York City Metropolitan Area
+### [Data Scientist III](https://www.linkedin.com/jobs/view/4501032337/) — Russell Tobin
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $80.12/hr - $84.69/hr
 - 🕒 **Posted:** 2026-12-14
 
-### [Member of Technical Staff, Research](https://www.linkedin.com/jobs/view/4502221503/) — Actively
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [AI Research Scientist | Machine Learning | Deep Learning |Natural Language Processing | LLM | Hybrid | San Jose, CA](https://www.linkedin.com/jobs/view/4501265429/) — Enigma
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [ML Engineer: LLM Interpretability & Systems](https://www.linkedin.com/jobs/view/4502222274/) — Calyptus
+### [Applied AI Solutions Engineer (Sales & Solution)](https://www.linkedin.com/jobs/view/4500333341/) — Alpharun
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer, Data Platform](https://www.linkedin.com/jobs/view/4500326322/) — Gridware
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $170,000.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-14
-
-### [Entry Level Software Engineer - Flight Software and Computer Vision](https://www.linkedin.com/jobs/view/4501563362/) — Trinzic
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer – Autonomy](https://www.linkedin.com/jobs/view/4500324576/) — TPMAI
-- 📍 **Location:** Alameda, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [AI Factory CPU focused Solutions Architect](https://www.linkedin.com/jobs/view/4404243239/) — NVIDIA
+### [Software Engineer (Apps) 4](https://www.linkedin.com/jobs/view/4502223727/) — eTeam
 - 📍 **Location:** Santa Clara, CA
+- 💰 **Salary:** $78.00/hr - $79.00/hr
 - 🕒 **Posted:** 2026-12-14
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4497676201/) — Strategic Employment Partners (SEP)
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $180,000.00/yr - $225,000.00/yr
+### [Research Engineer, Polaris, DeepMind](https://www.linkedin.com/jobs/view/4501274479/) — Google DeepMind
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer, Data Protection](https://www.linkedin.com/jobs/view/4502228411/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
+### [Data Scientist III](https://www.linkedin.com/jobs/view/4497825702/) — Russell Tobin
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $141.14/hr - $141.14/hr
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Development Engineer II, AWS GuardDuty](https://www.linkedin.com/jobs/view/4502208897/) — Amazon Web Services (AWS)
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4501276429/) — Inspiration Global
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4502212951/) — Goliath Partners
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4494016332/) — Expert Executive Recruiters (EER Global)
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-14
 
-### [Java Software Developer L1](https://www.linkedin.com/jobs/view/4499500822/) — BeaconFire Inc.
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
+### [Backend Engineer - Python & Generative AI](https://www.linkedin.com/jobs/view/4502230539/) — ApTask
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Oracle Integration Cloud Engineer](https://www.linkedin.com/jobs/view/4502237138/) — W3Global
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $55.00/hr - $60.00/hr
+### [Azure Cloud Full Stack Developer](https://www.linkedin.com/jobs/view/4501280227/) — Yochana
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer, Augmented Reality, Level 4](https://www.linkedin.com/jobs/view/4493687861/) — Snap Inc.
+### [Frontend Developer – Sitecore JSS / Next.js( W2 )](https://www.linkedin.com/jobs/view/4501273395/) — Ace Technologies
+- 📍 **Location:** Jersey City, NJ
+- 🕒 **Posted:** 2026-12-14
+
+### [Solution Architect (Cloud)](https://www.linkedin.com/jobs/view/4501261974/) — Contech Systems Inc.
+- 📍 **Location:** Newark, NJ
+- 💰 **Salary:** $65.00/hr - $100.00/hr
+- 🕒 **Posted:** 2026-12-14
+
+### [AWS DevOps Engineer | SFO, CA | Contract](https://www.linkedin.com/jobs/view/4501268699/) — Healthcare Triangle, Inc.
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Embedded Software Engineer](https://www.linkedin.com/jobs/view/4501268645/) — Cypress HCM
 - 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [VMware vSphere Infrastructure Engineer with Python/Terraform Exp.](https://www.linkedin.com/jobs/view/4502220513/) — 1ST-RECRUIT LLC, An E-Verified Company
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4502211977/) — Goliath Partners
-- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-14
