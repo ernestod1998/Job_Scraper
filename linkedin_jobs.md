@@ -1,105 +1,94 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-14 17:18 UTC*
+*Last updated: 2026-12-14 18:17 UTC*
 
-**23 new role(s)** since last run · 24 total in last 1h
+**21 new role(s)** since last run · 36 total in last 1h
 
-### [Research Software Engineer](https://www.linkedin.com/jobs/view/4497364020/) — Murphy Talent Group
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-14
-
-### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4501932532/) — UVeye
-- 📍 **Location:** Teaneck, NJ
-- 🕒 **Posted:** 2026-12-14
-
-### [Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4469538380/) — Capital One
+### [Machine Learning Engineer - Ads Pangle - USDS](https://www.linkedin.com/jobs/view/4502217375/) — TikTok USDS Joint Venture
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Member of Technical Staff (ML Engineer, Recommendations & User Modeling)](https://www.linkedin.com/jobs/view/4467899618/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
+### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4500324319/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4501254148/) — Murphy Talent Group
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-14
-
-### [Member of Technical Staff (TPM, Inference)](https://www.linkedin.com/jobs/view/4467892770/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $195,000.00/yr - $310,000.00/yr
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer, Infrastructure (SF)](https://www.linkedin.com/jobs/view/4501986723/) — General Medicine
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4500316462/) — Imagry | Autonomous Driving
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $180,000.00/yr - $200,000.00/yr
-- 🕒 **Posted:** 2026-12-14
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4501237998/) — Colossus Technologies Group
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/3819719843/) — StreetID
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer – Business Facing Tech Team at Boutique Hedge Fund](https://www.linkedin.com/jobs/view/4500314505/) — Mondrian Alpha
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-14
-
-### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4485946536/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Forward-Deployed Engineer (SF)](https://www.linkedin.com/jobs/view/4496765304/) — Stand8 Technology Consulting
-- 📍 **Location:** San Francisco County, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4501246507/) — Diverse Lynx
+### [Machine Learning Engineer | Python | Pytorch | Distributed Training | Optimisation | GPU | Hybrid, San Jose, CA](https://www.linkedin.com/jobs/view/4501258612/) — Enigma
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Product Engineer - Full Stack](https://www.linkedin.com/jobs/view/4501983923/) — noto
+### [Member of Technical Staff (AI Researcher)](https://www.linkedin.com/jobs/view/4468006518/) — Perplexity
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $220,000.00/yr - $485,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Member of Technical Staff (AI Researcher)](https://www.linkedin.com/jobs/view/4467897648/) — Perplexity
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Artificial Intelligence / Machine Learning Engineer - Associate](https://www.linkedin.com/jobs/view/4502206444/) — iCapital
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4500302777/) — Mitchell Martin Inc.
+### [FPGA Machine Learning Engineer](https://www.linkedin.com/jobs/view/4499707442/) — Fintal Partners
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $20.00/hr - $30.00/hr
+- 💰 **Salary:** $500,000.00/yr - $1,000,000.00/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer, Geo, Computer Vision](https://www.linkedin.com/jobs/view/4501262109/) — Google
+### [Data Scientist III](https://www.linkedin.com/jobs/view/4501032337/) — Russell Tobin
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $80.12/hr - $84.69/hr
+- 🕒 **Posted:** 2026-12-14
+
+### [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](https://www.linkedin.com/jobs/view/4469551012/) — Capital One
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Machine Learning Researcher : 26-03711](https://www.linkedin.com/jobs/view/4501264171/) — CHEManager International
 - 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4500301977/) — Mitchell Martin Inc.
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $31.00/hr - $41.00/hr
+### [Computer Vision Researcher : 26-03710](https://www.linkedin.com/jobs/view/4501262229/) — CHEManager International
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Linux Infrastructure Engineer with AWS](https://www.linkedin.com/jobs/view/4500307404/) — TechNeptune Consulting Inc.
-- 📍 **Location:** Paramus, NJ
+### [Forward Deployed Engineer (180K-200K) at AI Aspire](https://www.linkedin.com/jobs/view/4500314780/) — Refer
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Computational Neuroscientist (AI Training) - Remote](https://www.linkedin.com/jobs/view/4501252407/) — YO AI Labs
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $100.00/hr - $180.00/hr
-- 🕒 **Posted:** 2026-12-14
-
-### [Data Scientist II - Big Data R&D, Identity Graph & Deceased Monitoring](https://www.linkedin.com/jobs/view/4462490896/) — Socure
+### [Data Scientist II, Fraud & Risk](https://www.linkedin.com/jobs/view/4477880938/) — Socure
 - 📍 **Location:** New York, NY
 - 💰 **Salary:** $140,000.00/yr - $170,000.00/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Forward Deployed Engineer - RiskOS Agents](https://www.linkedin.com/jobs/view/4455335470/) — Socure
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $250,000.00/yr - $280,000.00/yr
+### [Deep Learning Researcher](https://www.linkedin.com/jobs/view/4494947302/) — Fintal Partners
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Solutions Engineer - NYC](https://www.linkedin.com/jobs/view/4500323047/) — Frontify
+### [Forward Deployed Engineer | Python | API's | AWS | Docker | Kubernetes | Hybrid | San Francisco, CA](https://www.linkedin.com/jobs/view/4501270064/) — Enigma
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [AVP, Backend Software Engineer - AWS / Cloud Native](https://www.linkedin.com/jobs/view/4460837484/) — LPL Financial
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $135,000.00/yr - $160,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4493918256/) — The Cypress Group
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Member of Technical Staff (Software Engineer, Computer Growth)](https://www.linkedin.com/jobs/view/4468007511/) — Perplexity
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer (FDE), Physical Engineering - SF](https://www.linkedin.com/jobs/view/4501252886/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $302,000.00/yr - $335,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [AI Product Engineer](https://www.linkedin.com/jobs/view/4501256673/) — Besty AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer (FDE), Physical Engineering - NYC](https://www.linkedin.com/jobs/view/4501259469/) — OpenAI
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $302,000.00/yr - $335,000.00/yr
 - 🕒 **Posted:** 2026-12-14
