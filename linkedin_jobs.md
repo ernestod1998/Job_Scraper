@@ -1,65 +1,118 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-14 22:18 UTC*
+*Last updated: 2026-12-14 23:18 UTC*
 
-**15 new role(s)** since last run · 33 total in last 1h
+**27 new role(s)** since last run · 29 total in last 1h
 
-### [Applied Scientist, Safety AI](https://www.linkedin.com/jobs/view/4502251118/) — Samsara
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Forward Deployment Engineer](https://www.linkedin.com/jobs/view/4502232719/) — Techsara Solutions
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Enterprise AI Solutions Architect](https://www.linkedin.com/jobs/view/4501275821/) — Slalom
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Enterprise AI Solutions Architect](https://www.linkedin.com/jobs/view/4501273936/) — Slalom
+### [Research Engineer / Research Scientist, Finetuning](https://www.linkedin.com/jobs/view/4501288721/) — Anthropic
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-14
 
-### [Applied Scientist, Safety AI](https://www.linkedin.com/jobs/view/4502233904/) — Samsara
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Developer - Cloud Infrastructure](https://www.linkedin.com/jobs/view/4502234870/) — ServiceNow
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-14
-
-### [Machine Learning Engineer III - Digital and Technology Partners - Hybrid](https://www.linkedin.com/jobs/view/4501288374/) — Mount Sinai Health System
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4501270796/) — Ecotal
+### [Research Engineer / Scientist, Pretraining](https://www.linkedin.com/jobs/view/4501293460/) — Anthropic
 - 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-14
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4500342540/) — VNS Health
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498238898/) — Protouch Staffing
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Applied Scientist II - AMZ18496.14](https://www.linkedin.com/jobs/view/4500344586/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Blockchain Engineer - Software Engineering](https://www.linkedin.com/jobs/view/4483283125/) — Morgan Stanley
+### [Software Engineer, Agents](https://www.linkedin.com/jobs/view/4502260335/) — Mirage
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $175,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Applied Scientist, Advertiser Growth Engine](https://www.linkedin.com/jobs/view/4500347666/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-14
 
-### [Azure Cloud Full Stack Developer : W2 role](https://www.linkedin.com/jobs/view/4502242328/) — Raas Infotek
-- 📍 **Location:** New York, NY
+### [Research Engineer, Visual Safety](https://www.linkedin.com/jobs/view/4501290512/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-14
 
-### [Data Scientist / Analytics Engineer -Hybrid (W2 only) -Temple Terrace, FL; Irving, TX; Basking Ridge, NJ; or Ashburn, VA](https://www.linkedin.com/jobs/view/4500331971/) — Cygnus Professionals Inc.
-- 📍 **Location:** Newark, NJ
+### [SEO Data Scientist](https://www.linkedin.com/jobs/view/4500354176/) — eBay
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Applied Scientist, Safety AI](https://www.linkedin.com/jobs/view/4502251117/) — Samsara
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-14
-
-### [Software Engineer - Flight Test & Validation - Delivery Drones](https://www.linkedin.com/jobs/view/4501290084/) — Skyrocket Venture
+### [Data Scientist, Growth Marketing](https://www.linkedin.com/jobs/view/4502270016/) — Notion
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-14
 
-### [Enterprise AI Solutions Architect](https://www.linkedin.com/jobs/view/4501293063/) — Slalom
+### [Research Engineer](https://www.linkedin.com/jobs/view/4502244930/) — Goliath Partners
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Scientist II (US) FCRM Modeling](https://www.linkedin.com/jobs/view/4502270048/) — TD
 - 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Data Scientist, Growth Marketing](https://www.linkedin.com/jobs/view/4502261552/) — Notion
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Research Engineer / Scientist, Pretraining Alignment](https://www.linkedin.com/jobs/view/4501295342/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Research Engineer, Evals](https://www.linkedin.com/jobs/view/4502252540/) — Footprint
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $140,000.00/yr - $170,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, Data Infrastructure](https://www.linkedin.com/jobs/view/4502248545/) — People Culture Talent
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $150,000.00/yr - $350,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer – Payments / Banking](https://www.linkedin.com/jobs/view/4501295047/) — Excelon Solutions
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $120.00/yr - $140.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, AI Developer Platform](https://www.linkedin.com/jobs/view/4502253614/) — Mirage
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [AI-Native Software Engineer](https://www.linkedin.com/jobs/view/4499061236/) — Hone Health
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineering, (MTS) Identity Access Management (Mulesoft)](https://www.linkedin.com/jobs/view/4502254067/) — Salesforce
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer, Backend, Billing](https://www.linkedin.com/jobs/view/4502262305/) — Ramp
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Software Engineer 2, Search Backend](https://www.linkedin.com/jobs/view/4500357081/) — eBay
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-14
+
+### [Product Engineer (Full-Stack)](https://www.linkedin.com/jobs/view/4502264079/) — Lantern
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4502243833/) — Lantern
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $175,000.00/yr - $215,000.00/yr
+- 🕒 **Posted:** 2026-12-14
+
+### [Product Engineer, Finetuning](https://www.linkedin.com/jobs/view/4501285771/) — Anthropic
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-14
+
+### [GitHub Enterprise Platform Engineer](https://www.linkedin.com/jobs/view/4500338884/) — eBay
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-14
+
+### [Research Engineer](https://www.linkedin.com/jobs/view/4502264363/) — Goliath Partners
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-14
+
+### [Customer Engineer](https://www.linkedin.com/jobs/view/4502258056/) — Hex
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-14
