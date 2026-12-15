@@ -1,16 +1,12 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-15 12:11 UTC*
+*Last updated: 2026-12-15 23:46 UTC*
 
-**3 new role(s)** since last run · 6 total in recent Bluesky hiring posts
+**2 new role(s)** since last run · 7 total in recent Bluesky hiring posts
 
-### [Software Engineer II, Backend now open](https://bsky.app/profile/tryremote.bsky.social/post/3n4oyrsrobu22) — Spotnana
-- 📍 **Location:** Remote (US)
+### [Machine Learning Engineer, Siri Agentic Evaluation](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n4q54cjj7e2q) — Apple
+- 📍 **Location:** Cupertino, California, United States
 - 🕒 **Posted:** 2026-12-15
 
-### [Software Engineer opportunity](https://bsky.app/profile/tryremote.bsky.social/post/3n4os3avdd52v) — BHG Financial in Remote - United States
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-14
-
-### [Member of Technical Staff - Comput..](https://bsky.app/profile/hireincrypto.bsky.social/post/3n4peyu6efr2d) — Hyperbolic
-- 📍 **Location:** Hybrid (San Francisco, Uni
+### [AI Software Engineer](https://bsky.app/profile/spotdhire.bsky.social/post/3n4ppoucho22h) — Ensono
+- 📍 **Location:** Remote
 - 🕒 **Posted:** 2026-12-15
