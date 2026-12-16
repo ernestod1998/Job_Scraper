@@ -1,12 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-15 23:46 UTC*
+*Last updated: 2026-12-16 07:27 UTC*
 
-**2 new role(s)** since last run · 7 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 7 total in recent Bluesky hiring posts
 
-### [Machine Learning Engineer, Siri Agentic Evaluation](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n4q54cjj7e2q) — Apple
-- 📍 **Location:** Cupertino, California, United States
-- 🕒 **Posted:** 2026-12-15
-
-### [AI Software Engineer](https://bsky.app/profile/spotdhire.bsky.social/post/3n4ppoucho22h) — Ensono
-- 📍 **Location:** Remote
+### [Software Engineer, Delivery / CD (San Francisco)](https://bsky.app/profile/giveinterview.bsky.social/post/3n4rbsu6ko626) — OpenAI
+- 📍 **Location:** Data Engineer, People Innovation Labs (San Francisco · Hybrid)
 - 🕒 **Posted:** 2026-12-15
