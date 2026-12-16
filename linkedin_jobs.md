@@ -1,80 +1,41 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-16 19:18 UTC*
+*Last updated: 2026-12-16 20:18 UTC*
 
-**19 new role(s)** since last run · 35 total in last 1h
+**9 new role(s)** since last run · 20 total in last 1h
 
-### [Marketing Data Scientist](https://www.linkedin.com/jobs/view/4502180459/) — GAC Solutions
-- 📍 **Location:** Cupertino, CA
+### [Research Data Scientist, Neural Signal Processing](https://www.linkedin.com/jobs/view/4503255607/) — Subsense Inc.
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-16
 
-### [Applied Researcher 4 (AI Foundations - LLM, Optimization and Finetuning)](https://www.linkedin.com/jobs/view/4470438801/) — Capital One
-- 📍 **Location:** San Jose, CA
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4183471102/) — Peregrine
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-16
 
-### [AI Research Scientist | Machine Learning | Deep Learning |Natural Language Processing | LLM | Hybrid | San Jose, CA](https://www.linkedin.com/jobs/view/4502176521/) — Enigma
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [AI Solutions Architect](https://www.linkedin.com/jobs/view/4503255152/) — Navan
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4248907131/) — Peregrine
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-16
 
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4503259076/) — The Judge Group
-- 📍 **Location:** Berkeley Heights, NJ
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4503266037/) — GSPANN Technologies, Inc
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $80.00/hr - $85.00/hr
 - 🕒 **Posted:** 2026-12-16
 
-### [C++ Software Engineer (USA)](https://www.linkedin.com/jobs/view/4485793207/) — Trexquant Investment LP
-- 📍 **Location:** Stamford, CT
+### [Full stack Enterprise Solution Architect](https://www.linkedin.com/jobs/view/4503263198/) — Diligente Technologies
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-16
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4502187108/) — Talentmatics
-- 📍 **Location:** New York City Metropolitan Area
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4502187211/) — Avance Consulting
+- 📍 **Location:** Englewood Cliffs, NJ
 - 🕒 **Posted:** 2026-12-16
 
-### [Software Development Engineer, AWS Elastic Disaster Recovery](https://www.linkedin.com/jobs/view/4503240656/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Java Backend Developer](https://www.linkedin.com/jobs/view/4494747293/) — Cognizant
+### [Web Solutions Engineer, gUP Distribution Technology](https://www.linkedin.com/jobs/view/4502193094/) — Google
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-16
 
-### [Software Engineer - Real-Time Geospatial Mapping for Planetary Exploration](https://www.linkedin.com/jobs/view/4503002613/) — Trinzic
-- 📍 **Location:** Fremont, CA
+### [Software Engineer, Developer Relations](https://www.linkedin.com/jobs/view/4471617799/) — PTR Global
+- 📍 **Location:** Cupertino, CA
 - 🕒 **Posted:** 2026-12-16
 
-### [AI Full stack developer](https://www.linkedin.com/jobs/view/4503262138/) — TekWissen India
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer - Real-Time Geospatial Mapping for Planetary Exploration](https://www.linkedin.com/jobs/view/4502791905/) — Trinzic
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer, Infrastructure](https://www.linkedin.com/jobs/view/4485611586/) — Niantic Spatial, Inc.
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Cloud Engineer 4](https://www.linkedin.com/jobs/view/4494153722/) — Capital One
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [HPC Platform Engineer, Center for Quantum Computing](https://www.linkedin.com/jobs/view/4503234904/) — Amazon
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Development Engineer, AWS Elastic Disaster Recovery](https://www.linkedin.com/jobs/view/4503248472/) — Amazon Web Services (AWS)
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4502166945/) — Precision Technologies
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [Associate Solutions Engineer](https://www.linkedin.com/jobs/view/4503248428/) — Box
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-16
-
-### [Deployment Strategist, Legal Agentic Solutions](https://www.linkedin.com/jobs/view/4501197844/) — Coupa
-- 📍 **Location:** New York, NY
+### [Full Stack Developer - Intermediate](https://www.linkedin.com/jobs/view/4472784021/) — PTR Global
+- 📍 **Location:** Jersey City, NJ
 - 🕒 **Posted:** 2026-12-16
