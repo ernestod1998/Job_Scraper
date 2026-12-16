@@ -1,8 +1,16 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-16 07:27 UTC*
+*Last updated: 2026-12-16 14:50 UTC*
 
-**1 new role(s)** since last run · 7 total in recent Bluesky hiring posts
+**3 new role(s)** since last run · 9 total in recent Bluesky hiring posts
 
-### [Software Engineer, Delivery / CD (San Francisco)](https://bsky.app/profile/giveinterview.bsky.social/post/3n4rbsu6ko626) — OpenAI
-- 📍 **Location:** Data Engineer, People Innovation Labs (San Francisco · Hybrid)
-- 🕒 **Posted:** 2026-12-15
+### [Junior Software Engineer](https://bsky.app/profile/remoteitjobs.bsky.social/post/3n4s6b4aexf2j) — PolicyMe
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-16
+
+### [Junior Software Engineer](https://bsky.app/profile/remote-work-app.bsky.social/post/3n4s4bqrpao2v) — PolicyMe
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-16
+
+### [Forward Deployed Engineer, AI Adoption Acceleration](https://bsky.app/profile/jobsinuk.bsky.social/post/3n4s4lide7s25) — Kong Inc
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-16
