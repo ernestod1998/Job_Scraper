@@ -1,13 +1,12 @@
 # 🟧 Hacker News — Who is hiring?
-*Last updated: 2026-12-16 07:44 UTC*
+*Last updated: 2026-12-16 23:07 UTC*
 
-**2 new role(s)** since last run · 22 total in current HN hiring thread
+**2 new role(s)** since last run · 24 total in current HN hiring thread
 
-### [Software Engineer & Data Analyst](https://news.ycombinator.com/item?id=50904562) — Affiliate Group
-- 📍 **Location:** REMOTE (US & Canada)
-- 💰 **Salary:** $90,000 - $150,000 USD
-- 🕒 **Posted:** 2026-12-15
+### [Software Engineer – AI Projects](https://news.ycombinator.com/item?id=50916734) — Osean Labs K.K.
+- 📍 **Location:** REMOTE (US)
+- 🕒 **Posted:** 2026-12-16
 
-### [Infrastructure / Platform Engineer](https://news.ycombinator.com/item?id=50911461) — New Lantern
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-15
+### [Software Engineer / Software Engineer $130k-$145k](https://news.ycombinator.com/item?id=50922007) — Exponent
+- 📍 **Location:** New York City (Flatiron)
+- 🕒 **Posted:** 2026-12-16
