@@ -1,108 +1,89 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-17 03:30 UTC*
+*Last updated: 2026-12-17 10:28 UTC*
 
-**21 new role(s)** since last run · 65 total in last 24h
+**17 new role(s)** since last run · 68 total in last 24h
 
-### [Research Data Scientist, Neural Signal Processing](https://www.indeed.com/viewjob?jk=4832cf4a97519206) — subsense
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $150k–$185k/yr
-- 🕒 **Posted:** 2026-12-16
+### [Software Engineer III, AI/Machine Learning, Google Distributed Cloud](https://www.indeed.com/viewjob?jk=0c7166eab7515d9c) — Google
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $147k–$210k/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Software Engineer, AI Kernels & Performance Optimization — MTIA Software](https://www.indeed.com/viewjob?jk=4fd07f4b51026b37) — Meta
+### [Software Development Engineer, Amazon Leo](https://www.indeed.com/viewjob?jk=6b7f0b7c41c6f1f3) — Amazon.com
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $144k–$224k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Postdoctoral Appointee - Machine Learning & Computational Biology, Hybrid](https://www.indeed.com/viewjob?jk=ebb84baec52f5b70) — Sandia National Laboratories
+- 📍 **Location:** Livermore, CA, USA
+- 💰 **Salary:** $112k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=1914fdb124b030df) — Robinhood
 - 📍 **Location:** Menlo Park, CA, USA
+- 💰 **Salary:** $137k–$158k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Subscriptions](https://www.indeed.com/viewjob?jk=6ed753515a27cd95) — Roblox
+- 📍 **Location:** San Mateo, CA, USA
+- 💰 **Salary:** $153k–$201k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Systems Software Engineer - Autonomous Vehicles](https://www.indeed.com/viewjob?jk=d5dd0737543f4814) — NVIDIA
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $120k–$247k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Development Engineer in Test, Full Stack, Creativity Apps](https://www.indeed.com/viewjob?jk=029458d3f0329176) — Apple
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $150k–$278k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [ConvergeCONSUMER - Full-Stack Software Engineer_Products & Platforms](https://www.indeed.com/viewjob?jk=55d51e39bc334f49) — Deloitte
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $122k–$240k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer V](https://www.indeed.com/viewjob?jk=e3e56b16234b1b01) — Applied Materials
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $132k–$182k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Scientist II, Computational Chemistry](https://www.indeed.com/viewjob?jk=6759c29a5e0539bf) — Revolution Medicines
+- 📍 **Location:** Redwood City, CA, USA
+- 💰 **Salary:** $132k–$166k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Solutions Engineer, Energy Systems](https://www.indeed.com/viewjob?jk=63b3e857e84b0047) — Keysight Technologies
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $155k–$276k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Dynamics 365 Solution Architect](https://www.indeed.com/viewjob?jk=17070e8ea678e4cb) — Deloitte
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $96k–$165k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer II](https://www.indeed.com/viewjob?jk=0d958a773aa229f3) — S&P Global
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $130k–$175k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Audio](https://www.indeed.com/viewjob?jk=0808e66847d41db9) — Meta
+- 📍 **Location:** New York, NY, USA
 - 💰 **Salary:** $154k–$217k/yr
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist Product, Corporate Strategy](https://www.indeed.com/viewjob?jk=6b37f65e6e3eb557) — Robinhood
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $79k–$91k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Science - Analyst 4](https://www.indeed.com/viewjob?jk=3314c98d07354cab) — eBay
-- 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $212k–$221k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer](https://www.indeed.com/viewjob?jk=6bec765ab44df39a) — Robinhood
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $165k–$190k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer, Planning](https://www.indeed.com/viewjob?jk=f65f29ae2c6f3787) — Multiply Labs
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $120k–$170k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Full Stack Software Engineer (Starlink)](https://www.indeed.com/viewjob?jk=6ca3576a4871ba9a) — SpaceX
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $135k–$210k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer – Optical Transceivers & Data Center Networking](https://www.indeed.com/viewjob?jk=2386c612e76b7f26) — Sufastech Technology Inc.
-- 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $130k–$160k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Software Engineer, Platform / Infrastructure (Starlink)](https://www.indeed.com/viewjob?jk=a04a7281f284dbf8) — SpaceX
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $135k–$210k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Robotics Engineer](https://www.indeed.com/viewjob?jk=3d2e4f6bb321a143) — Instawork Internal
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $180k–$240k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Specialist Solution Engineer 7 (NE) AMER](https://www.indeed.com/viewjob?jk=3b9aa34dbe2dfaa6) — Salesforce
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $135k–$198k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Solutions Engineer, GOV - Northern California](https://www.indeed.com/viewjob?jk=18f98e9e820b89b0) — T-Mobile
-- 📍 **Location:** Concord, CA, USA
-- 💰 **Salary:** $95k–$246k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen)](https://www.indeed.com/viewjob?jk=50e91d2f8d80c62c) — MUFG
-- 📍 **Location:** Jersey City, NJ, USA
-- 🕒 **Posted:** 2026-12-16
-
-### [Embedded Systems/Robotics Engineer](https://www.indeed.com/viewjob?jk=ee3f555e055145bb) — Vermeer
-- 📍 **Location:** Brooklyn, NY, USA
-- 💰 **Salary:** $120k–$140k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [2026-04: Research Analyst - Data Science](https://www.indeed.com/viewjob?jk=1de6bfff82df88e8) — MDRC
+### [Software Development Engineer, Amazon Quick](https://www.indeed.com/viewjob?jk=2fb1a4fad8b06729) — Amazon.com
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $79k–$90k/yr
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $144k–$214k/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Software Engineer](https://www.indeed.com/viewjob?jk=8693aba092a0752b) — Robinhood
+### [ConvergeCONSUMER - Full-Stack Software Engineer_Products & Platforms](https://www.indeed.com/viewjob?jk=28b52c5ac2199d5d) — Deloitte
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $138k–$158k/yr
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $122k–$240k/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Software Engineer (Full-Stack)](https://www.indeed.com/viewjob?jk=f501367e88070108) — Stratus Team LLC
+### [Dynamics 365 Solution Architect](https://www.indeed.com/viewjob?jk=76ffdcb98dcd2fce) — Deloitte
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $80k–$105k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Junior AI Product Engineer](https://www.indeed.com/viewjob?jk=a34d92f8c8180296) — Disco Technology Inc
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $110k–$140k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [GBM - Public Dept-New York-Associate-Software Engineering](https://www.indeed.com/viewjob?jk=7631e8b4e7b4b13f) — Goldman Sachs
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $115k–$180k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Data Platform Engineer (Account Executive) - Burson](https://www.indeed.com/viewjob?jk=8af3620eb830391b) — Burson Global
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $35k–$75k/yr
-- 🕒 **Posted:** 2026-12-16
-
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=c1072a22445d954f) — Disco Technology Inc
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $170k–$190k/yr
-- 🕒 **Posted:** 2026-12-16
+- 💰 **Salary:** $96k–$165k/yr
+- 🕒 **Posted:** 2026-12-17
