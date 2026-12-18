@@ -1,77 +1,91 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-17 23:18 UTC*
+*Last updated: 2026-12-18 00:18 UTC*
 
-**18 new role(s)** since last run · 51 total in last 1h
+**21 new role(s)** since last run · 21 total in last 1h
 
-### [Forward Deployed Engineer - AI / LLMs](https://www.linkedin.com/jobs/view/4503903056/) — USA Tech Recruit
+### [Software Engineer, Distributed Systems Reliability](https://www.linkedin.com/jobs/view/4502480977/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $266,000.00/yr - $445,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer, Distributed Systems Reliability](https://www.linkedin.com/jobs/view/4502490601/) — OpenAI
+- 📍 **Location:** Mountain View, CA
+- 💰 **Salary:** $266,000.00/yr - $445,000.00/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer 2](https://www.linkedin.com/jobs/view/4503903372/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502032805/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer 5 - Product Localization Engineering](https://www.linkedin.com/jobs/view/4502048295/) — Netflix
+- 📍 **Location:** Los Gatos, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer L4, Media Infra Systems & Observability](https://www.linkedin.com/jobs/view/4502030995/) — Netflix
+- 📍 **Location:** Los Gatos, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4502493775/) — Jack
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco](https://www.linkedin.com/jobs/view/4502499251/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Enterprise Business Planning Solution Architect - Anaplan](https://www.linkedin.com/jobs/view/4480733327/) — Slalom
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Enterprise Business Planning Solution Architect - Anaplan](https://www.linkedin.com/jobs/view/4480717923/) — Slalom
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-17
 
-### [Human-Robot Interaction Applied Scientist, Fauna](https://www.linkedin.com/jobs/view/4502046041/) — Amazon Science
+### [Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC](https://www.linkedin.com/jobs/view/4502485717/) — OpenAI
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
 
-### [Data Scientist III](https://www.linkedin.com/jobs/view/4502491103/) — Teladoc Health
+### [Enterprise Business Planning Solution Architect - Anaplan](https://www.linkedin.com/jobs/view/4480730314/) — Slalom
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
 
-### [Member of Technical Staff, Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4503780664/) — All Purpose
+### [Software Engineer V](https://www.linkedin.com/jobs/view/4502036650/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [DevOps Engineer (GenAI Platform)](https://www.linkedin.com/jobs/view/4502493299/) — Citi
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
 
-### [Member of Technical Staff, Forward Deployed Engineer (US Government)](https://www.linkedin.com/jobs/view/4503792137/) — All Purpose
+### [Software Engineer II](https://www.linkedin.com/jobs/view/4503789911/) — SMBC Group
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
 
-### [Forward Deployed Engineer, AI Data](https://www.linkedin.com/jobs/view/4503794071/) — SimpleClosure
-- 📍 **Location:** New York, NY
+### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4494058617/) — Recruitly Talent Partners
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $120,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [AI Infra Engineer -- Early Career](https://www.linkedin.com/jobs/view/4503783576/) — Goaly AI
-- 📍 **Location:** Palo Alto, CA
+### [Fullstack Software Developer (Spring '27)](https://www.linkedin.com/jobs/view/4503903300/) — Todd
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-17
 
-### [AI Platform Engineer](https://www.linkedin.com/jobs/view/4503785501/) — Rivet Industries
+### [Cloud Solution Engineer 3](https://www.linkedin.com/jobs/view/4502042408/) — Oracle
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-17
+
+### [Cloud Solution Engineer 3](https://www.linkedin.com/jobs/view/4502050146/) — Oracle
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-17
 
-### [Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure)](https://www.linkedin.com/jobs/view/4503772952/) — Salesforce
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer - Infrastructure](https://www.linkedin.com/jobs/view/4503774919/) — Modern Treasury
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Member of Technical Staff, Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4503795093/) — All Purpose
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer - Infrastructure](https://www.linkedin.com/jobs/view/4503783562/) — Modern Treasury
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer I, Creator Monetization](https://www.linkedin.com/jobs/view/4502491109/) — Twitch
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Software Engineer (Operations Technology & Automation)](https://www.linkedin.com/jobs/view/4503789404/) — Triumph
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [AI Application Software Engineer (Keystone)](https://www.linkedin.com/jobs/view/4502496103/) — Omnissa
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Solutions Architect](https://www.linkedin.com/jobs/view/4501846224/) — ITC Infotech
+### [Leader, Solutions Engineer](https://www.linkedin.com/jobs/view/4503902446/) — Cisco
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $112,000.00/yr - $128,000.00/yr
 - 🕒 **Posted:** 2026-12-17
 
-### [Forward Deployed Specialist, CRM - West](https://www.linkedin.com/jobs/view/4503782615/) — Whirl AI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-17
-
-### [Mobile Engineer 4](https://www.linkedin.com/jobs/view/4503787303/) — Capital One
+### [Leader, Solutions Engineer-Partner Enablement-Central/Eastern U.S.](https://www.linkedin.com/jobs/view/4503798427/) — Cisco
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-17
