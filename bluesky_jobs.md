@@ -1,6 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-19 09:37 UTC*
+*Last updated: 2026-12-19 19:16 UTC*
 
-**0 new role(s)** since last run · 11 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 8 total in recent Bluesky hiring posts
 
-No new Bluesky hiring posts since the last run.
+### [Machine Learning Engineer, Medical Imaging](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n4zybfp4zj2s) — Intuitive
+- 📍 **Location:** Sunnyvale, California, United States
+- 🕒 **Posted:** 2026-12-19
