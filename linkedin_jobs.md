@@ -1,8 +1,12 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-19 03:17 UTC*
+*Last updated: 2026-12-19 04:17 UTC*
 
-**1 new role(s)** since last run · 11 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-### [Solutions Architect- Corporate Systems (Hybrid)](https://www.linkedin.com/jobs/view/4503324689/) — Selective Insurance
-- 📍 **Location:** Short Hills, NJ
+### [Software Engineering LMTS](https://www.linkedin.com/jobs/view/4503336331/) — Salesforce
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4504166616/) — Truist
+- 📍 **Location:** Manhattan, NY
 - 🕒 **Posted:** 2026-12-18
