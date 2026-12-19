@@ -1,114 +1,105 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-18 23:18 UTC*
+*Last updated: 2026-12-19 00:18 UTC*
 
-**26 new role(s)** since last run · 30 total in last 1h
+**24 new role(s)** since last run · 44 total in last 1h
 
-### [Software Engineer I, Product Engineering - Discovery & Recommendations](https://www.linkedin.com/jobs/view/4502989844/) — Twitch
+### [Machine Learning Engineer, Growth](https://www.linkedin.com/jobs/view/4503315249/) — OpenAI
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $381,000.00/yr - $423,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [ML/Research Engineer, Safeguards](https://www.linkedin.com/jobs/view/4502999718/) — Anthropic
-- 📍 **Location:** New York, NY
+### [Software Engineer, Creator Content](https://www.linkedin.com/jobs/view/4503321101/) — Roblox
+- 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Forward Deployed AI Engineer, Customer & Marketing](https://www.linkedin.com/jobs/view/4502581021/) — vineyard vines
-- 📍 **Location:** Stamford, CT
+### [Software Engineer, Account Authentication](https://www.linkedin.com/jobs/view/4503316295/) — Roblox
+- 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Machine Learning Infrastructure Engineer, Safeguards Research](https://www.linkedin.com/jobs/view/4502992945/) — Anthropic
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-18
-
-### [Applied AI Data Scientist](https://www.linkedin.com/jobs/view/4504177293/) — Flatiron Health
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $139,200.00/yr - $191,400.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Product Data Scientist - New York](https://www.linkedin.com/jobs/view/4504185117/) — Conveo
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $222,000.00/yr - $255,000.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Product Data Scientist - Antwerp](https://www.linkedin.com/jobs/view/4504172597/) — Conveo
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-18
-
-### [Research Engineer, Visual Knowledge Work](https://www.linkedin.com/jobs/view/4502993934/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-18
-
-### [Data Infra Engineer, Pretraining](https://www.linkedin.com/jobs/view/4503312194/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Member of Technical Staff, Post-Training Infrastructure](https://www.linkedin.com/jobs/view/4504180382/) — Inferact
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $400,000.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4496569316/) — CriticalRiver Inc.
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Research Engineer, Machine Learning (RL Velocity)](https://www.linkedin.com/jobs/view/4503307303/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-18
-
-### [Software Engineer, New Grad](https://www.linkedin.com/jobs/view/4504183194/) — Hedge Specialty | Better, faster, & cheaper insurance
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Software Engineer - Internal Tools](https://www.linkedin.com/jobs/view/4504180294/) — Range Energy
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Research Engineer, RL Engineering](https://www.linkedin.com/jobs/view/4502993937/) — Anthropic
+### [Software Engineer, Cloud Infrastructure — Platform Foundations](https://www.linkedin.com/jobs/view/4504304016/) — Block
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-18
 
-### [Member of Technical Staff - Science, Frontier AI & Robotics (FAR)](https://www.linkedin.com/jobs/view/4502574196/) — Amazon Science
-- 📍 **Location:** San Francisco, CA
+### [Software Engineer, Continuous Integration](https://www.linkedin.com/jobs/view/4503305737/) — Roblox
+- 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Software Development Engineering - Advisor II](https://www.linkedin.com/jobs/view/4502994903/) — Fiserv
-- 📍 **Location:** Berkeley Heights, NJ
+### [Software Engineer 2](https://www.linkedin.com/jobs/view/4503903372/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4504185072/) — Mednet
+### [Software Engineer, Cloud Infrastructure — Platform Foundations](https://www.linkedin.com/jobs/view/4504182881/) — Block
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-18
 
-### [Research Engineer/Research Scientist, Computer Use](https://www.linkedin.com/jobs/view/4503316020/) — Anthropic
+### [Software Engineer (Backend)](https://www.linkedin.com/jobs/view/4503321048/) — Lorum
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $160,000.00/yr - $250,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4504301004/) — UnitX
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4503312356/) — Podqi
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-18
 
-### [Research Engineer, Life Sciences](https://www.linkedin.com/jobs/view/4503308298/) — Anthropic
+### [Machine Learning Engineer II - AI Products](https://www.linkedin.com/jobs/view/4504194171/) — Warner Bros. Discovery
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-18
+
+### [ML Engineer, Reinforcement Learning - Dragonfly Portfolio](https://www.linkedin.com/jobs/view/4502581194/) — Dragonfly
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4504188421/) — Blossom
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineering Technical Leader](https://www.linkedin.com/jobs/view/4504196064/) — Cisco
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineering Technical Leader](https://www.linkedin.com/jobs/view/4504193189/) — Cisco
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Software Engineer, Research Productivity](https://www.linkedin.com/jobs/view/4503310253/) — Anthropic
+### [Product Reliability Engineer, NGC Product Engineering](https://www.linkedin.com/jobs/view/4504177842/) — Thomas To
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [GenAI automation Software Developer](https://www.linkedin.com/jobs/view/4504173934/) — InfoStride
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Software Engineering Technical Leader](https://www.linkedin.com/jobs/view/4504184601/) — Cisco
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4504183743/) — Blossom
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $150,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Automation Software Engineer (Machine Control)](https://www.linkedin.com/jobs/view/4502995974/) — FormFactor Inc.
+- 📍 **Location:** Livermore, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Solutions Engineer](https://www.linkedin.com/jobs/view/4504179750/) — Cisco
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-18
 
-### [Software Development Engineering - Advisor I](https://www.linkedin.com/jobs/view/4502998757/) — Fiserv
-- 📍 **Location:** Berkeley Heights, NJ
+### [Oracle Cloud HCM Solution Architect](https://www.linkedin.com/jobs/view/4502567662/) — IBM
+- 📍 **Location:** Paramus, NJ
+- 💰 **Salary:** $144,000.00/yr - $268,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4504178472/) — Melio
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $135,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4504182462/) — DataSnipper
+### [Enterprise Data Sales Specialist – Research & Data Science, Financial Solutions](https://www.linkedin.com/jobs/view/4502563116/) — Bloomberg
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-18
 
-### [Front-End Engineer](https://www.linkedin.com/jobs/view/4502020028/) — Capgemini
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-18
-
-### [Java Software Engineer L1](https://www.linkedin.com/jobs/view/4502564438/) — BeaconFire Inc.
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $62,000.00/yr - $80,000.00/yr
+### [Databricks Solution Architect](https://www.linkedin.com/jobs/view/4502564693/) — IBM
+- 📍 **Location:** Paramus, NJ
+- 💰 **Salary:** $144,000.00/yr - $268,000.00/yr
 - 🕒 **Posted:** 2026-12-18
