@@ -1,5 +1,5 @@
 # 🏛 CalOpps — California Local-Agency Roles
-*Last updated: 2026-12-19 19:55 UTC*
+*Last updated: 2026-12-20 20:10 UTC*
 
 **0 new role(s)** since last run · 0 total in recent CalOpps postings
 
