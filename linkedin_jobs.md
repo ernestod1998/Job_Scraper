@@ -1,98 +1,62 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-21 09:37 UTC*
+*Last updated: 2026-12-21 16:18 UTC*
 
-**23 new role(s)** since last run · 23 total in last 1h
+**13 new role(s)** since last run · 13 total in last 1h
 
-### [AI/ML Engineer](https://www.linkedin.com/jobs/view/4476080801/) — Air Apps
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Engineer — Post-Training & Small Language Models (SLMs), Healthcare AI](https://www.linkedin.com/jobs/view/4427064497/) — Deloitte
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Applied Scientist, Experimentation — New Graduate PhD](https://www.linkedin.com/jobs/view/4477782329/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Robotics Software Engineer - Labs, DoorDash Air](https://www.linkedin.com/jobs/view/4175380774/) — DoorDash
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Backend Engineer - Typescript](https://www.linkedin.com/jobs/view/4486912916/) — Air Apps
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $80,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-21
-
-### [Research Engineer — Post-Training & Small Language Models (SLMs), Healthcare AI](https://www.linkedin.com/jobs/view/4427055794/) — Deloitte
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-21
-
-### [Google Forward Deployed Engineer - GPS](https://www.linkedin.com/jobs/view/4444755990/) — Deloitte
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Applied Scientist, Experimentation — New Graduate PhD](https://www.linkedin.com/jobs/view/4477786122/) — DoorDash
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Palantir Associate Forward Deployed Engineer - GPS](https://www.linkedin.com/jobs/view/4443795960/) — Deloitte
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Oracle Applications Forward Deployed Engineer - GPS](https://www.linkedin.com/jobs/view/4463183890/) — Deloitte
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Product Engineer 5](https://www.linkedin.com/jobs/view/4461920450/) — Lam Research
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Software Engineering 5 - Ads Conversion Attribution](https://www.linkedin.com/jobs/view/4432756252/) — Netflix
-- 📍 **Location:** Los Gatos, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [DevOps Engineer Backend](https://www.linkedin.com/jobs/view/4478627737/) — Air Apps
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [DevOps Engineer III](https://www.linkedin.com/jobs/view/4462764306/) — Deloitte
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-21
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4478627750/) — Air Apps
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Controls Software Development Engineer](https://www.linkedin.com/jobs/view/4435210807/) — Brembo
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-21
-
-### [Solutions Architect - Modern Data Management Platforms](https://www.linkedin.com/jobs/view/4453698358/) — Hitachi Vantara
+### [AI Engineer (Forward Deployed)](https://www.linkedin.com/jobs/view/4502898605/) — scalr
 - 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $200,000.00/yr - $260,000.00/yr
 - 🕒 **Posted:** 2026-12-21
 
-### [Embedded Software Engineer (Firmware) - DoorDash Air](https://www.linkedin.com/jobs/view/4449895144/) — DoorDash
+### [Forward Deployment Engineer](https://www.linkedin.com/jobs/view/4504043182/) — Tap Growth ai
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
-### [iOS Engineer](https://www.linkedin.com/jobs/view/4476489055/) — Air Apps
+### [Forward Deployment Engineer](https://www.linkedin.com/jobs/view/4504034516/) — Rapsys Tech Solutions
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4476089961/) — Air Apps
+### [Solutions Architect, Inference Deployments](https://www.linkedin.com/jobs/view/4395489137/) — NVIDIA
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-21
+
+### [Member of Technical Staff, Post-Training](https://www.linkedin.com/jobs/view/4259504707/) — Cohere
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-21
+
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4443417038/) — Medal
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $200,000.00/yr - $450,000.00/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Deep Learning Researcher](https://www.linkedin.com/jobs/view/4504023927/) — Fintal Partners
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $500,000.00/yr - $1,000,000.00/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Customer Solutions Engineer (III) [AQ-31944]](https://www.linkedin.com/jobs/view/4502892133/) — Aquent
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $98.00/hr - $112.00/hr
+- 🕒 **Posted:** 2026-12-21
+
+### [Software Engineer (Ray Core)](https://www.linkedin.com/jobs/view/4460789160/) — Anyscale
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
 
-### [DevOps Engineer Mobile](https://www.linkedin.com/jobs/view/4481484454/) — Air Apps
-- 📍 **Location:** San Francisco, CA
+### [Java Full Stack Developer](https://www.linkedin.com/jobs/view/4504027711/) — Relevantz
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $65.00/hr - $65.00/hr
 - 🕒 **Posted:** 2026-12-21
 
-### [Infrastructure Management Platform Engineer](https://www.linkedin.com/jobs/view/4471680935/) — Bank of America
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $108,100.00/yr - $165,200.00/yr
+### [AWS Cloud Engineer](https://www.linkedin.com/jobs/view/4504817583/) — Innovee Consulting LLC
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-21
 
-### [Site Reliability Engineer (SRE)](https://www.linkedin.com/jobs/view/4480081289/) — Air Apps
-- 📍 **Location:** San Francisco, CA
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4503110146/) — Torque Technologies LLC
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-21
+
+### [Embedded Software Engineer](https://www.linkedin.com/jobs/view/4326766563/) — Array Labs
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $150,000.00/yr - $250,000.00/yr
 - 🕒 **Posted:** 2026-12-21
