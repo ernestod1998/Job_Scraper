@@ -1,7 +1,10 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-20 09:22 UTC*
+*Last updated: 2026-12-21 10:35 UTC*
 
-**1 new role(s)** since last run · 28 total in last 24h
+**2 new role(s)** since last run · 29 total in last 24h
 
-### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
-- 📍 **Location:** Boston, MA
+### [Software Engineering (1)](https://www.immunai.com/careers/#software-engineering-1) — Immunai
+- 📍 **Location:** New York, NY
+
+### [Software Engineering](https://www.immunai.com/careers/#software-engineering) — Immunai
+- 📍 **Location:** New York, NY
