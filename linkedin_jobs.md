@@ -1,45 +1,17 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-20 23:17 UTC*
+*Last updated: 2026-12-21 00:18 UTC*
 
-**10 new role(s)** since last run · 10 total in last 1h
+**3 new role(s)** since last run · 7 total in last 1h
 
-### [Research Engineer, RL Engineering](https://www.linkedin.com/jobs/view/4503624537/) — Anthropic
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-20
-
-### [Perception Engineer](https://www.linkedin.com/jobs/view/4504550078/) — moss
+### [Applied AI Engineer (Forward Deployed)](https://www.linkedin.com/jobs/view/4503263602/) — JeffreyM Consulting
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $150,000.00/yr - $300,000.00/yr
 - 🕒 **Posted:** 2026-12-20
 
-### [Research Engineer, Pretraining Scaling](https://www.linkedin.com/jobs/view/4503639000/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-20
-
-### [Data Infra Engineer, Pretraining](https://www.linkedin.com/jobs/view/4503616871/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-20
-
-### [Research Engineer / Scientist, Alignment](https://www.linkedin.com/jobs/view/4503616872/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-20
-
-### [AI Forward Deployed Software Engineer](https://www.linkedin.com/jobs/view/4503619756/) — Premier Global Links LLC
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $170,000.00/yr - $190,000.00/yr
-- 🕒 **Posted:** 2026-12-20
-
-### [Research Engineer / Research Scientist, Tokens](https://www.linkedin.com/jobs/view/4503633179/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-20
-
-### [Research Engineer, Visual Knowledge Work](https://www.linkedin.com/jobs/view/4503634171/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-20
-
-### [ML/Research Engineer, Safeguards](https://www.linkedin.com/jobs/view/4503631234/) — Anthropic
+### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4503624560/) — JeffreyM Consulting
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-20
 
-### [Research Engineer, Knowledge Team](https://www.linkedin.com/jobs/view/4503632203/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
+### [Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4503624551/) — AKOOL
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-20
