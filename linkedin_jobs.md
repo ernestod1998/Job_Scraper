@@ -1,56 +1,64 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-21 03:17 UTC*
+*Last updated: 2026-12-21 04:18 UTC*
 
-**12 new role(s)** since last run · 12 total in last 1h
+**15 new role(s)** since last run · 15 total in last 1h
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4504544712/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Python/Typescript Full Stack Engineer](https://www.linkedin.com/jobs/view/4503638504/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4504547582/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4503643269/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Advisory Forward Deployed Engineer – AI Strategist](https://www.linkedin.com/jobs/view/4503639284/) — Dell Technologies
-- 📍 **Location:** San Francisco, CA
+### [Remote Software Engineer](https://www.linkedin.com/jobs/view/4503625786/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4504554270/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
+### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4503622967/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4504550510/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
+### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4503641256/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4504537975/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Developer](https://www.linkedin.com/jobs/view/4503622954/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4504548541/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
+### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4503641271/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4504559048/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
+### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4503630753/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4504537974/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4503631632/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4504543681/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
+### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4503635505/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4504560036/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
+### [Remote Full Stack Developer - Python/Typescript](https://www.linkedin.com/jobs/view/4503644233/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-20
 
-### [Robotics Engineer/](https://www.linkedin.com/jobs/view/4503634310/) — VeriiPro
-- 📍 **Location:** Cupertino, CA
+### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4503635569/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-20
+
+### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4503624895/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-20
+
+### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4503633578/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-20
+
+### [Product Engineer](https://www.linkedin.com/jobs/view/4503641261/) — Tessolve
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-20
