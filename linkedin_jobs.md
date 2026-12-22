@@ -1,21 +1,16 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-22 03:17 UTC*
+*Last updated: 2026-12-22 04:06 UTC*
 
-**4 new role(s)** since last run · 5 total in last 1h
+**3 new role(s)** since last run · 5 total in last 1h
 
-### [Forward Deployed Engineer - AI Automation & Systems Integration](https://www.linkedin.com/jobs/view/4503146044/) — Mason Technologies Inc.
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505128718/) — Salesforce
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-21
 
-### [Data Scientist (B2B)](https://www.linkedin.com/jobs/view/4503763597/) — Embedding VC
-- 📍 **Location:** San Carlos, CA
+### [Data Scientist](https://www.linkedin.com/jobs/view/4504400654/) — The Mice Groups, Inc.
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-21
 
-### [GNSS Location Machine Learning Engineer](https://www.linkedin.com/jobs/view/4503130995/) — Next Creation
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $60.00/hr - $85.00/hr
-- 🕒 **Posted:** 2026-12-21
-
-### [Infrastructure Engineer, DX](https://www.linkedin.com/jobs/view/4503131767/) — Atlassian
+### [Software Engineer (All Levels)](https://www.linkedin.com/jobs/view/4504405529/) — Omni Instrument
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-21
