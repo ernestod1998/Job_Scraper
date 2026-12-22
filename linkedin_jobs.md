@@ -1,135 +1,108 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-22 16:19 UTC*
+*Last updated: 2026-12-22 17:19 UTC*
 
-**32 new role(s)** since last run · 32 total in last 1h
+**24 new role(s)** since last run · 52 total in last 1h
 
-### [Machine Learning Engineer, Applied AI](https://www.linkedin.com/jobs/view/4496229370/) — Whatnot
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $180,000.00/yr - $200,000.00/yr
+### [Machine Learning Engineer, Application Software](https://www.linkedin.com/jobs/view/4488823679/) — Wayve
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $311,850.00/yr - $350,625.00/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4504480115/) — Jobgether
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4496559514/) — Wayve
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $255,000.00/yr - CA$320,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Research Engineer, RL Engineering](https://www.linkedin.com/jobs/view/4504475559/) — Anthropic
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://www.linkedin.com/jobs/view/4495963733/) — Perplexity
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $250,000.00/yr - $405,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Forward Deployed Robotics Engineer (Top Graduates Considered)](https://www.linkedin.com/jobs/view/4503532035/) — RedTech Recruitment
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $140,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [AI & Automation Product Engineer](https://www.linkedin.com/jobs/view/4487934074/) — Formic
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505423415/) — Mintive
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505416687/) — Mintive
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Developer (AI Triage Tooling)](https://www.linkedin.com/jobs/view/4505430122/) — Bee Talent Solutions
+- 📍 **Location:** Santa Clara, CA
+- 💰 **Salary:** $88.00/hr - $92.00/hr
+- 🕒 **Posted:** 2026-12-22
+
+### [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://www.linkedin.com/jobs/view/4495981073/) — Perplexity
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer - Java, Paze](https://www.linkedin.com/jobs/view/4488005706/) — Early Warning
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer, Data Ingestion](https://www.linkedin.com/jobs/view/4487125701/) — Wayve
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $270,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4503530447/) — INA Solution
+- 📍 **Location:** Livermore, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Site Reliability Engineer, Vehicle Software](https://www.linkedin.com/jobs/view/4487142035/) — Wayve
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $209,700.00/yr - $238,250.00/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4504468745/) — Planit
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-22
 
-### [Forward Deployed Engineer (FDE) – Agentic AI / Multi-Agent Workflows- 15+ years exp](https://www.linkedin.com/jobs/view/4504475231/) — Programmers.io
+### [Software Engineer](https://www.linkedin.com/jobs/view/4503527254/) — TechDoQuest
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4505418912/) — Stevens Institute of Technology
+- 📍 **Location:** Hoboken, NJ
+- 🕒 **Posted:** 2026-12-22
+
+### [DevOps Engineer](https://www.linkedin.com/jobs/view/4504480240/) — Planit
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-22
+
+### [Application Deployment Engineer](https://www.linkedin.com/jobs/view/4504489015/) — Jobgether
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-22
+
+### [Cloud Engineer](https://www.linkedin.com/jobs/view/4505415729/) — FUSTIS LLC
+- 📍 **Location:** Manhattan, NY
+- 🕒 **Posted:** 2026-12-22
+
+### [Leader, Clinical Informatics Department of Data Science](https://www.linkedin.com/jobs/view/4503528448/) — Memorial Sloan Kettering Cancer Center
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4501606898/) — The Phoenix Group
 - 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-22
 
-### [Data Scientist, Risk](https://www.linkedin.com/jobs/view/4494560858/) — FanDuel
-- 📍 **Location:** Jersey City, NJ
+### [Platform Engineer](https://www.linkedin.com/jobs/view/4503522676/) — TechDoQuest
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-22
 
-### [Machine Learning Scientist/Engineer](https://www.linkedin.com/jobs/view/4488838236/) — Wayve
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [A/AI Machine Learning Engineering - Early Career](https://www.linkedin.com/jobs/view/4503524146/) — Lockheed Martin
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [A/AI Machine Learning Engineering Asc - Early Career](https://www.linkedin.com/jobs/view/4503521251/) — Lockheed Martin
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Research Engineer, Visual Knowledge Work](https://www.linkedin.com/jobs/view/4485790450/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Google Cloud Engineer, Experienced Associate](https://www.linkedin.com/jobs/view/4504875211/) — PwC
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4504473510/) — Jobgether
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
-
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4504465683/) — Jack
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4496541174/) — Parloa
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4504474357/) — Jack
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer, Kubernetes](https://www.linkedin.com/jobs/view/4461813539/) — CoreWeave
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4504485102/) — Planit
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer I, Payments](https://www.linkedin.com/jobs/view/4453791036/) — Twitch
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer Stf - E4](https://www.linkedin.com/jobs/view/4488973555/) — Lockheed Martin
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [GNC Software Engineer](https://www.linkedin.com/jobs/view/4489411827/) — Xona
-- 📍 **Location:** Burlingame, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Agentic/Multi-Agent Workflow - FDE](https://www.linkedin.com/jobs/view/4503282604/) — Wipro Technologies Limited. Through Group Of Engineers
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Frontend Engineer, Link](https://www.linkedin.com/jobs/view/4496583347/) — Stripe
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer, Gateway & Networking Infrastructure](https://www.linkedin.com/jobs/view/4461827391/) — CoreWeave
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Tax Innovation - Software Engineering - Experienced Associate](https://www.linkedin.com/jobs/view/4504878207/) — PwC
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Solution Architect](https://www.linkedin.com/jobs/view/4504473495/) — Prudent Technologies and Consulting, Inc.
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Google Cloud Engineer, Experienced Associate](https://www.linkedin.com/jobs/view/4504872270/) — PwC
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4496526851/) — Parloa
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [M365 Copilot Platform Engineer](https://www.linkedin.com/jobs/view/4480288199/) — Fitch Ratings
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Google Cloud Engineer, Experienced Associate](https://www.linkedin.com/jobs/view/4504871285/) — PwC
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-22
-
-### [Google Cloud Engineer, Experienced Associate](https://www.linkedin.com/jobs/view/4504874325/) — PwC
-- 📍 **Location:** Stamford, CT
-- 🕒 **Posted:** 2026-12-22
-
-### [Google Cloud Engineer, Experienced Associate](https://www.linkedin.com/jobs/view/4504875205/) — PwC
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Account Solution Architect](https://www.linkedin.com/jobs/view/4461815383/) — CoreWeave
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Solutions Engineer](https://www.linkedin.com/jobs/view/4496240262/) — Ceribell │ AI-Powered Point-of-Care EEG
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Solutions Engineer](https://www.linkedin.com/jobs/view/4386972440/) — Scribe
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
-
-### [Oracle Fusion Accounting Solutions Architect](https://www.linkedin.com/jobs/view/4503514385/) — Tiltedge Solutions
-- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-22
