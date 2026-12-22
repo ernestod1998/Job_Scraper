@@ -1,57 +1,133 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-22 04:08 UTC*
+*Last updated: 2026-12-22 21:01 UTC*
 
-**11 new role(s)** since last run · 41 total in last 24h
+**26 new role(s)** since last run · 40 total in last 24h
 
-### [Software Engineer 2](https://www.indeed.com/viewjob?jk=a15033a6f643ddd3) — Hewlett Packard Enterprise | HPE
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $108k–$218k/yr
-- 🕒 **Posted:** 2026-12-21
+### [Machine Learning Engineer - Sensing & Connectivity](https://www.indeed.com/viewjob?jk=3c42da9b782aa777) — Apple
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $185k–$325k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=b0a06b5b5fdf1b12) — stuut
+### [Perception Engineer - Dot](https://www.indeed.com/viewjob?jk=352fe06905bb4394) — DoorDash
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $150k–$240k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $137k–$202k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer](https://www.indeed.com/viewjob?jk=7588abcae204a98d) — Bright Machines
+### [Software Engineer, Full Stack, Flow](https://www.indeed.com/viewjob?jk=ef18f55173f96f69) — Google
+- 📍 **Location:** Mountain View, CA, USA
+- 💰 **Salary:** $174k–$252k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Scientist, Subscriptions, Marketing and Growth Analytics](https://www.indeed.com/viewjob?jk=bdf928978e46a21f) — Apple
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $145k–$264k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Research Engineer - Voice Intelligence](https://www.indeed.com/viewjob?jk=d754ec762820dccb) — Pocket
 - 📍 **Location:** San Francisco, CA, USA
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $200k–$300k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer I](https://www.indeed.com/viewjob?jk=55d92518a7952480) — Everlaw
+### [Software Engineer - AI/ML - RDT Global Products & GPS](https://www.indeed.com/viewjob?jk=15bfb9643ad564b7) — Genentech
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $142k–$265k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [System Software Engineer - New College Grad 2027](https://www.indeed.com/viewjob?jk=5542319675a628d6) — NVIDIA
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $109k–$247k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Robotics Software Engineer](https://www.indeed.com/viewjob?jk=4c9ddc876e32f444) — Premier Global Links
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $140k–$230k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Development Engineer II, Video Edge, Amazon Interactive Video Service](https://www.indeed.com/viewjob?jk=4ca21ec1fa7f397f) — Amazon.com
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $144k–$224k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Solutions Engineer III](https://www.indeed.com/viewjob?jk=1e19bb5169464a3f) — Global Software Resources
 - 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $140k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $100/hr
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer 3](https://www.indeed.com/viewjob?jk=18b4029ae25fb8c7) — Onto Innovation
-- 📍 **Location:** Milpitas, CA, USA
-- 💰 **Salary:** $108k–$162k/yr
-- 🕒 **Posted:** 2026-12-21
+### [Cloud Infra Solutions Engineer](https://www.indeed.com/viewjob?jk=ccb719636972f626) — Applied Materials
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $140k–$193k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Solutions Architect, Partnerships](https://www.indeed.com/viewjob?jk=1f1830cdabf8e1c0) — factory
+### [Member of Technical Staff, Computer Vision](https://www.indeed.com/viewjob?jk=42ebb79b985b74ec) — CLERA
 - 📍 **Location:** San Francisco, CA, USA
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $130k–$250k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Bioinformatician](https://www.indeed.com/viewjob?jk=8fb102d5fb0a7305) — University of California - San Francisco
+### [Member of Technical Staff, Robotics](https://www.indeed.com/viewjob?jk=7cb0ce0e43e35583) — CLERA
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $36.20–$77.74/hr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $130k–$250k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer](https://www.indeed.com/viewjob?jk=67952782beeb620f) — Salesforce
+### [Software Engineer, Search Decision Model Infrastructure](https://www.indeed.com/viewjob?jk=f0bd1b2676932f4a) — Google
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $172k–$286k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $147k–$210k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=bc6f9b68ec3d6f30) — stuut
+### [Software Engineer, Full Stack, Flow](https://www.indeed.com/viewjob?jk=9d6da02a61dcea36) — Google
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $150k–$240k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $174k–$252k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Forward Deployed Engineer - AI Automation & Systems Integration](https://www.indeed.com/viewjob?jk=be36d9e6d4ba01c3) — Mason Technologies Inc
+### [Software Development Engineer, Data Analytics Integration AI and Platform Excellence](https://www.indeed.com/viewjob?jk=c8b8fa0bd302b9d3) — Amazon Web Services
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $120k–$160k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $144k–$214k/yr
+- 🕒 **Posted:** 2026-12-22
 
-### [Implementation Engineer](https://www.indeed.com/viewjob?jk=28052ae42d8560fe) — Broadridge
+### [AI Engineer II - Forward Deployed Engineer - Enterprise AI Platforms](https://www.indeed.com/viewjob?jk=b00ad5aa55ebb520) — American Express
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $110k–$125k/yr
-- 🕒 **Posted:** 2026-12-21
+- 💰 **Salary:** $89k–$150k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer (Java/AWS/Kotlin)](https://www.indeed.com/viewjob?jk=2308d43509dbd59c) — JPMorganChase
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $138k–$185k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer](https://www.indeed.com/viewjob?jk=03633c40b83eb5ad) — January
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $151k–$170k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [AWS Software Engineer III - Backend/Java/Python](https://www.indeed.com/viewjob?jk=56658a1b1761af12) — JPMorganChase
+- 📍 **Location:** Jersey City, NJ, USA
+- 💰 **Salary:** $138k–$185k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Development Engineer II, SBS Specialized Detections Team](https://www.indeed.com/viewjob?jk=db0a9e71c03ce9d2) — Amazon.com
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $158k–$214k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer III (Java/React/AWS)](https://www.indeed.com/viewjob?jk=d58371b86c4b990e) — JPMorganChase
+- 📍 **Location:** Jersey City, NJ, USA
+- 💰 **Salary:** $138k–$185k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [DevOps Engineer (Azure, Bicep and GitHub Actions)](https://www.indeed.com/viewjob?jk=991e96cb509f7d2b) — TWO95 International, Inc
+- 📍 **Location:** New York, NY, USA
+- 🕒 **Posted:** 2026-12-22
+
+### [Professional Software Engineer (Hybrid - Newark, NJ)](https://www.indeed.com/viewjob?jk=a438feaa04704531) — Broadridge
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $170k–$180k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Professional Software Engineer (Hybrid - Newark, NJ)](https://www.indeed.com/viewjob?jk=851001163672c079) — Broadridge
+- 📍 **Location:** Newark, NJ, USA
+- 💰 **Salary:** $170k–$180k/yr
+- 🕒 **Posted:** 2026-12-22
+
+### [Solutions Architect, Hi-Tech, Hi-Tech Electronics and Semiconductor](https://www.indeed.com/viewjob?jk=7f1e4ddb5d6249fb) — Amazon Web Services
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $98k–$185k/yr
+- 🕒 **Posted:** 2026-12-22
