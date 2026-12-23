@@ -1,123 +1,134 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-23 16:19 UTC*
+*Last updated: 2026-12-23 17:19 UTC*
 
-**28 new role(s)** since last run · 28 total in last 1h
+**31 new role(s)** since last run · 57 total in last 1h
 
-### [A/AI Machine Learning Engineering Asc - Early Career](https://www.linkedin.com/jobs/view/4503812917/) — Lockheed Martin
-- 📍 **Location:** Sunnyvale, CA
+### [Associate Applied AI - Deep Learning/Time Series](https://www.linkedin.com/jobs/view/4480493562/) — Goldman Sachs
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027](https://www.linkedin.com/jobs/view/4497610148/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
+### [Research Engineer](https://www.linkedin.com/jobs/view/4503826601/) — X4 Alpha
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-23
 
-### [A/AI Machine Learning Engineering - E2](https://www.linkedin.com/jobs/view/4503815834/) — Lockheed Martin
-- 📍 **Location:** Sunnyvale, CA
+### [Software Engineer](https://www.linkedin.com/jobs/view/4481233946/) — eClerx
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Data Scientist (multiple positions available)](https://www.linkedin.com/jobs/view/4478600404/) — SAP
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $174,783.00/yr - $206,460.00/yr
+### [2027 - Software Engineer, Digital Transformation](https://www.linkedin.com/jobs/view/4504904489/) — Capstone Investment Advisors
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Applied AI Scientist, Small Language Model and AI Training](https://www.linkedin.com/jobs/view/4489154247/) — Postman
-- 📍 **Location:** San Francisco, CA
+### [Full-Stack Engineer 5 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering)](https://www.linkedin.com/jobs/view/4497688076/) — Capital One
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)](https://www.linkedin.com/jobs/view/4479972206/) — Perplexity
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Applied Researcher 5](https://www.linkedin.com/jobs/view/4497208123/) — Capital One
+### [Software Engineer - Cloud Engineering (C++)](https://www.linkedin.com/jobs/view/4503817884/) — NetApp
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [AI Platform Engineer](https://www.linkedin.com/jobs/view/4505950806/) — Talent Groups
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-23
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4505956817/) — eTeam
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $107.24/hr - $107.24/hr
-- 🕒 **Posted:** 2026-12-23
-
-### [AI Platform Engineer](https://www.linkedin.com/jobs/view/4504692599/) — Cbase Inc
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-12-23
-
-### [Software Engineer, Backend (Product)](https://www.linkedin.com/jobs/view/4497273569/) — Otter.ai
-- 📍 **Location:** Mountain View, CA
-- 💰 **Salary:** $136,000.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Forward Deployed Engineer - Banking](https://www.linkedin.com/jobs/view/4504904143/) — Model ML
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4505965430/) — Finout
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Software Engineer, Growth](https://www.linkedin.com/jobs/view/4505966387/) — Unit
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4497204205/) — Parloa
+### [Member of Technical Staff, Post-Training](https://www.linkedin.com/jobs/view/4272081555/) — Cohere
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Associate Software Engineer (New Grad)](https://www.linkedin.com/jobs/view/4468020578/) — Study.com
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4496569316/) — CriticalRiver Inc.
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer, Forward Deployed](https://www.linkedin.com/jobs/view/4505977062/) — foundr
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-23
+
+### [Fullstack Product Engineer](https://www.linkedin.com/jobs/view/4492749429/) — arcadia
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $250,000.00/yr - $275,000.00/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed AI Engineer](https://www.linkedin.com/jobs/view/4503820790/) — Logic20/20, Inc.
+- 📍 **Location:** Oakland, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Machine Learning Engineer, Features (Ad Tech)](https://www.linkedin.com/jobs/view/4504905607/) — Cognitiv
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Agentic/Multi-Agent Workflow - FDE](https://www.linkedin.com/jobs/view/4503282604/) — Wipro Technologies Limited. Through Group Of Engineers
 - 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Engineer-Product](https://www.linkedin.com/jobs/view/4505954690/) — Unit
+### [Research Scientist / Engineer – Reinforcement Learning Infrastructure](https://www.linkedin.com/jobs/view/4445276729/) — Luma
+- 📍 **Location:** Redwood City, CA
+- 💰 **Salary:** $195,000.00/yr - $395,000.00/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer III](https://www.linkedin.com/jobs/view/4503833189/) — Ursus, Inc.
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $82.00/hr - $92.90/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed Robotics Engineer (Top Graduates Considered)](https://www.linkedin.com/jobs/view/4503532035/) — RedTech Recruitment
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $140,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Agentic AI Software Engineer](https://www.linkedin.com/jobs/view/4504909382/) — Radiant Systems Inc
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505963659/) — Aditi Consulting
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $90.00/hr - $95.00/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505982057/) — Saicon
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4472733581/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed Engineer - AI Automation & Systems Integration](https://www.linkedin.com/jobs/view/4503146044/) — Mason Technologies Inc.
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505971370/) — Upwind Security
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Full-Stack Developer (Lab Infra Automation)](https://www.linkedin.com/jobs/view/4496903456/) — Delart
-- 📍 **Location:** Menlo Park, CA
+### [Azure Cloud Platform Engineer](https://www.linkedin.com/jobs/view/4504902463/) — Yotta Systems Inc
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Development Engineer](https://www.linkedin.com/jobs/view/4503830223/) — Dexian
-- 📍 **Location:** Berkeley Heights, NJ
-- 🕒 **Posted:** 2026-12-23
-
-### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4473248970/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Full-stack Engineer 5](https://www.linkedin.com/jobs/view/4473254838/) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Infrastructure Engineer - Advanced](https://www.linkedin.com/jobs/view/4496757834/) — PTR Global
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-23
-
-### [Full-stack Engineer 4](https://www.linkedin.com/jobs/view/4489683780/) — Capital One
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-23
-
-### [Deployment Strategist](https://www.linkedin.com/jobs/view/4497201276/) — Parloa
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Android Engineer](https://www.linkedin.com/jobs/view/4396353488/) — Whatnot
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $170,000.00/yr - $290,000.00/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Quantitative Researcher, Deep Learning](https://www.linkedin.com/jobs/view/4497224708/) — Tower Research Capital
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-23
-
-### [Account Solution Architect](https://www.linkedin.com/jobs/view/4461809424/) — CoreWeave
+### [Gen AI Solutions Architect-Sunnyvale, CA, US](https://www.linkedin.com/jobs/view/4431060229/) — Alibaba Cloud
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [DevOps Engineer](https://www.linkedin.com/jobs/view/4504692421/) — AIT Global Inc.
-- 📍 **Location:** New York City Metropolitan Area
-- 💰 **Salary:** $130.00/yr - $150.00/yr
+### [SOLUTION ARCHITECT](https://www.linkedin.com/jobs/view/4503815997/) — NYC Department of Social Services
+- 📍 **Location:** Manhattan, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Solution Architect](https://www.linkedin.com/jobs/view/4504904430/) — Zurich North America
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4492742558/) — arcadia
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $250,000.00/yr - $275,000.00/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4496248098/) — Assembled
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Research Scientist, Life Sciences (Computational Chemistry)](https://www.linkedin.com/jobs/view/4504901690/) — Anthropic
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Hardware Test Engineer, Forward Deployed](https://www.linkedin.com/jobs/view/4505974118/) — foundr
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-23
+
+### [Power Solution Architect – California & West Region USA](https://www.linkedin.com/jobs/view/4481216397/) — Industrial Electric Mfg. (IEM)
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-23
