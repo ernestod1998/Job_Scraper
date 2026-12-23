@@ -1,16 +1,32 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-22 10:12 UTC*
+*Last updated: 2026-12-23 10:05 UTC*
 
-**3 new role(s)** since last run · 30 total in last 24h
+**7 new role(s)** since last run · 36 total in last 24h
 
-### [Machine Learning Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7793658) — Chan Zuckerberg Biohub
-- 📍 **Location:** Redwood City, CA (Hybrid)
-- 🕒 **Posted:** 2026-12-18
+### [Data Scientist](https://www.linkedin.com/jobs/view/4503518347/) — Bristol Myers Squibb
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-22
 
-### [Research Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7793665) — Chan Zuckerberg Biohub
-- 📍 **Location:** Redwood City, CA (Hybrid)
-- 🕒 **Posted:** 2026-12-18
+### [Scientist III – AI Scientist for Quantitative Neuropathology and ML Scalable Infrastructure](https://www.linkedin.com/jobs/view/4496256245/) — Allen Institute
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer, AI & Digital Finance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Software-Engineer--AI---Digital-Finance_R20474) — Moderna
-- 📍 **Location:** Cambridge, Massachusetts
-- 🕒 **Posted:** 2026-12-21
+### [Software Engineer I](https://www.linkedin.com/jobs/view/4505484675/) — Foundation Medicine
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-22
+
+### [Scientist III - AI Scientist for Quantitative Neuropathology](https://www.linkedin.com/jobs/view/4496241748/) — Allen Institute
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer III - Platform Software - Office of the CTO](https://www.linkedin.com/jobs/view/4496240767/) — Allen Institute
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-22
+
+### [Scientist, Drug Metabolism](https://www.linkedin.com/jobs/view/4486904922/) — Gilead Sciences
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Software Engineer II – Scientific Instrumentation and Process Engineering](https://www.linkedin.com/jobs/view/4496258065/) — Allen Institute
+- 📍 **Location:** Seattle, WA
+- 🕒 **Posted:** 2026-12-22
