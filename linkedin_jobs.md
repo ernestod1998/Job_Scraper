@@ -1,21 +1,44 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-23 03:18 UTC*
+*Last updated: 2026-12-23 04:18 UTC*
 
-**4 new role(s)** since last run · 7 total in last 1h
+**10 new role(s)** since last run · 10 total in last 1h
 
-### [AI Platform Engineer](https://www.linkedin.com/jobs/view/4505612478/) — Iron Systems, Inc
-- 📍 **Location:** Pleasanton, CA
+### [Analytics Engineer, Platforms Data Science](https://www.linkedin.com/jobs/view/4503562707/) — Robinhood
+- 📍 **Location:** Menlo Park, CA
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer - Contractor](https://www.linkedin.com/jobs/view/4494396722/) — Align Technology
-- 📍 **Location:** San Jose, CA
+### [Remote Software Engineer](https://www.linkedin.com/jobs/view/4504636461/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-22
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4504488826/) — Peakstars
+### [Software Engineer SMTS](https://www.linkedin.com/jobs/view/4505621316/) — Salesforce
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4504649109/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Remote Software Developer](https://www.linkedin.com/jobs/view/4504634591/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Data Scientist (temp)](https://www.linkedin.com/jobs/view/4505621199/) — 24 Seven Talent
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Cloud Infrastructure Engineer-Hybrid](https://www.linkedin.com/jobs/view/4503551895/) — Aries Solutions Intl Inc
+### [Silicon Photonics Product Engineer](https://www.linkedin.com/jobs/view/4490074520/) — OpenLight
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-22
+
+### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4504643312/) — Turing
 - 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4504632840/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-22
+
+### [Product Solution Architect](https://www.linkedin.com/jobs/view/4504632731/) — ByteDance
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-22
