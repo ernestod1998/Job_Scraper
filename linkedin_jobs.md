@@ -1,44 +1,40 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-23 04:18 UTC*
+*Last updated: 2026-12-23 09:01 UTC*
 
-**10 new role(s)** since last run · 10 total in last 1h
+**8 new role(s)** since last run · 9 total in last 1h
 
-### [Analytics Engineer, Platforms Data Science](https://www.linkedin.com/jobs/view/4503562707/) — Robinhood
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Remote Software Engineer](https://www.linkedin.com/jobs/view/4504636461/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
-
-### [Software Engineer SMTS](https://www.linkedin.com/jobs/view/4505621316/) — Salesforce
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4504649109/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
-
-### [Remote Software Developer](https://www.linkedin.com/jobs/view/4504634591/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
-
-### [Data Scientist (temp)](https://www.linkedin.com/jobs/view/4505621199/) — 24 Seven Talent
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-22
-
-### [Silicon Photonics Product Engineer](https://www.linkedin.com/jobs/view/4490074520/) — OpenLight
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-22
-
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4504643312/) — Turing
+### [Computer Vision Engineer ($250K- 350K)](https://www.linkedin.com/jobs/view/4503588337/) — CodeRound AI
 - 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-22
+- 💰 **Salary:** $250,000.00/yr - $350,000.00/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4504632840/) — Turing
+### [Data Scientist, Demand Forecasting](https://www.linkedin.com/jobs/view/4497043588/) — Barnes & Noble, Inc.
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed Engineer - AI Automation & Systems Integration](https://www.linkedin.com/jobs/view/4503146044/) — Mason Technologies Inc.
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Associate Partner Solutions Engineer, gTech Ads Sellside](https://www.linkedin.com/jobs/view/4504669134/) — Google
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Software Engineer III, Infrastructure, Google Cloud Compute Infrastructure](https://www.linkedin.com/jobs/view/4504661369/) — Google
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Full Stack Engineer ($180K- 220K)](https://www.linkedin.com/jobs/view/4503576839/) — CodeRound AI
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-22
+- 💰 **Salary:** $180,000.00/yr - $220,000.00/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [Product Solution Architect](https://www.linkedin.com/jobs/view/4504632731/) — ByteDance
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-22
+### [Backend Engineer ($185K- 300K)](https://www.linkedin.com/jobs/view/4503578849/) — CodeRound AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $185,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Full Stack Engineer ($190K- 225K)](https://www.linkedin.com/jobs/view/4503588292/) — CodeRound AI
+- 📍 **Location:** New York City Metropolitan Area
+- 💰 **Salary:** $190,000.00/yr - $225,000.00/yr
+- 🕒 **Posted:** 2026-12-23
