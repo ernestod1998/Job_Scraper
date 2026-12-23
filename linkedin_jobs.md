@@ -1,51 +1,65 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-23 22:17 UTC*
+*Last updated: 2026-12-23 23:18 UTC*
 
-**11 new role(s)** since last run · 11 total in last 1h
+**15 new role(s)** since last run · 22 total in last 1h
 
-### [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://www.linkedin.com/jobs/view/4503838823/) — Databricks
+### [Research Engineer, Post-Training](https://www.linkedin.com/jobs/view/4503841903/) — Doctronic
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Solutions Engineer](https://www.linkedin.com/jobs/view/4494647766/) — Solace
+### [Applied Scientist II, Sponsored Products and Brands](https://www.linkedin.com/jobs/view/4504921890/) — Amazon Science
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://www.linkedin.com/jobs/view/4503851365/) — Databricks
+### [Member of Technical Staff - Science, Frontier AI & Robotics (FAR)](https://www.linkedin.com/jobs/view/4504929618/) — Amazon Science
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Consultant, Forward-Deployed Business Analyst (Financial Services)](https://www.linkedin.com/jobs/view/4506103641/) — Sia
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $89,000.00/yr - $110,000.00/yr
+### [Research Engineer, Post-Training](https://www.linkedin.com/jobs/view/4503851677/) — Doctronic
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $200,000.00/yr - $300,000.00/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Associate Consultant, Forward-Deployed Business Analyst (Financial Services)](https://www.linkedin.com/jobs/view/4503855145/) — Sia
+### [Member of Technical Staff - Science, Frontier AI & Robotics (FAR)](https://www.linkedin.com/jobs/view/4504939185/) — Amazon Science
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4503855411/) — Cleo Health
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Associate Consultant, Forward-Deployed Business Analyst (Financial Services)](https://www.linkedin.com/jobs/view/4506106584/) — Sia
+### [Forward Deployed Engineer - AI Automation & Systems Integration](https://www.linkedin.com/jobs/view/4503146044/) — Mason Technologies Inc.
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $75,000.00/yr - $82,000.00/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Site Reliability Engineer: 26-02856](https://www.linkedin.com/jobs/view/4496718546/) — Akraya, Inc.
+### [Site Reliability Engineer II](https://www.linkedin.com/jobs/view/4504932694/) — Pinecone
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-23
+
+### [Solution Architect](https://www.linkedin.com/jobs/view/4504930565/) — Celerity
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Customer Solutions Engineer II](https://www.linkedin.com/jobs/view/4504933667/) — EMD Electronics
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Development Engineer II – Radio Frequency (RF) MAC Engineer - TeraWave](https://www.linkedin.com/jobs/view/4503826931/) — Blue Origin
-- 📍 **Location:** Cupertino, CA
+### [Computer Vision Engineer](https://www.linkedin.com/jobs/view/4504940232/) — Baanyan Software Services, Inc.
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Development Engineer II - Network and SDN - TeraWave](https://www.linkedin.com/jobs/view/4503824958/) — Blue Origin
-- 📍 **Location:** Cupertino, CA
+### [Solutions Engineer [Pre and Post-Sales] - SMB](https://www.linkedin.com/jobs/view/4504931564/) — Attio
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4503835869/) — Baseten
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $350,000.00/yr
+### [Deployment Strategist](https://www.linkedin.com/jobs/view/4503851627/) — Cleo Health
+- 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-23
 
-### [Java Full Stack Developer](https://www.linkedin.com/jobs/view/4498743697/) — Hadiamondstar Software Solutions LLC
-- 📍 **Location:** Mountain View, CA
+### [Customer Solutions Engineer I](https://www.linkedin.com/jobs/view/4504931812/) — EMD Electronics
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Solution Architect (ISG)](https://www.linkedin.com/jobs/view/4504942232/) — Cognizant
+- 📍 **Location:** Teaneck, NJ
 - 🕒 **Posted:** 2026-12-23
