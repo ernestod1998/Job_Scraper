@@ -1,71 +1,49 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-23 20:54 UTC*
+*Last updated: 2026-12-24 01:48 UTC*
 
-**14 new role(s)** since last run · 47 total in last 24h
+**9 new role(s)** since last run · 41 total in last 24h
 
-### [Machine Learning Engineer, Features: New Grad (2027)](https://www.indeed.com/viewjob?jk=d31320d876036f7c) — Cognitiv
-- 📍 **Location:** San Mateo, CA, USA
-- 💰 **Salary:** $145k–$175k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Machine Learning Engineer, Features (Ad Tech)](https://www.indeed.com/viewjob?jk=24d744cd00a9c24f) — Cognitiv
-- 📍 **Location:** San Mateo, CA, USA
-- 💰 **Salary:** $185k–$215k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [AI FDE (Forward Deployed Engineer), Master's/PhD New Grad (2027)](https://www.indeed.com/viewjob?jk=35eb4e162ad5d835) — Databricks
+### [Research Engineer, Post-Training](https://www.indeed.com/viewjob?jk=1549cdee5d94c58d) — doctronic
 - 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $200k–$300k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Data Scientist, Causal Inference - Lyft Go](https://www.indeed.com/viewjob?jk=71272b2d8246258f) — Lyft
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $128k–$160k/yr
+### [AI Software Engineer](https://www.indeed.com/viewjob?jk=751f0caa415e90a5) — OpenArt AI
+- 📍 **Location:** San Carlos, CA, USA
+- 💰 **Salary:** $160k–$200k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Member of Technical Staff, Applied ML](https://www.indeed.com/viewjob?jk=e9c1b95069ae3921) — Mar Azul Talent Partners
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $180k–$325k/yr
+### [Customer Solutions Engineer II](https://www.indeed.com/viewjob?jk=b97135ad971c7f8c) — EMD Electronics
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $41–$63/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Full Stack Developer](https://www.indeed.com/viewjob?jk=0df5aac4c0602e28) — Infrastructure & Geospatial
-- 📍 **Location:** Livermore, CA, USA
+### [Customer Solutions Engineer I](https://www.indeed.com/viewjob?jk=2b840f3887ed6103) — EMD Electronics
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $35–$54/hr
 - 🕒 **Posted:** 2026-12-23
 
-### [Infrastructure Engineer](https://www.indeed.com/viewjob?jk=bd67deb369994b29) — GlowTech Lab LLC
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $140k–$200k/yr
+### [Full Stack Software Engineer (Hybrid)](https://www.indeed.com/viewjob?jk=4e272467df61d95d) — Broadridge
+- 📍 **Location:** Newark, NJ, USA
+- 💰 **Salary:** $85k–$90k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Forward Deployed Engineer](https://www.indeed.com/viewjob?jk=e6b1c06f4a593488) — ArtosAI
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $184k–$225k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Platform Engineer (Kubernetes)](https://www.indeed.com/viewjob?jk=794be1bdc9925ca9) — CLERA
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $180k–$210k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Data Infrastructure Engineer (Query Engine)](https://www.indeed.com/viewjob?jk=bf70736e6614cee5) — CLERA
-- 📍 **Location:** San Mateo, CA, USA
-- 🕒 **Posted:** 2026-12-23
-
-### [Storage Platform Engineer](https://www.indeed.com/viewjob?jk=e2a02e0ab055380f) — Pacific Gas and Electric
-- 📍 **Location:** Pleasanton, CA, USA
-- 💰 **Salary:** $20.88–$36.06/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Aerosol Jet Solutions Architect](https://www.indeed.com/viewjob?jk=9ba35b3ec3c60f25) — Optomec
-- 📍 **Location:** San Francisco Bay Area, CA, USA
-- 💰 **Salary:** $105k–$120k/yr
-- 🕒 **Posted:** 2026-12-23
-
-### [Data Scientist, Causal Inference - Lyft Go](https://www.indeed.com/viewjob?jk=a63008ec32e7ae5e) — Lyft
+### [Research Engineer, Post-Training](https://www.indeed.com/viewjob?jk=0d5283f23d40bcd6) — doctronic
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $128k–$160k/yr
+- 💰 **Salary:** $200k–$300k/yr
 - 🕒 **Posted:** 2026-12-23
 
-### [Site Reliability Engineer II](https://www.indeed.com/viewjob?jk=15e5c69d6f97b4c1) — PineCone
+### [Full Stack Software Engineer I, Marketplace](https://www.indeed.com/viewjob?jk=59523f25e43f6c85) — Axon
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $165k–$190k/yr
+- 💰 **Salary:** $106k–$140k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Product Engineer](https://www.indeed.com/viewjob?jk=58b146cf9f22adea) — Cloaked
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $180k–$215k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Consultant, Forward-Deployed Business Analyst (Financial Services)](https://www.indeed.com/viewjob?jk=e7a65f81f54a5cf0) — SIA
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $89k–$110k/yr
 - 🕒 **Posted:** 2026-12-23
