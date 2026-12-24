@@ -1,9 +1,12 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-24 22:18 UTC*
+*Last updated: 2026-12-24 23:17 UTC*
 
-**1 new role(s)** since last run · 2 total in last 1h
+**2 new role(s)** since last run · 3 total in last 1h
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4506311372/) — TMS Technology
+### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4504953071/) — Miru
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $180,000.00/yr - $250,000.00/yr
+- 🕒 **Posted:** 2026-12-24
+
+### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4494420905/) — Franklin Templeton
+- 📍 **Location:** San Ramon, CA
 - 🕒 **Posted:** 2026-12-24
