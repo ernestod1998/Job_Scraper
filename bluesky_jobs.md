@@ -1,20 +1,20 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-23 20:52 UTC*
+*Last updated: 2026-12-24 10:54 UTC*
 
-**4 new role(s)** since last run · 11 total in recent Bluesky hiring posts
+**4 new role(s)** since last run · 13 total in recent Bluesky hiring posts
 
-### [Machine Learning Engineer - Core Machine Learning](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n5eato3art2e) — Atlassian
-- 📍 **Location:** San Francisco, California, United States
+### [🆕 Machine Learning Engineer, Applied AI](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5ffxaeulp24) — Brain Co
+- 📍 **Location:** San Francisco
 - 🕒 **Posted:** 2026-12-23
 
-### [Machine Learning Engineer, Commerce Ads](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n5e5ieo24w2r) — TikTok
-- 📍 **Location:** San Jose, California, United States
+### [🆕 Software Engineer, Agent Harnessing (New Graduate 2027)](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5fjivc7rz2o) — Scout AI
+- 📍 **Location:** Scout AI · Sunnyvale
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Engineer II (Mobile Developer - Android/Kotlin) @ Klaviyo…](https://bsky.app/profile/asyncjobs.bsky.social/post/3n5e2u4mljp2p) — asyncjobs.bsky.social
-- 📍 **Location:** Remote (US)
+### [🆕 Deep Learning Software Engineer, Inference and Model Opti…](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5fjh5eenx2m) — Nvidia
+- 📍 **Location:** Nvidia · Santa Clara
 - 🕒 **Posted:** 2026-12-23
 
-### [Software Engineer II, AI Experience (Remote Eligible)](https://bsky.app/profile/remotestake.com/post/3n5e2ki55ih2f) — Smartsheet
+### [🆕 AI Engineer – Forward Deployed Engineering (AI FDE)](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5fi5lipfw26) — Databricks
 - 📍 **Location:** Remote (US)
 - 🕒 **Posted:** 2026-12-23
