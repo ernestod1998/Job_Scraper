@@ -1,59 +1,72 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-25 17:18 UTC*
+*Last updated: 2026-12-25 18:18 UTC*
 
-**13 new role(s)** since last run · 16 total in last 1h
+**17 new role(s)** since last run · 30 total in last 1h
 
-### [Backend Engineer, Agents](https://www.linkedin.com/jobs/view/4416696837/) — Hebbia
+### [Machine Learning Engineer](https://www.linkedin.com/jobs/view/4505258364/) — Evlo AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4505256568/) — Evlo AI
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Platform Engineer, Document Intelligence](https://www.linkedin.com/jobs/view/4416698446/) — Hebbia
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Backend Engineer, Growth and Data](https://www.linkedin.com/jobs/view/4416688800/) — Hebbia
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Research Scientist, Life Sciences (Computational Chemistry)](https://www.linkedin.com/jobs/view/4505245732/) — Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Product Engineer III](https://www.linkedin.com/jobs/view/4484390190/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Python Full Stack Developer](https://www.linkedin.com/jobs/view/4495719288/) — Infosys
+### [Data Scientist - TikTok Ads](https://www.linkedin.com/jobs/view/4296065375/) — TikTok
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Backend Engineer, Growth and Data](https://www.linkedin.com/jobs/view/4416430090/) — Hebbia
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4498231138/) — Coinbase
+### [Data Scientist](https://www.linkedin.com/jobs/view/4454416037/) — CHAOS Industries
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Member of Technical Staff (Software Engineer, Privacy)](https://www.linkedin.com/jobs/view/4497316846/) — Perplexity
+### [Applied Researcher 4](https://www.linkedin.com/jobs/view/4482066396/) — Capital One
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026](https://www.linkedin.com/jobs/view/4471973424/) — NVIDIA
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Applied Researcher 5](https://www.linkedin.com/jobs/view/4473949234/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505265141/) — Evlo AI
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab](https://www.linkedin.com/jobs/view/4490323124/) — Genentech
-- 📍 **Location:** South San Francisco, CA
+### [Backend Engineer](https://www.linkedin.com/jobs/view/4505258365/) — Evlo AI
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4495731990/) — Humana
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505267078/) — Evlo AI
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $80,900.00/yr - $110,300.00/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Member of Technical Staff (Software Engineer, Privacy)](https://www.linkedin.com/jobs/view/4497320682/) — Perplexity
+### [Software Engineer, Global Banking & Markets, Front Office Technology](https://www.linkedin.com/jobs/view/4436816729/) — Goldman Sachs
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $220,000.00/yr - $405,000.00/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Forward Deployed Banker](https://www.linkedin.com/jobs/view/4454778867/) — 9fin
+### [Full-stack Engineer 5](https://www.linkedin.com/jobs/view/4489525740/) — Capital One
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer 3, Atlas Clusters Platform](https://www.linkedin.com/jobs/view/4490302433/) — MongoDB
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer 3, Atlas Agent Engine](https://www.linkedin.com/jobs/view/4490312120/) — MongoDB
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer - Full Stack](https://www.linkedin.com/jobs/view/4505261299/) — Evlo AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer 3, Agentic Integrations](https://www.linkedin.com/jobs/view/4490092912/) — MongoDB
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer - Full Stack](https://www.linkedin.com/jobs/view/4505249714/) — Evlo AI
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-25
