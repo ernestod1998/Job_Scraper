@@ -1,8 +1,8 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-25 00:17 UTC*
+*Last updated: 2026-12-25 01:17 UTC*
 
-**1 new role(s)** since last run · 3 total in last 1h
+**1 new role(s)** since last run · 2 total in last 1h
 
-### [Professional Software Engineer - AI](https://www.linkedin.com/jobs/view/4506322423/) — Broadridge
-- 📍 **Location:** New York, NY
+### [Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)](https://www.linkedin.com/jobs/view/4506325391/) — Amazon
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-24
