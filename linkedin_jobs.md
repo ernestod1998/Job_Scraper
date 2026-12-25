@@ -1,52 +1,32 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-25 20:18 UTC*
+*Last updated: 2026-12-25 21:17 UTC*
 
-**12 new role(s)** since last run · 14 total in last 1h
+**7 new role(s)** since last run · 7 total in last 1h
 
-### [Software Engineer, Tech & Product](https://www.linkedin.com/jobs/view/4506358831/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [AI Infrastructure Engineer - Recommendation & LLM](https://www.linkedin.com/jobs/view/4505252999/) — TikTok
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer - TikTok Search Engine](https://www.linkedin.com/jobs/view/4505269176/) — TikTok
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4505258365/) — Evlo AI
+### [Product Engineer](https://www.linkedin.com/jobs/view/4472556692/) — UniversalAGI
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Product Engineer On-site San Francisco, CA](https://www.linkedin.com/jobs/view/4504273409/) — RS Global Services
+### [Quant Developer AKA Quantitative Software Engineer - Crypto Trading Firm](https://www.linkedin.com/jobs/view/4481635047/) — Skyrocket Ventures
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer, Backend & Distributed Systems](https://www.linkedin.com/jobs/view/4505263486/) — Straiker
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer - Flight Test & Validation - Delivery Drones](https://www.linkedin.com/jobs/view/4501290084/) — Skyrocket Venture
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Software Engineer 3, Atlas Clusters Workload Management](https://www.linkedin.com/jobs/view/4490313013/) — MongoDB
-- 📍 **Location:** New York, NY
+### [Site Reliability Engineer, Cloud & Agentic Infrastructure](https://www.linkedin.com/jobs/view/4505265474/) — Straiker
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Software Engineer - Full Stack](https://www.linkedin.com/jobs/view/4505249714/) — Evlo AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505267078/) — Evlo AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Mobile Engineer (iOS / Android)](https://www.linkedin.com/jobs/view/4505254586/) — Evlo AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Technology, DevOps/Site Reliability Engineer](https://www.linkedin.com/jobs/view/4437199902/) — BTIG
+### [Build & Release / Developer Infrastructure / Embedded Devops Software Engineer - Autonomous Robotics](https://www.linkedin.com/jobs/view/4499774533/) — Skyrocket Venture
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Technology, DevOps/Site Reliability Engineer](https://www.linkedin.com/jobs/view/4437403673/) — BTIG
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer - Full Stack](https://www.linkedin.com/jobs/view/4505261299/) — Evlo AI
-- 📍 **Location:** New York, NY
+### [Embedded Software Engineer – HIL/SIL Infrastructure - Autonomous Robotics](https://www.linkedin.com/jobs/view/4501278788/) — Skyrocket Venture
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
