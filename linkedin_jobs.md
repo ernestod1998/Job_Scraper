@@ -1,32 +1,38 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-25 09:26 UTC*
+*Last updated: 2026-12-25 16:18 UTC*
 
-**7 new role(s)** since last run · 7 total in last 1h
+**8 new role(s)** since last run · 8 total in last 1h
 
-### [Forward Deployed Engineer- AWS](https://www.linkedin.com/jobs/view/4418101989/) — Deloitte
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Forward Deployed AI Architect](https://www.linkedin.com/jobs/view/4490064255/) — Crowe
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer-Java](https://www.linkedin.com/jobs/view/4482055202/) — Deloitte
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer, Reliability Platform](https://www.linkedin.com/jobs/view/4478992683/) — DoorDash
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer, Reliability Platform](https://www.linkedin.com/jobs/view/4479406116/) — DoorDash
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Software Engineer, Reliability Platform](https://www.linkedin.com/jobs/view/4478988846/) — DoorDash
+### [Member of Technical Staff, Training Infra Engineer](https://www.linkedin.com/jobs/view/4272080640/) — Cohere
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Software Development Engineer III](https://www.linkedin.com/jobs/view/4488252314/) — Clearwater Analytics
+### [Enterprise AI Architect (Forward Deployed)](https://www.linkedin.com/jobs/view/4498206257/) — Power Integrations
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Machine Learning Engineer, Discovery](https://www.linkedin.com/jobs/view/4463580305/) — Whatnot
 - 📍 **Location:** New York, NY
+- 💰 **Salary:** $180,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-25
+
+### [Specialist, DevOps Software Engineer - Tools Administration](https://www.linkedin.com/jobs/view/4498533252/) — L3Harris Technologies
+- 📍 **Location:** Clifton, NJ
+- 🕒 **Posted:** 2026-12-25
+
+### [Software Engineer - Virtual Platform](https://www.linkedin.com/jobs/view/4490080205/) — Rubrik
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Business Solutions Architect, Strategy and Execution](https://www.linkedin.com/jobs/view/4495744304/) — Twin Health
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25
+
+### [Solutions Architect](https://www.linkedin.com/jobs/view/4498273219/) — Amphenol Communications Solutions
+- 📍 **Location:** Santa Clara, CA
+- 💰 **Salary:** $180,000.00/yr - $215,000.00/yr
+- 🕒 **Posted:** 2026-12-25
+
+### [Oracle Cloud Finance Solution Architect](https://www.linkedin.com/jobs/view/4495718253/) — Infosys
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-25
