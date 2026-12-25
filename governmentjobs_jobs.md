@@ -1,5 +1,5 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-24 21:21 UTC*
+*Last updated: 2026-12-25 21:24 UTC*
 
 **0 new role(s)** since last run · 1 total in recent GovernmentJobs postings
 
