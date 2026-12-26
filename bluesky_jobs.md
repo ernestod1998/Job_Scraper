@@ -1,6 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-25 20:50 UTC*
+*Last updated: 2026-12-26 10:34 UTC*
 
-**0 new role(s)** since last run · 8 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 7 total in recent Bluesky hiring posts
 
-No new Bluesky hiring posts since the last run.
+### [Machine Learning Engineer 4 @ Twilio](https://bsky.app/profile/asyncjobs.bsky.social/post/3n5kmfoguez2p) — asyncjobs.bsky.social
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2026-12-25
