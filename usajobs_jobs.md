@@ -1,5 +1,5 @@
 # 🇺🇸 USAJOBS — Federal Roles
-*Last updated: 2026-12-25 20:50 UTC*
+*Last updated: 2026-12-26 19:41 UTC*
 
 **0 new role(s)** since last run · 0 total in current USAJOBS postings
 
