@@ -1,16 +1,24 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-26 19:17 UTC*
+*Last updated: 2026-12-26 20:18 UTC*
 
-**3 new role(s)** since last run · 11 total in last 1h
+**5 new role(s)** since last run · 11 total in last 1h
 
-### [Software Engineer, Global Payment - Global Payment](https://www.linkedin.com/jobs/view/4505508100/) — ByteDance
+### [Software Development Engineer, Streaming Media](https://www.linkedin.com/jobs/view/4505293756/) — TikTok
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-26
 
-### [Enterprise Software Engineer](https://www.linkedin.com/jobs/view/4464108853/) — Capstone Investment Advisors
-- 📍 **Location:** New York, NY
+### [Software Engineer, Media Network Global Engineering - Live Streaming](https://www.linkedin.com/jobs/view/4505291893/) — TikTok
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-26
 
-### [Site Reliability Engineer, Compute Infrastructure](https://www.linkedin.com/jobs/view/4506611521/) — TikTok USDS Joint Venture
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505507159/) — EdgeNectar Inc
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-26
+
+### [Software Engineer, Financial Product and Solution - Global Payment (San Jose)](https://www.linkedin.com/jobs/view/4505505361/) — ByteDance
 - 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-26
+
+### [Network DevOps Engineer](https://www.linkedin.com/jobs/view/4505290919/) — Headway Tek Inc
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-26
