@@ -1,53 +1,41 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-28 03:18 UTC*
+*Last updated: 2026-12-28 04:18 UTC*
 
-**10 new role(s)** since last run · 10 total in last 1h
+**9 new role(s)** since last run · 19 total in last 1h
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4506673438/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4505536769/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-27
 
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4506673437/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505540604/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-27
 
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4506663855/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4505542528/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
 - 🕒 **Posted:** 2026-12-27
 
-### [Software Engineer](https://www.linkedin.com/jobs/view/4506669744/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505537699/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-27
 
-### [Software Developer](https://www.linkedin.com/jobs/view/4506667758/) — AfterQuery Experts
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+### [Remote Software Engineer ($300/hr)](https://www.linkedin.com/jobs/view/4505542501/) — Turing
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-27
 
-### [Full Stack Engineer](https://www.linkedin.com/jobs/view/4506676281/) — AfterQuery Experts
+### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4505542550/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-27
+
+### [Remote Software Developer ($200/hr)](https://www.linkedin.com/jobs/view/4505545364/) — Turing
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-27
+
+### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4505548352/) — Turing
+- 📍 **Location:** New York City Metropolitan Area
+- 🕒 **Posted:** 2026-12-27
+
+### [Solution Architect](https://www.linkedin.com/jobs/view/4504755399/) — vivenu
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-27
-
-### [Frontend Engineer](https://www.linkedin.com/jobs/view/4506674393/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-27
-
-### [Backend Engineer](https://www.linkedin.com/jobs/view/4506678109/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $100.00/hr
-- 🕒 **Posted:** 2026-12-27
-
-### [Software Developer](https://www.linkedin.com/jobs/view/4506671626/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-27
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4506673439/) — AfterQuery Experts
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $50.00/hr - $100.00/hr
+- 💰 **Salary:** $150,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-27
