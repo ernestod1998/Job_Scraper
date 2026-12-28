@@ -1,32 +1,24 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-28 16:18 UTC*
+*Last updated: 2026-12-28 17:17 UTC*
 
-**7 new role(s)** since last run · 7 total in last 1h
+**5 new role(s)** since last run · 5 total in last 1h
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4495988350/) — Elite Hedge Fund
+### [Data Scientist - ML Modeling](https://www.linkedin.com/jobs/view/4506838192/) — Straive
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-28
+
+### [Applied AI Scientist – AI Fellowship Program](https://www.linkedin.com/jobs/view/4505596356/) — Balyasny Asset Management L.P.
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-28
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4498109361/) — Epic Placements
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Engineer, Compute](https://www.linkedin.com/jobs/view/4486473447/) — Vercel
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Engineer](https://www.linkedin.com/jobs/view/4427362980/) — Merge
+### [Software Engineer](https://www.linkedin.com/jobs/view/4505031082/) — nineDots.io
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-28
 
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4505965430/) — Finout
-- 📍 **Location:** New York, NY
+### [Member of Technical Staff, Materials Science](https://www.linkedin.com/jobs/view/4505804356/) — Sapho Bio
+- 📍 **Location:** San Carlos, CA
 - 🕒 **Posted:** 2026-12-28
 
-### [Java Software Engineer](https://www.linkedin.com/jobs/view/4506811704/) — The Judge Group
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-28
-
-### [Back-End Engineer](https://www.linkedin.com/jobs/view/4399752510/) — Eliassen Group
-- 📍 **Location:** Jersey City, NJ
+### [Junior Full-Stack Software Engineer (Bilingual Mandarin/English)](https://www.linkedin.com/jobs/view/4504469135/) — TalentXM AI
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-28
