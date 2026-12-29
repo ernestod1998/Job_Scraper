@@ -1,65 +1,110 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-29 07:37 UTC*
+*Last updated: 2026-12-29 16:18 UTC*
 
-**14 new role(s)** since last run · 14 total in last 1h
+**25 new role(s)** since last run · 25 total in last 1h
 
-### [Software Engineer, Agent Harnessing (New Grad, 2027)](https://www.linkedin.com/jobs/view/4497262640/) — Scout AI
+### [Machine Learning Engineer, Growth](https://www.linkedin.com/jobs/view/4437585730/) — Whatnot
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $190,000.00/yr - $300,000.00/yr
+- 🕒 **Posted:** 2026-12-29
+
+### [Forward Deployed AI Engineer, Backend - New York](https://www.linkedin.com/jobs/view/4463905834/) — Draftwise
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer](https://www.linkedin.com/jobs/view/4507063209/) — MeeBoss
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4496508520/) — EDO
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $120,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-29
+
+### [Junior AI-Native Software Engineer](https://www.linkedin.com/jobs/view/4496659441/) — Capgemini
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer, Safety Experience](https://www.linkedin.com/jobs/view/4447627291/) — Whatnot
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $170,000.00/yr - $230,000.00/yr
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4496516316/) — EDO
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Member of Technical Staff, Search](https://www.linkedin.com/jobs/view/4490434930/) — Cohere
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Data Scientist Contractor: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4507057540/) — Artech
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Java Software Engineer](https://www.linkedin.com/jobs/view/4506224439/) — Coforge
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Java Software Engineer](https://www.linkedin.com/jobs/view/4505090978/) — Zodiac Solutions, Inc
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [AI Software Engineer](https://www.linkedin.com/jobs/view/4506218780/) — Photon
 - 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-28
+- 🕒 **Posted:** 2026-12-29
 
-### [Software Engineer, Horizon](https://www.linkedin.com/jobs/view/4505841743/) — Archer
+### [Solutions Engineer (commercial)](https://www.linkedin.com/jobs/view/4497440042/) — Jacobs
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $85,000.00/yr - $95,000.00/yr
+- 🕒 **Posted:** 2026-12-29
+
+### [Cloud Solutions Engineer](https://www.linkedin.com/jobs/view/4495438440/) — Humana
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Full Stack Developer Contractor: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4507046961/) — Artech
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [AI Engineer (Forward Deployed)](https://www.linkedin.com/jobs/view/4505093516/) — scalr
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-29
+
+### [Flight Software Engineer](https://www.linkedin.com/jobs/view/4507055338/) — Momentus
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineering Opportunities | AI & Digital Technology](https://www.linkedin.com/jobs/view/4499459457/) — Voya Financial
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Software Engineer, Education](https://www.linkedin.com/jobs/view/4490954109/) — Anthropic
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $230,000.00/yr - $390,000.00/yr
-- 🕒 **Posted:** 2026-12-28
+- 🕒 **Posted:** 2026-12-29
 
-### [Software Engineer, Frontend, Strong Backend and Product Engineer.](https://www.linkedin.com/jobs/view/4506845961/) — STAAC Professional E-Learning LTD
+### [Customer Solutions Engineer](https://www.linkedin.com/jobs/view/4504208293/) — RedTech Recruitment
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-28
+- 💰 **Salary:** $75,000.00/yr - $150,000.00/yr
+- 🕒 **Posted:** 2026-12-29
 
-### [Remote Full Stack Engineer](https://www.linkedin.com/jobs/view/4505852525/) — Turing
+### [Associate, Full-Stack Engineer](https://www.linkedin.com/jobs/view/4507052642/) — BNY
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Solution Architect](https://www.linkedin.com/jobs/view/4468643839/) — Applied Intellect, LLC
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $70.00/hr - $70.00/hr
+- 🕒 **Posted:** 2026-12-29
+
+### [Solutions Architect Contractor: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4507065294/) — Artech
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
+
+### [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4507064231/) — Strativ Group
 - 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-28
+- 🕒 **Posted:** 2026-12-29
 
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4505843750/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-28
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505852533/) — Turing
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-28
-
-### [Remote Full Stack Developer](https://www.linkedin.com/jobs/view/4505838942/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-28
-
-### [Remote Backend Engineer (Python/FastAPI)](https://www.linkedin.com/jobs/view/4505859176/) — Turing
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2026-12-28
-
-### [Python Pyspark Software Engineer III (Corporate - Consumer & Community Banking - Risk Technology)](https://www.linkedin.com/jobs/view/4505846565/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $137,750.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-28
-
-### [Python Software Engineer III (Corporate Sector - Market Risk)](https://www.linkedin.com/jobs/view/4505846561/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $137,750.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Engineer III - Databricks (Market Risk Data Visualization)](https://www.linkedin.com/jobs/view/4505851380/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $137,750.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-28
-
-### [Python Software Engineer III (Corporate Technology - Counterparty Credit Risk)](https://www.linkedin.com/jobs/view/4505850409/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-28
-
-### [Full-Stack Software Engineer III (Python, React, Playwright) (Commercial & Investment Bank)](https://www.linkedin.com/jobs/view/4505842730/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 💰 **Salary:** $137,750.00/yr - $185,000.00/yr
-- 🕒 **Posted:** 2026-12-28
-
-### [Software Engineer II - Electronic Trading Services - Automation Software Engineer](https://www.linkedin.com/jobs/view/4505842733/) — Archer
-- 📍 **Location:** Jersey City, NJ
-- 🕒 **Posted:** 2026-12-28
+### [DevOps Contractor: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4507058498/) — Artech
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-29
