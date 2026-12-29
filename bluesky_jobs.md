@@ -1,32 +1,20 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-29 11:36 UTC*
+*Last updated: 2026-12-29 21:55 UTC*
 
-**7 new role(s)** since last run · 12 total in recent Bluesky hiring posts
+**4 new role(s)** since last run · 12 total in recent Bluesky hiring posts
 
-### [Machine Learning Engineer (Evals and Voice Models)](https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n5qzutq63i2q) — Aircall
-- 📍 **Location:** San Francisco, California, United States
-- 🕒 **Posted:** 2026-12-28
+### [🆕 Member of Technical Staff (AI Software Engineer, Agent En…](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5sxlgxqfi2m) — Perplexity
+- 📍 **Location:** Perplexity · San Francisco
+- 🕒 **Posted:** 2026-12-29
 
-### [🆕 ML Engineer](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qlo7cwsb2u) — Wispr Flow
-- 📍 **Location:** Wispr Flow · San Francisco
-- 🕒 **Posted:** 2026-12-28
+### [Software Engineer II, Backend](https://bsky.app/profile/jobsinuk.bsky.social/post/3n5srad3mf72j) — Affirm
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-29
 
-### [Data Scientist, Causal Inference - Lyft Go](https://bsky.app/profile/spotdhire.bsky.social/post/3n5qfqtn7hf24) — Lyft
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-28
+### [🆕 Forward Deployed Engineer](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5svzzqixp2z) — FlowGen Labs
+- 📍 **Location:** FlowGen Labs · San Francisco
+- 🕒 **Posted:** 2026-12-29
 
-### [Software Engineer](https://bsky.app/profile/tryremote.bsky.social/post/3n5qqenxxta2b) — Corbalt
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-28
-
-### [🆕 Dev AI Software Engineer Graduate (Dev Infra US) - 2027 S…](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qjvrj5r527) — ByteDance
-- 📍 **Location:** ByteDance · San Jose
-- 🕒 **Posted:** 2026-12-28
-
-### [🆕 Research Engineer / Applied Scientist](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qjxn4azv2m) — WisdomAI
-- 📍 **Location:** WisdomAI · San Mateo
-- 🕒 **Posted:** 2026-12-28
-
-### [🆕 Research Engineer, Life Sciences](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qiep3hmg2x) — Anthropic
-- 📍 **Location:** Anthropic · San Francisco
-- 🕒 **Posted:** 2026-12-28
+### [🆕 Member of Technical Staff at Twenty Labs (Compound AI)](https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5sx3dsnwn2m) — topgenaijobs.bsky.social
+- 📍 **Location:** Twenty Labs (Compound AI) · San Mateo
+- 🕒 **Posted:** 2026-12-29
