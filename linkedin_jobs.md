@@ -1,18 +1,16 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-30 17:17 UTC*
+*Last updated: 2026-12-30 18:17 UTC*
 
-**3 new role(s)** since last run · 3 total in last 1h
+**3 new role(s)** since last run · 6 total in last 1h
 
-### [Member of Technical Staff (AI Researcher)](https://www.linkedin.com/jobs/view/4474271376/) — Perplexity
+### [Machine Learning Engineer 4 - Machine Learning Experiences (MLX)](https://www.linkedin.com/jobs/view/4500417593/) — Capital One
 - 📍 **Location:** New York, NY
-- 💰 **Salary:** $220,000.00/yr - $485,000.00/yr
 - 🕒 **Posted:** 2026-12-30
 
-### [Member of Technical Staff (Perplexity Frontier Research)](https://www.linkedin.com/jobs/view/4490970495/) — Perplexity
-- 📍 **Location:** New York, NY
-- 💰 **Salary:** $250,000.00/yr - $550,000.00/yr
+### [Software Development Engineer, Playback Team](https://www.linkedin.com/jobs/view/4483771845/) — Audible
+- 📍 **Location:** Newark, NJ
 - 🕒 **Posted:** 2026-12-30
 
-### [Research Engineer, Knowledge Team](https://www.linkedin.com/jobs/view/4506557069/) — Anthropic
-- 📍 **Location:** New York City Metropolitan Area
+### [Data Scientist](https://www.linkedin.com/jobs/view/4500226084/) — Prologis
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-30
