@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-30 23:17 UTC*
+*Last updated: 2026-12-31 00:17 UTC*
 
 **0 new role(s)** since last run · 1 total in last 1h
 
