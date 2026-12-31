@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-31 11:29 UTC*
+*Last updated: 2026-12-31 16:17 UTC*
 
-**0 new role(s)** since last run · 9 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Software Engineer, Applied AI](https://www.linkedin.com/jobs/view/4480269290/) — AKASA
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-31
