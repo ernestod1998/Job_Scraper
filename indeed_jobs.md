@@ -1,29 +1,19 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-30 21:39 UTC*
+*Last updated: 2026-12-31 03:00 UTC*
 
-**5 new role(s)** since last run · 18 total in last 24h
+**3 new role(s)** since last run · 16 total in last 24h
 
-### [Member of Technical Staff](https://www.indeed.com/viewjob?jk=193a9aa0a2136efa) — CLERA
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $130k–$220k/yr
-- 🕒 **Posted:** 2026-12-30
-
-### [Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind](https://www.indeed.com/viewjob?jk=da25a0e34e2d1f1d) — DeepMind
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $147k–$210k/yr
-- 🕒 **Posted:** 2026-12-30
-
-### [Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind](https://www.indeed.com/viewjob?jk=aed48be1dd617ac0) — DeepMind
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $147k–$210k/yr
-- 🕒 **Posted:** 2026-12-30
-
-### [Solutions Architect III - AMZ27601.1](https://www.indeed.com/viewjob?jk=2a6815e366e294e6) — Amazon Web Services
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $177k–$239k/yr
-- 🕒 **Posted:** 2026-12-30
-
-### [Solutions Architect II - AMZ26538.2](https://www.indeed.com/viewjob?jk=3b613df67552ae64) — Amazon Web Services
+### [AI FDE (Forward Deployed Engineer) - New Grad (2027)](https://www.indeed.com/viewjob?jk=88869140d5f3f90f) — Databricks
 - 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $165k–$195k/yr
+- 💰 **Salary:** $150k–$160k/yr
+- 🕒 **Posted:** 2026-12-30
+
+### [Applied Scientist - Contextual Understanding, Fauna](https://www.indeed.com/viewjob?jk=2f3241a8648699ee) — Amazon.com
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $172k–$223k/yr
+- 🕒 **Posted:** 2026-12-30
+
+### [Software Development Engineer, Agent Platforms & Services](https://www.indeed.com/viewjob?jk=01dc66f598063a4c) — Amazon.com
+- 📍 **Location:** New York, NY, USA
+- 💰 **Salary:** $158k–$214k/yr
 - 🕒 **Posted:** 2026-12-30
