@@ -1,8 +1,16 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2026-12-31 22:17 UTC*
+*Last updated: 2026-12-31 23:17 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**3 new role(s)** since last run · 4 total in last 1h
 
-### [Member of Technical Staff](https://www.linkedin.com/jobs/view/4500784423/) — Larridin, Inc.
-- 📍 **Location:** South San Francisco, CA
+### [Forward-Deployed Atmospheric Scientist](https://www.linkedin.com/jobs/view/4507839602/) — Sorcerer
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-31
+
+### [Applied Scientist, AWS Neuron Science - Core Algorithm](https://www.linkedin.com/jobs/view/4505772130/) — Amazon Science
+- 📍 **Location:** Cupertino, CA
+- 🕒 **Posted:** 2026-12-31
+
+### [Applied Scientist, Reinforcement Learning, AGI](https://www.linkedin.com/jobs/view/4505757867/) — Amazon Science
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-31
