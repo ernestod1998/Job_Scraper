@@ -1,29 +1,14 @@
 # 🟦 Indeed — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2027-01-01 10:09 UTC*
+*Last updated: 2027-01-01 21:49 UTC*
 
-**5 new role(s)** since last run · 13 total in last 24h
+**2 new role(s)** since last run · 11 total in last 24h
 
-### [Full Stack Engineer III](https://www.indeed.com/viewjob?jk=98a7c42df4c6efad) — Deloitte
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $111k–$218k/yr
+### [Graphics Software Engineer - Personas, Vision Products Software](https://www.indeed.com/viewjob?jk=f1ba180f1970d38f) — Apple
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $185k–$325k/yr
 - 🕒 **Posted:** 2027-01-01
 
-### [Forward Deployed Engineer (L5), Forward Deployed Engineering](https://www.indeed.com/viewjob?jk=4bc80fa4b1704634) — Amazon Web Services
-- 📍 **Location:** East Palo Alto, CA, USA
-- 💰 **Salary:** $144k–$224k/yr
-- 🕒 **Posted:** 2027-01-01
-
-### [Forward Deployed Engineer (L5), Forward Deployed Engineering](https://www.indeed.com/viewjob?jk=82ec1c32f125187d) — Amazon Web Services
-- 📍 **Location:** New York, NY, USA
-- 💰 **Salary:** $144k–$224k/yr
-- 🕒 **Posted:** 2027-01-01
-
-### [Platform Engineer III](https://www.indeed.com/viewjob?jk=dadaa5e174b26a49) — HCLTech
+### [Full-Stack Java React Software Engineer III](https://www.indeed.com/viewjob?jk=718e57c268c3b906) — JPMorganChase
 - 📍 **Location:** Jersey City, NJ, USA
-- 💰 **Salary:** $150k–$180k/yr
-- 🕒 **Posted:** 2027-01-01
-
-### [AI Solution Architect I](https://www.indeed.com/viewjob?jk=242c942833520871) — HCLTech
-- 📍 **Location:** Jersey City, NJ, USA
-- 💰 **Salary:** $180k–$220k/yr
+- 💰 **Salary:** $138k–$185k/yr
 - 🕒 **Posted:** 2027-01-01
