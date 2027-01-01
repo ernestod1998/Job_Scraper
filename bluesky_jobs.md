@@ -1,6 +1,8 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2027-01-01 11:48 UTC*
+*Last updated: 2027-01-01 21:49 UTC*
 
-**0 new role(s)** since last run · 16 total in recent Bluesky hiring posts
+**1 new role(s)** since last run · 9 total in recent Bluesky hiring posts
 
-No new Bluesky hiring posts since the last run.
+### [Solutions Engineer (Full Time) in Remote - United States](https://bsky.app/profile/tryremote.bsky.social/post/3n62ywwyzfl2f) — ClearGov
+- 📍 **Location:** Remote (US)
+- 🕒 **Posted:** 2027-01-01
