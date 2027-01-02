@@ -1,40 +1,41 @@
 # 🔥 LinkedIn — Engineering / ML / DS Roles (SF Bay Area + NYC)
-*Last updated: 2027-01-02 10:44 UTC*
+*Last updated: 2027-01-02 16:17 UTC*
 
 **9 new role(s)** since last run · 9 total in last 1h
 
-### [Machine Learning Engineer III](https://www.linkedin.com/jobs/view/4482512729/) — Peloton Interactive
-- 📍 **Location:** New York, NY
+### [Applied Scientist](https://www.linkedin.com/jobs/view/4475992870/) — Twitch
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2027-01-02
 
-### [Forward Deployed AI Engineer, Travel Intelligence](https://www.linkedin.com/jobs/view/4492521300/) — Hopper
-- 📍 **Location:** New York, NY
+### [Forward Deployed Engineer, Agentic Platform](https://www.linkedin.com/jobs/view/4500190003/) — Cohere
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2027-01-02
 
-### [Research Engineer / Research Scientist, RL Frontiers](https://www.linkedin.com/jobs/view/4507135674/) — Anthropic
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2027-01-02
-
-### [Forward Deployed Engineer](https://www.linkedin.com/jobs/view/4507985131/) — SpaceX Super Intelligence
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2027-01-02
-
-### [Member of Technical Staff, Evals and Post-Training](https://www.linkedin.com/jobs/view/4483092358/) — Profound
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2027-01-02
-
-### [Revenue Data Scientist](https://www.linkedin.com/jobs/view/4501540672/) — Gusto
-- 📍 **Location:** New York City Metropolitan Area
-- 🕒 **Posted:** 2027-01-02
-
-### [Forward Deployed Engineer, AI Trust and Reliability](https://www.linkedin.com/jobs/view/4492514626/) — Hopper
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2027-01-02
-
-### [Revenue Data Scientist](https://www.linkedin.com/jobs/view/4501556020/) — Gusto
+### [Machine Learning Platform Engineer](https://www.linkedin.com/jobs/view/4499190405/) — Gridware
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2027-01-02
 
-### [Research Engineer / Research Scientist, RL Frontiers](https://www.linkedin.com/jobs/view/4507139487/) — Anthropic
+### [Solutions Engineer](https://www.linkedin.com/jobs/view/4491953877/) — TinyFish
+- 📍 **Location:** Los Altos, CA
+- 🕒 **Posted:** 2027-01-02
+
+### [Software Engineer, Data](https://www.linkedin.com/jobs/view/4499512329/) — MrBeast
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2027-01-02
+
+### [Software Engineer, Runtimes](https://www.linkedin.com/jobs/view/4492730725/) — Vercel
 - 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2027-01-02
+
+### [Software Engineer, Platform](https://www.linkedin.com/jobs/view/4468308070/) — Vercel
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2027-01-02
+
+### [Embedded Linux Software Engineer, XFRA](https://www.linkedin.com/jobs/view/4491994273/) — SPAN
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2027-01-02
+
+### [Software Engineer, Design Systems](https://www.linkedin.com/jobs/view/4457619436/) — Whatnot
+- 📍 **Location:** New York, NY
+- 💰 **Salary:** $207,000.00/yr - $230,000.00/yr
 - 🕒 **Posted:** 2027-01-02
